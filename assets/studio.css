@@ -230,3 +230,26 @@ p{margin-bottom:1rem}
  .hero-index{letter-spacing:.1em}
  .screen-art{min-height:17rem}
 }
+
+/* Lotería feature uses colors from the game's tabla. */
+.theme-loteria{--card:#f2e7f4;--app-ink:#53235c;--panel:#30103a;--flare:#ffcf6c}
+.loteria-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);margin-top:1rem;overflow:hidden;border:1px solid #42204a;border-radius:1rem;background:#2e1037;color:#fff5de}
+.loteria-feature-copy{position:relative;z-index:1;align-self:center;padding:clamp(1.55rem,4vw,3.3rem)}
+.loteria-feature .eyebrow{color:#ffcf6c;margin-bottom:.65rem}
+.loteria-feature h3{font:400 clamp(2.6rem,5vw,4.1rem)/1 var(--serif);letter-spacing:-.045em;margin:0 0 .7rem}
+.loteria-feature p:not(.eyebrow){color:#f3ddeb;max-width:36ch}
+.loteria-feature .button-main{background:#ffcf6c;color:#30103a}
+.loteria-feature a:focus-visible{outline-color:#ffcf6c}
+.loteria-feature-art,.loteria-showcase{position:relative;isolation:isolate;background-color:#43194e;background-image:radial-gradient(ellipse at 60% 45%,#7a407c 0%,#461d53 56%,#35113f 86%)}
+.loteria-feature-art{overflow:hidden;min-height:14rem}
+.loteria-feature-art::before,.loteria-feature-art::after{content:"";position:absolute;border:1px solid #ffcf6c66;left:50%;top:52%;width:min(82%,22rem);aspect-ratio:1;transform:translate(-50%,-50%) rotate(20deg);border-radius:1.5rem;z-index:-1}
+.loteria-feature-art::after{width:min(68%,18rem);transform:translate(-50%,-50%) rotate(-17deg)}
+.loteria-feature-art img{position:absolute;top:50%;left:50%;width:clamp(12rem,32vw,18.5rem);height:auto;transform:translate(-50%,-53%) rotate(-9deg);border:1px solid #ffcf6c80;border-radius:.7rem;box-shadow:0 1.1rem 2.25rem #1d082caa}
+.loteria-showcase{margin:0;padding:clamp(1.1rem,3vw,2rem);display:grid;justify-items:center;align-content:center;gap:.72rem}
+.loteria-showcase img{width:min(100%,17rem);height:auto;border-radius:.75rem;border:1px solid #ffcf6c80;box-shadow:0 1rem 2.4rem #210d30ba}
+.loteria-showcase figcaption{color:#fff5de;text-align:center;font-size:.75rem;font-weight:760}
+@media(max-width:43rem){
+ .loteria-feature{grid-template-columns:minmax(0,1fr)}
+ .loteria-feature-art{min-height:12.5rem}
+ .loteria-feature-art img{width:clamp(12rem,54vw,17rem)}
+}

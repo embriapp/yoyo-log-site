@@ -7,3 +7,7 @@ The WebP files are resized copies of screenshots from the publisher's US App Sto
 - [Biblioteca](https://apps.apple.com/us/app/biblioteca-pdf-audiobook/id6832615245)
 
 When updating the images, also review the descriptions in the product pages.
+
+## Lotería
+
+`loteria-gameplay.webp` is a cropped, resized screenshot from the studio’s Lotería development preview, not an App Store screenshot.
