@@ -253,3 +253,6 @@ p{margin-bottom:1rem}
  .loteria-feature-art{min-height:12.5rem}
  .loteria-feature-art img{width:clamp(12rem,54vw,17rem)}
 }
+
+.loteria-feature-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem}
+.loteria-details{display:inline-flex;align-items:center;min-height:44px;font-size:.9rem;font-weight:760;color:#fff5de}
