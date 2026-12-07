@@ -1,137 +1,101 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#f8f6f2" />
-  <meta name="description" content="Discover Embri’s apps for time tracking, budgeting, reading, and listening. Find downloads and app support in one place." />
-  <title>Embri | Apps for time, money, and reading</title>
-  <link rel="icon" href="embri-logo-32.png" sizes="32x32" type="image/png" />
-  <link rel="apple-touch-icon" href="embri-touch-icon.png" />
-  <style>
-:root{color-scheme:light;--paper:#f8f6f2;--ink:#20221f;--muted:#5a5b53;--line:#ddd8ce;--orange:#a83a19;--soft:#f2ece2;--white:#fffdf9}
-*{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-a{color:var(--orange);text-underline-offset:.2em}
-a:hover{text-decoration-thickness:2px}
-a:focus-visible{outline:3px solid #255c8e;outline-offset:3px;border-radius:4px}
-img{display:block;object-fit:cover}
-.shell{width:min(100% - 2rem,70rem);margin-inline:auto}
-.site-header,.site-footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
-.site-header{padding-block:1.25rem;border-bottom:1px solid var(--line)}
-.brand{display:flex;align-items:center;gap:.6rem;color:var(--ink);font-size:1.15rem;font-weight:750;text-decoration:none}
-.brand img{object-fit:contain}
-.nav,.footer-links{display:flex;flex-wrap:wrap;gap:.2rem 1rem}
-.nav a,.footer-links a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);text-decoration:none;font-weight:600}
-.nav a:hover,.footer-links a:hover{text-decoration:underline}
-.skip{position:absolute;left:.75rem;top:.75rem;transform:translateY(-200%);padding:.65rem 1rem;background:var(--white);z-index:1}
-.skip:focus{transform:none}
-.hero{padding:clamp(2.5rem,8vw,5.5rem) 0 clamp(2rem,5vw,3.5rem)}
-.eyebrow,.category{color:var(--orange);font-size:.78rem;font-weight:750;letter-spacing:.09em;text-transform:uppercase;margin:0}
-h1,h2,h3,p{margin-top:0}
-h1{max-width:19ch;font-size:clamp(2.15rem,5.3vw,4rem);line-height:1.08;letter-spacing:-.055em;margin:.45rem 0 .8rem}
-.hero p:not(.eyebrow),.section-lead,.summary,.about p{color:var(--muted)}
-.hero p:not(.eyebrow){max-width:55ch;margin-bottom:0;font-size:clamp(1rem,2vw,1.18rem)}
-section[id]{scroll-margin-top:1rem;margin-bottom:2.75rem}
-h2{font-size:clamp(1.4rem,3vw,1.85rem);letter-spacing:-.035em;line-height:1.18;margin:0 0 .5rem}
-h3{font-size:1.35rem;line-height:1.15;letter-spacing:-.02em;margin:.2rem 0 .6rem}
-.section-lead{margin:0 0 1.15rem}
-.app-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
-.app-card{display:flex;flex-direction:column;border:1px solid var(--line);background:var(--white);border-radius:1rem;padding:clamp(1rem,2vw,1.45rem)}
-.app-icon{border:1px solid var(--line);border-radius:.9rem;margin-bottom:1.1rem}
-.summary{margin:0 0 1.15rem}
-.buttons{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:auto}
-.button{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;min-height:44px;padding:.45rem .8rem;border:1px solid transparent;border-radius:.55rem;text-decoration:none;font-weight:700;font-size:.91rem;white-space:nowrap}
-.button:hover{text-decoration:underline}
-.primary{background:var(--orange);color:#fff}
-.secondary{border-color:var(--line);color:var(--ink);background:var(--paper)}
-.help{border-radius:1rem;padding:clamp(1rem,3vw,1.55rem);background:var(--soft)}
-.help ul{list-style:none;padding:0;margin:.5rem 0 .75rem}
-.help li{display:flex;justify-content:space-between;align-items:center;gap:.25rem 1rem;flex-wrap:wrap;border-top:1px solid var(--line);padding:.2rem 0}
-.help li:last-child{border-bottom:1px solid var(--line)}
-.help li span{display:flex;gap:1rem}
-.help li a{display:inline-flex;align-items:center;min-height:44px}
-.help p:last-child,.about p:last-child{margin-bottom:0}
-.about p{max-width:62ch}
-.site-footer{border-top:1px solid var(--line);color:var(--muted);padding:.8rem 0 1.1rem;font-size:.9rem}
-@media(max-width:48rem){.app-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:34rem){.app-grid{grid-template-columns:1fr}.site-header{gap:.4rem}.app-card{padding:1.15rem}.hero{padding-top:2.65rem}}
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3ec">
+  <meta name="description" content="Explore EmBri’s apps for time tracking, budgeting, reading, and listening.">
+  <title>EmBri | Good tools for everyday life</title>
+  <link rel="icon" href="/embri-logo-32.png" type="image/png">
+  <link rel="apple-touch-icon" href="/embri-touch-icon.png">
+  <link rel="stylesheet" href="/assets/studio.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to main content</a>
-<header class="site-header shell">
-  <a class="brand" href="./"><img src="embri-selected-logo.png" width="38" height="38" alt="" />EmBri</a>
-  <nav class="nav" aria-label="Main">
-    <a href="#apps">Apps</a>
-    <a href="#support">Support</a>
-    <a href="#about">About</a>
-  </nav>
-</header>
-<main class="shell" id="main">
-  <div class="hero">
-    <p class="eyebrow">Independent software studio</p>
-    <h1>Apps for your time, money, and reading.</h1>
-    <p>Track your work, plan for your bills, or pick up where you left off in a book.</p>
-  </div>
-  <section id="apps" aria-labelledby="apps-title">
-    <h2 id="apps-title">Our apps</h2>
-    <div class="app-grid">
-      <article class="app-card">
-        <img class="app-icon" src="apps/yoyolog/YOYOLOG.png" width="66" height="66" alt="" />
-        <p class="category">Time tracking</p>
-        <h3>YoYo Log</h3>
-        <p class="summary">Track work sessions, breaks, and jobs. See where your time went and export a record when you need it.</p>
-        <div class="buttons">
-          <a class="button primary" href="https://apps.apple.com/us/app/yoyo-log/id6759357960" aria-label="YoYo Log on the App Store">App Store</a>
-          <a class="button secondary" href="apps/yoyolog/" aria-label="About YoYo Log">Details</a>
-        </div>
-      </article>
-      <article class="app-card">
-        <img class="app-icon" src="apps/brote/AppIcon.png?v=3" width="66" height="66" alt="" />
-        <p class="category">Budgeting</p>
-        <h3>Brote</h3>
-        <p class="summary">See how much to set aside each week for recurring bills, track spending, and know what’s left.</p>
-        <div class="buttons">
-          <a class="button primary" href="https://apps.apple.com/us/app/brote/id6800105655" aria-label="Brote on the App Store">App Store</a>
-          <a class="button secondary" href="apps/brote/" aria-label="About Brote">Details</a>
-        </div>
-      </article>
-      <article class="app-card">
-        <img class="app-icon" src="apps/biblioteca/Biblioteca-AppIcon.png" width="66" height="66" alt="" />
-        <p class="category">Reading &amp; listening</p>
-        <h3>Biblioteca</h3>
-        <p class="summary">Read your PDFs like books, add notes and highlights, or follow along with your audiobook.</p>
-        <div class="buttons">
-          <a class="button primary" href="https://apps.apple.com/us/app/biblioteca-pdf-audiobook/id6832615245" aria-label="Biblioteca on the App Store">App Store</a>
-          <a class="button secondary" href="apps/biblioteca/" aria-label="About Biblioteca">Details</a>
-        </div>
-      </article>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="/" aria-label="EmBri home"><img src="/embri-selected-logo.png" width="40" height="40" alt="">EmBri</a>
+      <nav class="primary-nav" aria-label="Main">
+        <a href="/#apps">Apps</a>
+        <a href="/help/">Support</a>
+        <a href="/#studio">Studio</a>
+      </nav>
     </div>
-  </section>
-  <section class="help" id="support" aria-labelledby="support-title">
-    <h2 id="support-title">App support</h2>
-    <p class="section-lead">Find help or read the privacy policy for your app.</p>
-    <ul>
-      <li><strong>YoYo Log</strong><span><a href="apps/yoyolog/support.html" aria-label="YoYo Log support">Support</a><a href="apps/yoyolog/privacy.html" aria-label="YoYo Log privacy policy">Privacy</a></span></li>
-      <li><strong>Brote</strong><span><a href="mailto:embriapp@gmail.com?subject=Brote%20Support" aria-label="Brote support">Support</a><a href="apps/brote/privacy.html" aria-label="Brote privacy policy">Privacy</a></span></li>
-      <li><strong>Biblioteca</strong><span><a href="mailto:embriapp@gmail.com?subject=Biblioteca%20Support" aria-label="Biblioteca support">Support</a><a href="biblioteca-privacy.html" aria-label="Biblioteca privacy policy">Privacy</a></span></li>
-    </ul>
-    <p>Something else? <a href="mailto:embriapp@gmail.com?subject=Embri%20Support">Email Embri</a>.</p>
-  </section>
-  <section class="about" id="about" aria-labelledby="about-title">
-    <h2 id="about-title">About Embri</h2>
-    <p>Embri is an independent studio. We build straightforward apps that fit into everyday life and make it clear how your data is handled.</p>
-  </section>
-</main>
-<footer class="site-footer shell">
-  <span>© <span id="y">2026</span> Embri Studios</span>
-  <nav class="footer-links" aria-label="Footer">
-    <a href="privacy.html">Privacy</a>
-    <a href="terms.html">Terms</a>
-    <a href="mailto:embriapp@gmail.com?subject=Embri%20Support">Contact</a>
-  </nav>
-</footer>
-<script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+  </header>
+  <main class="shell" id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Independent software studio</p>
+        <h1 id="hero-title">Good tools for <em>everyday life.</em></h1>
+        <p>Keep track of your time, get ahead of your bills, or settle into a good book.</p>
+        <div class="actions"><a class="button button-main" href="#apps">Explore the apps</a><a class="button button-line" href="/help/">Get support</a></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 460 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="230" cy="230" r="140" stroke="#ecad95"/><circle cx="230" cy="230" r="178" stroke="#a5b6cc"/>
+          <ellipse cx="230" cy="230" rx="220" ry="85" transform="rotate(-29 230 230)" stroke="#d0957d"/>
+          <circle cx="354" cy="111" r="6" fill="#e3b39e"/><circle cx="91" cy="319" r="4" fill="#f7ded1"/>
+          <path d="M71 166h22m-11-11v22m292 121h24m-12-12v24" stroke="#e3b39e"/>
+        </svg>
+        <div class="logo-plate"><img src="/embri-selected-logo.png" width="152" height="152" alt=""></div>
+        <span class="art-caption">The EmBri studio</span>
+      </div>
+    </section>
+    <section class="section" id="apps" aria-labelledby="apps-title">
+      <div class="section-header">
+        <div><p class="eyebrow">The app collection</p><h2 id="apps-title">Find your next everyday app.</h2></div>
+        <p>Three apps for the things you keep track of: hours, bills, and books.</p>
+      </div>
+      <div class="app-grid">
+      <article class="app-card theme-yoyo">
+        <div class="app-card-art" aria-hidden="true"><img class="app-icon " src="/apps/yoyolog/YOYOLOG.png" width="68" height="68" alt=""><span class="app-number">01</span></div>
+        <div class="app-card-content">
+          <p class="eyebrow">Time tracking</p>
+          <h3>YoYo Log</h3>
+          <p>Track work, breaks, and jobs. Keep a clear record of the hours you put in.</p>
+          <div class="card-actions"><a href="/apps/yoyolog/">Explore YoYo Log</a><a href="https://apps.apple.com/us/app/yoyo-log/id6759357960" aria-label="YoYo Log on the App Store">App Store</a></div>
+        </div>
+      </article>
+      <article class="app-card theme-brote">
+        <div class="app-card-art" aria-hidden="true"><img class="app-icon " src="/apps/brote/AppIcon.png" width="68" height="68" alt=""><span class="app-number">02</span></div>
+        <div class="app-card-content">
+          <p class="eyebrow">Budgeting</p>
+          <h3>Brote</h3>
+          <p>Set money aside for bills as you go, and know what’s left to spend.</p>
+          <div class="card-actions"><a href="/apps/brote/">Explore Brote</a><a href="https://apps.apple.com/us/app/brote/id6800105655" aria-label="Brote on the App Store">App Store</a></div>
+        </div>
+      </article>
+      <article class="app-card theme-biblioteca">
+        <div class="app-card-art" aria-hidden="true"><img class="app-icon " src="/apps/biblioteca/Biblioteca-AppIcon.png" width="68" height="68" alt=""><span class="app-number">03</span></div>
+        <div class="app-card-content">
+          <p class="eyebrow">Reading &amp; listening</p>
+          <h3>Biblioteca</h3>
+          <p>Read your own PDFs like books or follow along with the audiobook.</p>
+          <div class="card-actions"><a href="/apps/biblioteca/">Explore Biblioteca</a><a href="https://apps.apple.com/us/app/biblioteca-pdf-audiobook/id6832615245" aria-label="Biblioteca on the App Store">App Store</a></div>
+        </div>
+      </article>
+      </div>
+    </section>
+    <section class="studio section" id="studio" aria-labelledby="studio-title">
+      <div class="studio-copy">
+        <p class="eyebrow">The studio</p>
+        <h2 id="studio-title">Software with a purpose.</h2>
+        <p>EmBri is an independent studio. We build apps around specific, everyday jobs so you can do what you came to do and get back to your day.</p>
+      </div>
+      <aside class="help-panel">
+        <h3>Need a hand?</h3>
+        <p>Find the right support contact and privacy policy for your app.</p>
+        <a href="/help/">Visit the support center <span aria-hidden="true">&nbsp;&rarr;</span></a>
+      </aside>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <p class="footer-brand"><strong>EmBri</strong> · Independent software studio</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/help/">Support</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>

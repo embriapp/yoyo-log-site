@@ -1,129 +1,31 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="color-scheme" content="light" />
-<meta name="theme-color" content="#FFFFFF" />
-
-<link rel="icon" href="YOYOLOG.png" type="image/png" />
-<link rel="apple-touch-icon" href="YOYOLOG.png" />
-
-<title>YOYO Log — Support</title>
-
-<style>
-:root{
---bg:#F8F8F8;
---card:#FFFFFF;
---stroke:#E5E5E5;
---text:#1A1A1A;
---muted:#666;
---accent:#E85D2A;
---radius:8px;
---max:900px;
---sans:-apple-system,BlinkMacSystemFont,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
-}
-
-*{box-sizing:border-box;}
-body{
-margin:0;
-font-family:var(--sans);
-color:var(--text);
-background:var(--bg);
--webkit-font-smoothing:antialiased;
-}
-
-a{color:var(--accent);text-decoration:none;}
-a:hover{text-decoration:underline;}
-
-.wrap{max-width:var(--max);margin:0 auto;padding:28px 18px 56px;}
-
-.card{
-background:var(--card);
-border:1px solid var(--stroke);
-border-radius:var(--radius);
-padding:24px;
-margin-bottom:20px;
-}
-
-h1{
-margin:0 0 8px;
-font-size:32px;
-font-weight:700;
-}
-
-h2{
-margin:24px 0 12px;
-font-size:18px;
-font-weight:600;
-color:var(--accent);
-}
-
-p{
-margin:0 0 16px;
-color:var(--muted);
-line-height:1.7;
-}
-
-.back-link{
-display:inline-flex;
-align-items:center;
-gap:6px;
-padding:8px 12px;
-border-radius:6px;
-border:1px solid var(--stroke);
-background:transparent;
-font-size:13px;
-color:var(--accent);
-margin-bottom:20px;
-}
-
-.back-link:hover{
-background:#FFF0E8;
-text-decoration:none;
-}
-
-.btn{
-display:inline-flex;
-align-items:center;
-justify-content:center;
-gap:8px;
-padding:12px 18px;
-border-radius:6px;
-border:1px solid var(--muted);
-background:transparent;
-color:var(--text);
-font-weight:600;
-font-size:14px;
-transition:all 120ms ease;
-}
-
-.btn.primary{
-background:var(--accent);
-border-color:var(--accent);
-color:#fff;
-}
-
-.btn.primary:hover{
-background:#D94D1A;
-border-color:#D94D1A;
-text-decoration:none;
-}
-
-.btn:hover{
-border-color:var(--accent);
-background:#FFF0E8;
-text-decoration:none;
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3ec">
+  <meta name="description" content="YoYo Log support and contact information.">
+  <title>YoYo Log support | EmBri</title>
+  <link rel="icon" href="/apps/yoyolog/YOYOLOG.png" type="image/png">
+  <link rel="apple-touch-icon" href="/apps/yoyolog/YOYOLOG.png">
+  <link rel="stylesheet" href="/assets/studio.css">
 </head>
-
 <body>
-  <div class="wrap">
-    <a class="back-link" href="index.html">← Back to YOYO Log</a>
-
-    <div class="card">
-      <h1>Support</h1>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="/" aria-label="EmBri home"><img src="/embri-selected-logo.png" width="40" height="40" alt="">EmBri</a>
+      <nav class="primary-nav" aria-label="Main">
+        <a href="/#apps">Apps</a>
+        <a href="/help/">Support</a>
+        <a href="/#studio">Studio</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell" id="main">
+    <article class="document">
+      <p class="eyebrow"><a href="/help/">Support center</a></p>
+<h1>Support</h1>
       <p>Questions? Issues? We're here to help.</p>
 
       <h2>Get Help</h2>
@@ -163,11 +65,15 @@ text-decoration:none;
       <p>
         You can also check our <a href="privacy.html">privacy policy</a> to learn more about how we protect your data.
       </p>
+    </article>
+  </main>
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <p class="footer-brand"><strong>EmBri</strong> · Independent software studio</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="/help/">Support</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a>
+      </nav>
     </div>
-  </div>
-
-  <script>
-    document.getElementById("y").textContent = new Date().getFullYear();
-  </script>
+  </footer>
 </body>
 </html>
