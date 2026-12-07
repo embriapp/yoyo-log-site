@@ -246,3 +246,5 @@ p{margin-bottom:1rem}
 @media(max-width:35rem){
  .app-grid{grid-template-columns:minmax(0,1fr)}
 }
+
+.hero h1.hero-tagline{max-width:none;font-size:clamp(2.55rem,5.2vw,5.2rem)}
