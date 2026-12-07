@@ -155,9 +155,13 @@ p{margin-bottom:1rem}
 .hero-screens{position:absolute;inset:0;isolation:isolate;pointer-events:none}
 .hero-screen{position:absolute;top:50%;left:50%;width:clamp(6.6rem,15.5vw,11.85rem);border:1px solid #f6f2efb5;border-radius:clamp(.5rem,1.5vw,1rem);background:#fff;overflow:hidden;box-shadow:0 1.4rem 2.75rem #0a1227b5}
 .hero-screen img{width:100%;height:auto}
-.hero-screen-left{transform:translate(-109%,-48%) rotate(-14deg)}
-.hero-screen-right{transform:translate(7%,-45%) rotate(13deg)}
-.hero-screen-center{transform:translate(-50%,-53%) rotate(-3deg);z-index:1}
+/* All four products share one gallery. */
+.hero-screen{width:clamp(4.8rem,27%,9.9rem);aspect-ratio:520/1131}
+.hero-screen img{height:100%;object-fit:cover;object-position:top}
+.hero-screen-yoyo{transform:translate(-145%,-44%) rotate(-13deg)}
+.hero-screen-brote{transform:translate(-83%,-52%) rotate(-5deg);z-index:1}
+.hero-screen-biblioteca{transform:translate(-18%,-51%) rotate(5deg);z-index:1}
+.hero-screen-loteria{transform:translate(44%,-44%) rotate(13deg)}
 .theme-yoyo{--card:#e8edf9;--app-ink:#263d68;--panel:#222e4d;--flare:#a8c0ee}
 .theme-brote{--card:#e1f1e9;--app-ink:#244a39;--panel:#1a3d33;--flare:#b6ebcd}
 .theme-biblioteca{--card:#f2e6d6;--app-ink:#5e4338;--panel:#4b362f;--flare:#edc7ab}
@@ -209,12 +213,8 @@ p{margin-bottom:1rem}
  .hero,.product{grid-template-columns:1fr}
  .hero-copy{padding:2rem 1.5rem 1.55rem}
  .hero-art{min-height:17.2rem}
- .hero-screen{width:6.4rem}
  .hero-eyeline{top:.65rem}
  .hero-index{bottom:.5rem}
- .hero-screen-left{transform:translate(-109%,-47%) rotate(-14deg)}
- .hero-screen-right{transform:translate(7%,-44%) rotate(13deg)}
- .hero-screen-center{transform:translate(-50%,-49%) rotate(-3deg)}
  .app-card-art{min-height:10rem}
  .card-screen{width:clamp(7.2rem,43vw,11rem);right:12%}
  .screen-art{min-height:20.4rem}
@@ -225,34 +225,24 @@ p{margin-bottom:1rem}
 }
 @media(max-width:23rem){
  .hero-art{min-height:15.5rem}
- .hero-screen{width:5.8rem}
  .hero-copy{padding-inline:1.15rem}
  .hero-index{letter-spacing:.1em}
  .screen-art{min-height:17rem}
 }
 
-/* Lotería feature uses colors from the game's tabla. */
-.theme-loteria{--card:#f2e7f4;--app-ink:#53235c;--panel:#30103a;--flare:#ffcf6c}
-.loteria-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);margin-top:1rem;overflow:hidden;border:1px solid #42204a;border-radius:1rem;background:#2e1037;color:#fff5de}
-.loteria-feature-copy{position:relative;z-index:1;align-self:center;padding:clamp(1.55rem,4vw,3.3rem)}
-.loteria-feature .eyebrow{color:#ffcf6c;margin-bottom:.65rem}
-.loteria-feature h3{font:400 clamp(2.6rem,5vw,4.1rem)/1 var(--serif);letter-spacing:-.045em;margin:0 0 .7rem}
-.loteria-feature p:not(.eyebrow){color:#f3ddeb;max-width:36ch}
-.loteria-feature .button-main{background:#ffcf6c;color:#30103a}
-.loteria-feature a:focus-visible{outline-color:#ffcf6c}
-.loteria-feature-art,.loteria-showcase{position:relative;isolation:isolate;background-color:#43194e;background-image:radial-gradient(ellipse at 60% 45%,#7a407c 0%,#461d53 56%,#35113f 86%)}
-.loteria-feature-art{overflow:hidden;min-height:14rem}
-.loteria-feature-art::before,.loteria-feature-art::after{content:"";position:absolute;border:1px solid #ffcf6c66;left:50%;top:52%;width:min(82%,22rem);aspect-ratio:1;transform:translate(-50%,-50%) rotate(20deg);border-radius:1.5rem;z-index:-1}
-.loteria-feature-art::after{width:min(68%,18rem);transform:translate(-50%,-50%) rotate(-17deg)}
-.loteria-feature-art img{position:absolute;top:50%;left:50%;width:clamp(12rem,32vw,18.5rem);height:auto;transform:translate(-50%,-53%) rotate(-9deg);border:1px solid #ffcf6c80;border-radius:.7rem;box-shadow:0 1.1rem 2.25rem #1d082caa}
-.loteria-showcase{margin:0;padding:clamp(1.1rem,3vw,2rem);display:grid;justify-items:center;align-content:center;gap:.72rem}
-.loteria-showcase img{width:min(100%,17rem);height:auto;border-radius:.75rem;border:1px solid #ffcf6c80;box-shadow:0 1rem 2.4rem #210d30ba}
-.loteria-showcase figcaption{color:#fff5de;text-align:center;font-size:.75rem;font-weight:760}
-@media(max-width:43rem){
- .loteria-feature{grid-template-columns:minmax(0,1fr)}
- .loteria-feature-art{min-height:12.5rem}
- .loteria-feature-art img{width:clamp(12rem,54vw,17rem)}
-}
 
-.loteria-feature-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem}
-.loteria-details{display:inline-flex;align-items:center;min-height:44px;font-size:.9rem;font-weight:760;color:#fff5de}
+.theme-loteria{--card:#efe6f3;--app-ink:#502d5d;--panel:#42264b;--flare:#dabcdf}
+.app-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.app-card .card-actions{column-gap:.65rem}
+.loteria-showcase{display:grid;place-items:center;padding:3rem 1.1rem 1.2rem}
+.loteria-showcase>img{width:min(100%,13rem);height:auto;transform:rotate(-5deg);border-radius:.65rem;border:1px solid #fff8;box-shadow:0 1.25rem 2.5rem #09152280}
+@media(max-width:62rem){
+ .app-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:43rem){
+ .hero-screen{width:clamp(4.6rem,26%,6.9rem)}
+ .loteria-showcase>img{width:min(100%,9.6rem)}
+}
+@media(max-width:35rem){
+ .app-grid{grid-template-columns:minmax(0,1fr)}
+}
