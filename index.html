@@ -25,20 +25,20 @@
   <main class="shell" id="main">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow">Independent software studio</p>
+        <p class="eyebrow"><span class="signal"></span> Independent app studio</p>
         <h1 id="hero-title">Good tools for <em>everyday life.</em></h1>
         <p>Keep track of your time, get ahead of your bills, or settle into a good book.</p>
         <div class="actions"><a class="button button-main" href="#apps">Explore the apps</a><a class="button button-line" href="/help/">Get support</a></div>
       </div>
       <div class="hero-art" aria-hidden="true">
-        <svg viewBox="0 0 460 460" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="230" cy="230" r="140" stroke="#ecad95"/><circle cx="230" cy="230" r="178" stroke="#a5b6cc"/>
-          <ellipse cx="230" cy="230" rx="220" ry="85" transform="rotate(-29 230 230)" stroke="#d0957d"/>
-          <circle cx="354" cy="111" r="6" fill="#e3b39e"/><circle cx="91" cy="319" r="4" fill="#f7ded1"/>
-          <path d="M71 166h22m-11-11v22m292 121h24m-12-12v24" stroke="#e3b39e"/>
-        </svg>
-        <div class="logo-plate"><img src="/embri-selected-logo.png" width="152" height="152" alt=""></div>
-        <span class="art-caption">The EmBri studio</span>
+        <div class="hero-grid"></div>
+        <div class="hero-eyeline"><span></span> THE EMBRI COLLECTION</div>
+        <div class="hero-screens">
+          <div class="hero-screen hero-screen-left"><img class="" src="/assets/previews/yoyo-primary.webp" width="520" height="1131" loading="eager" decoding="async" alt=""></div>
+          <div class="hero-screen hero-screen-right"><img class="" src="/assets/previews/biblioteca-primary.webp" width="520" height="1131" loading="eager" decoding="async" alt=""></div>
+          <div class="hero-screen hero-screen-center"><img class="" src="/assets/previews/brote-primary.webp" width="520" height="1131" loading="eager" decoding="async" alt=""></div>
+        </div>
+        <div class="hero-index"><span>01 TIME</span><span>02 MONEY</span><span>03 BOOKS</span></div>
       </div>
     </section>
     <section class="section" id="apps" aria-labelledby="apps-title">
@@ -48,7 +48,7 @@
       </div>
       <div class="app-grid">
       <article class="app-card theme-yoyo">
-        <div class="app-card-art" aria-hidden="true"><img class="app-icon " src="/apps/yoyolog/YOYOLOG.png" width="68" height="68" alt=""><span class="app-number">01</span></div>
+        <div class="app-card-art" aria-hidden="true"><img class="app-icon " src="/apps/yoyolog/YOYOLOG.png" width="68" height="68" alt=""><span class="app-number">01</span><img class="card-screen" src="/assets/previews/yoyo-primary.webp" width="520" height="1131" loading="lazy" decoding="async" alt=""></div>
         <div class="app-card-content">
           <p class="eyebrow">Time tracking</p>
           <h3>YoYo Log</h3>
@@ -57,7 +57,7 @@
         </div>
       </article>
       <article class="app-card theme-brote">
-        <div class="app-card-art" aria-hidden="true"><img class="app-icon " src="/apps/brote/AppIcon.png" width="68" height="68" alt=""><span class="app-number">02</span></div>
+        <div class="app-card-art" aria-hidden="true"><img class="app-icon " src="/apps/brote/AppIcon.png" width="68" height="68" alt=""><span class="app-number">02</span><img class="card-screen" src="/assets/previews/brote-primary.webp" width="520" height="1131" loading="lazy" decoding="async" alt=""></div>
         <div class="app-card-content">
           <p class="eyebrow">Budgeting</p>
           <h3>Brote</h3>
@@ -66,7 +66,7 @@
         </div>
       </article>
       <article class="app-card theme-biblioteca">
-        <div class="app-card-art" aria-hidden="true"><img class="app-icon " src="/apps/biblioteca/Biblioteca-AppIcon.png" width="68" height="68" alt=""><span class="app-number">03</span></div>
+        <div class="app-card-art" aria-hidden="true"><img class="app-icon " src="/apps/biblioteca/Biblioteca-AppIcon.png" width="68" height="68" alt=""><span class="app-number">03</span><img class="card-screen" src="/assets/previews/biblioteca-primary.webp" width="520" height="1131" loading="lazy" decoding="async" alt=""></div>
         <div class="app-card-content">
           <p class="eyebrow">Reading &amp; listening</p>
           <h3>Biblioteca</h3>
@@ -78,7 +78,7 @@
     </section>
     <section class="studio section" id="studio" aria-labelledby="studio-title">
       <div class="studio-copy">
-        <p class="eyebrow">The studio</p>
+        <div class="studio-id"><img src="/embri-selected-logo.png" width="44" height="44" alt=""><p class="eyebrow">The studio</p></div>
         <h2 id="studio-title">Software with a purpose.</h2>
         <p>EmBri is an independent studio. We build apps around specific, everyday jobs so you can do what you came to do and get back to your day.</p>
       </div>
@@ -90,11 +90,10 @@
     </section>
   </main>
   <footer class="footer">
-    <div class="shell footer-inner">
-      <p class="footer-brand"><strong>EmBri</strong> · Independent software studio</p>
-      <nav class="footer-nav" aria-label="Footer">
-        <a href="/help/">Support</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a>
-      </nav>
+    <div class="shell footer-directory">
+      <div class="footer-identity"><a class="brand" href="/" aria-label="EmBri home"><img src="/embri-selected-logo.png" width="38" height="38" alt="">EmBri</a><p>Independent software studio</p></div>
+      <nav class="footer-column" aria-label="App directory"><p>Apps</p><a href="/apps/yoyolog/">YoYo Log</a><a href="/apps/brote/">Brote</a><a href="/apps/biblioteca/">Biblioteca</a></nav>
+      <nav class="footer-column" aria-label="Studio resources"><p>Resources</p><a href="/help/">Support</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></nav>
     </div>
   </footer>
 </body>

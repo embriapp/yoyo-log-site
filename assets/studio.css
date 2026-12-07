@@ -136,3 +136,97 @@ p{margin-bottom:1rem}
  .hero h1{font-size:2.7rem}
  .hero-copy,.product-copy{padding:1.2rem}
 }
+
+/* Studio collection: official product previews, with no runtime dependencies. */
+:root{--paper:#f9f7f2;--porcelain:#fffefa;--line:#e1dbd2}
+.masthead{background:var(--porcelain)}
+.masthead-inner{min-height:76px}
+.primary-nav a{color:#364059}
+.hero{grid-template-columns:minmax(0,1fr) minmax(0,1.04fr);min-height:31rem;background:#152137}
+.hero-copy{align-self:center;padding-block:clamp(2.65rem,6vw,5rem)}
+.hero .eyebrow{display:flex;align-items:center;gap:.6rem;color:#edc5b5}
+.signal,.hero-eyeline>span,.product-art-label>span{width:.42rem;height:.42rem;border-radius:50%;background:#eab394;display:inline-block;flex:none}
+.hero h1{text-wrap:balance}
+.hero-art{min-width:0;min-height:30rem;display:block;background:radial-gradient(ellipse at 48% 30%,#394b70 0%,#22324d 54%,#18243b 88%);overflow:hidden}
+.hero-grid{position:absolute;inset:0;opacity:.35;background:repeating-linear-gradient(0deg,transparent 0 33px,#bacce725 33px 34px),repeating-linear-gradient(90deg,transparent 0 33px,#bacce725 33px 34px);mask-image:radial-gradient(ellipse,#000,transparent 76%)}
+.hero-eyeline,.hero-index{position:absolute;inset-inline:1.6rem;z-index:2;color:#ebecf3;font-size:.62rem;letter-spacing:.16em;font-weight:780}
+.hero-eyeline{top:1.55rem;display:flex;align-items:center;gap:.55rem}
+.hero-index{bottom:1.1rem;display:flex;justify-content:space-between;gap:.4rem;padding:.7rem 0 0;border-top:1px solid #e0e7fa47}
+.hero-screens{position:absolute;inset:0;isolation:isolate;pointer-events:none}
+.hero-screen{position:absolute;top:50%;left:50%;width:clamp(6.6rem,15.5vw,11.85rem);border:1px solid #f6f2efb5;border-radius:clamp(.5rem,1.5vw,1rem);background:#fff;overflow:hidden;box-shadow:0 1.4rem 2.75rem #0a1227b5}
+.hero-screen img{width:100%;height:auto}
+.hero-screen-left{transform:translate(-109%,-48%) rotate(-14deg)}
+.hero-screen-right{transform:translate(7%,-45%) rotate(13deg)}
+.hero-screen-center{transform:translate(-50%,-53%) rotate(-3deg);z-index:1}
+.theme-yoyo{--card:#e8edf9;--app-ink:#263d68;--panel:#222e4d;--flare:#a8c0ee}
+.theme-brote{--card:#e1f1e9;--app-ink:#244a39;--panel:#1a3d33;--flare:#b6ebcd}
+.theme-biblioteca{--card:#f2e6d6;--app-ink:#5e4338;--panel:#4b362f;--flare:#edc7ab}
+.app-card{box-shadow:0 .35rem .65rem #362e2210}
+.app-card-art{min-height:clamp(10.2rem,17vw,13.4rem);display:block;background:linear-gradient(145deg,var(--card),var(--porcelain))}
+.app-card-art .app-icon,.app-number{position:relative;z-index:1}
+.app-card-art .app-icon{width:3.15rem;height:3.15rem;margin-bottom:.65rem}
+.app-card-art .app-number{display:block;margin-left:.1rem;font-size:2.3rem}
+.card-screen{position:absolute;right:11%;top:1.2rem;width:44%;height:auto;border:1px solid #fff;border-radius:.7rem;transform:rotate(-9deg);box-shadow:0 1rem 2rem #17243a45}
+.app-card-content{padding:1.45rem}
+.card-actions a:first-child{background:var(--navy);color:#fff;border-radius:.4rem;padding:.35rem .7rem;text-decoration:none}
+.card-actions a:first-child:hover{text-decoration:underline}
+.studio-id{display:flex;align-items:center;gap:.6rem;margin-bottom:.7rem}
+.studio-id .eyebrow{margin:0}
+.studio-id img{object-fit:contain}
+.help-panel{box-shadow:0 .55rem 1.5rem #362e220a}
+.product{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.product-copy{align-self:center}
+.screen-art{display:block;margin:0;min-width:0;min-height:30rem;padding:0;background:radial-gradient(ellipse at 45% 45%,var(--panel) 30%,#17243b 129%)}
+.screen-art::before,.screen-art::after{width:80%;opacity:.26}
+.screen-art::after{width:100%}
+.product-art-label{position:absolute;top:1.45rem;left:1.35rem;z-index:2;display:flex;align-items:center;gap:.5rem;color:#fff;font-size:.64rem;letter-spacing:.13em;font-weight:780}
+.product-art img.product-screen{position:absolute;top:50%;left:50%;width:clamp(7.5rem,16vw,12rem);height:auto;border-radius:.68rem;border:1px solid #fff8;box-shadow:0 1.25rem 2.5rem #09152280}
+.product-screen-main{transform:translate(-88%,-47%) rotate(-7deg);z-index:1}
+.product-screen-alt{transform:translate(-9%,-44%) rotate(10deg)}
+.support-faq{max-width:46rem;margin:2.6rem 0 1.6rem}
+.support-faq .eyebrow{color:var(--rust)}
+.support-faq h2{font:400 clamp(1.9rem,4vw,2.8rem)/1.1 var(--serif);letter-spacing:-.04em}
+.support-faq details{border-top:1px solid var(--line);padding:.6rem 0}
+.support-faq details:last-child{border-bottom:1px solid var(--line)}
+.support-faq summary{cursor:pointer;padding:.4rem 0;font-weight:760}
+.support-faq summary:focus-visible{outline:3px solid #176aa3;outline-offset:3px}
+.support-faq details p{color:var(--muted);margin:.45rem 0 .25rem}
+.support-faq details p a{color:var(--rust);font-weight:680}
+.footer-directory{display:grid;grid-template-columns:1.55fr 1fr 1fr;gap:1.2rem 2rem;padding-block:2.2rem}
+.footer-identity p{color:#e1d9d1;font-size:.88rem;margin:0}
+.footer-identity .brand{color:#fff}
+.footer-column{display:grid;align-content:start}
+.footer-column p{color:#f6bb9d;font-size:.71rem;letter-spacing:.14em;text-transform:uppercase;font-weight:800;margin:0 0 .3rem}
+.footer-column a{display:inline-flex;align-items:center;justify-self:start;min-height:2.2rem;color:#faf3ea;font-size:.88rem;text-decoration:none}
+.footer-column a:hover{text-decoration:underline}
+@media(max-width:55rem){
+ .hero{min-height:26rem}.hero-art{min-height:26rem}
+ .screen-art{min-height:24rem}
+ .hero-eyeline,.hero-index{inset-inline:1rem}
+ .card-screen{right:7%;width:47%}
+}
+@media(max-width:43rem){
+ .hero,.product{grid-template-columns:1fr}
+ .hero-copy{padding:2rem 1.5rem 1.55rem}
+ .hero-art{min-height:17.2rem}
+ .hero-screen{width:6.4rem}
+ .hero-eyeline{top:.65rem}
+ .hero-index{bottom:.5rem}
+ .hero-screen-left{transform:translate(-109%,-47%) rotate(-14deg)}
+ .hero-screen-right{transform:translate(7%,-44%) rotate(13deg)}
+ .hero-screen-center{transform:translate(-50%,-49%) rotate(-3deg)}
+ .app-card-art{min-height:10rem}
+ .card-screen{width:clamp(7.2rem,43vw,11rem);right:12%}
+ .screen-art{min-height:20.4rem}
+ .product-art img.product-screen{width:clamp(6.3rem,29vw,9rem)}
+ .product-art-label{top:.7rem;left:.9rem}
+ .footer-directory{grid-template-columns:1fr 1fr}
+ .footer-identity{grid-column:1/-1}
+}
+@media(max-width:23rem){
+ .hero-art{min-height:15.5rem}
+ .hero-screen{width:5.8rem}
+ .hero-copy{padding-inline:1.15rem}
+ .hero-index{letter-spacing:.1em}
+ .screen-art{min-height:17rem}
+}
