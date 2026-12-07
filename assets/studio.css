@@ -248,3 +248,10 @@ p{margin-bottom:1rem}
 }
 
 .hero h1.hero-tagline{max-width:none;font-size:clamp(2.55rem,5.2vw,5.2rem)}
+
+/* A little more room for the studio mark, without crowding mobile navigation. */
+.masthead .brand img{width:56px;height:56px}
+.footer-identity .brand{gap:.65rem}
+.footer-identity .brand img{width:44px;height:44px;padding:5px;border-radius:50%;background:var(--porcelain)}
+@media(max-width:43rem){.masthead .brand img{width:48px;height:48px}}
+@media(max-width:23rem){.masthead .brand img{width:44px;height:44px}}
