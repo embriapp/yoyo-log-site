@@ -255,3 +255,11 @@ p{margin-bottom:1rem}
 .footer-identity .brand img{width:44px;height:44px;padding:5px;border-radius:50%;background:var(--porcelain)}
 @media(max-width:43rem){.masthead .brand img{width:48px;height:48px}}
 @media(max-width:23rem){.masthead .brand img{width:44px;height:44px}}
+
+/* Warm stone and midnight navy frame the bronze-and-navy monogram. */
+:root{--paper:#f7f3ed;--porcelain:#fffdf9;--navy:#172538;--line:#e3dacf}
+.masthead{background:linear-gradient(105deg,#eee6dd 0%,#f7f2eb 37%,#fcf9f4 100%)}
+.hero{background:#172538}
+.hero-art{background:radial-gradient(ellipse at 47% 33%,#3b5068 0%,#25374c 55%,#172538 90%)}
+.hero .button-main{background:#ecc2a8;color:#2e211c}
+.footer-identity .brand img{background:#f5eee5}
