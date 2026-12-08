@@ -263,16 +263,3 @@ p{margin-bottom:1rem}
 .hero-art{background:radial-gradient(ellipse at 47% 33%,#3b5068 0%,#25374c 55%,#172538 90%)}
 .hero .button-main{background:#ecc2a8;color:#2e211c}
 .footer-identity .brand img{background:#f5eee5}
-
-/* Keep the homepage still until someone chooses to play the studio film. */
-.studio{grid-template-areas:"intro film" "help film";grid-template-rows:auto 1fr;row-gap:1.2rem}
-.studio-copy{grid-area:intro}
-.studio>.help-panel{grid-area:help;max-width:30rem}
-.studio-film{grid-area:film;align-self:center;justify-self:center;width:min(100%,20rem);margin:0;padding:.65rem;border:1px solid var(--line);border-radius:1rem;background:var(--porcelain)}
-.studio-film video{display:block;width:100%;height:auto;aspect-ratio:1;border-radius:.6rem;background:#e8e3df}
-.studio-film video:focus-visible{outline:3px solid #176aa3;outline-offset:3px}
-.studio-film figcaption{padding:.65rem .35rem .1rem;color:var(--muted);font-size:.8rem;font-weight:700}
-@media(max-width:43rem){
- .studio{grid-template-areas:"intro" "film" "help";grid-template-rows:auto}
- .studio-film{justify-self:start}
-}
