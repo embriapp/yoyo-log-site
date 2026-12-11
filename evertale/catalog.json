@@ -1,0 +1,860 @@
+[
+  {
+    "id": "pd-peter-rabbit",
+    "title": "The Tale of Peter Rabbit",
+    "author": "Beatrix Potter",
+    "illustrator": "Beatrix Potter",
+    "description": "The Tale of Peter Rabbit (1902) — Illustrated classic public-domain edition.",
+    "artwork": "lantern",
+    "orientation": "portrait",
+    "coverImageURL": "covers/pg-14838.jpg",
+    "ageRange": "3–5",
+    "readingLevel": "Read to Me",
+    "language": "en",
+    "themes": [
+      "Adventure",
+      "Family",
+      "Courage"
+    ],
+    "contentSource": "Project Gutenberg #14838 (PG trademark stripped)",
+    "license": "Public Domain (Published 1902)",
+    "attribution": "By Beatrix Potter, illustrated by Beatrix Potter (1902). Public domain.",
+    "downloadURL": "books/pd-peter-rabbit.pdf",
+    "expectedSHA256": "efc4b2f9849607b9411950247a18c4d4143f2f327d276a54d45bfe2c73539513",
+    "version": "1.0",
+    "availability": "available",
+    "pricing": {
+      "free": {}
+    },
+    "isFeatured": true,
+    "isEmBriOriginal": false,
+    "isSampleContent": false,
+    "pageCount": 39,
+    "publicationYear": 1902,
+    "territories": "Worldwide (US, UK, EU, CA, AU)",
+    "collectionTag": "Public Domain Classics",
+    "pages": [
+      {
+        "pageID": "pd-peter-rabbit-1",
+        "text": "The Tale of Peter Rabbit",
+        "illustrationNote": "Cover",
+        "layout": "illustratedTop"
+      }
+    ]
+  },
+  {
+    "id": "pd-benjamin-bunny",
+    "title": "The Tale of Benjamin Bunny",
+    "author": "Beatrix Potter",
+    "illustrator": "Beatrix Potter",
+    "description": "The Tale of Benjamin Bunny (1904) — Illustrated classic public-domain edition.",
+    "artwork": "lantern",
+    "orientation": "portrait",
+    "coverImageURL": "covers/pg-14407.jpg",
+    "ageRange": "3–5",
+    "readingLevel": "Read to Me",
+    "language": "en",
+    "themes": [
+      "Adventure",
+      "Family",
+      "Friendship"
+    ],
+    "contentSource": "Project Gutenberg #14407 (PG trademark stripped)",
+    "license": "Public Domain (Published 1904)",
+    "attribution": "By Beatrix Potter, illustrated by Beatrix Potter (1904). Public domain.",
+    "downloadURL": "books/pd-benjamin-bunny.pdf",
+    "expectedSHA256": "4fbe58097bbec8b1859ca0da7344e3105fbcec298322fb6e5109a81cda5395f8",
+    "version": "1.0",
+    "availability": "available",
+    "pricing": {
+      "free": {}
+    },
+    "isFeatured": false,
+    "isEmBriOriginal": false,
+    "isSampleContent": false,
+    "pageCount": 51,
+    "publicationYear": 1904,
+    "territories": "Worldwide (US, UK, EU, CA, AU)",
+    "collectionTag": "Public Domain Classics",
+    "pages": [
+      {
+        "pageID": "pd-benjamin-bunny-1",
+        "text": "The Tale of Benjamin Bunny",
+        "illustrationNote": "Cover",
+        "layout": "illustratedTop"
+      }
+    ]
+  },
+  {
+    "id": "pd-jemima-puddle-duck",
+    "title": "The Tale of Jemima Puddle-Duck",
+    "author": "Beatrix Potter",
+    "illustrator": "Beatrix Potter",
+    "description": "The Tale of Jemima Puddle-Duck (1908) — Illustrated classic public-domain edition.",
+    "artwork": "lantern",
+    "orientation": "portrait",
+    "coverImageURL": "covers/pg-14814.jpg",
+    "ageRange": "3–5",
+    "readingLevel": "Early Reader",
+    "language": "en",
+    "themes": [
+      "Adventure",
+      "Courage",
+      "Kindness"
+    ],
+    "contentSource": "Project Gutenberg #14814 (PG trademark stripped)",
+    "license": "Public Domain (Published 1908)",
+    "attribution": "By Beatrix Potter, illustrated by Beatrix Potter (1908). Public domain.",
+    "downloadURL": "books/pd-jemima-puddle-duck.pdf",
+    "expectedSHA256": "39de8be54a4703a9f92fd3c2f508e743485c7ac8a7511dd043043a7ac40bfd6a",
+    "version": "1.0",
+    "availability": "available",
+    "pricing": {
+      "free": {}
+    },
+    "isFeatured": false,
+    "isEmBriOriginal": false,
+    "isSampleContent": false,
+    "pageCount": 56,
+    "publicationYear": 1908,
+    "territories": "Worldwide (US, UK, EU, CA, AU)",
+    "collectionTag": "Public Domain Classics",
+    "pages": [
+      {
+        "pageID": "pd-jemima-puddle-duck-1",
+        "text": "The Tale of Jemima Puddle-Duck",
+        "illustrationNote": "Cover",
+        "layout": "illustratedTop"
+      }
+    ]
+  },
+  {
+    "id": "pd-squirrel-nutkin",
+    "title": "The Tale of Squirrel Nutkin",
+    "author": "Beatrix Potter",
+    "illustrator": "Beatrix Potter",
+    "description": "The Tale of Squirrel Nutkin (1903) — Illustrated classic public-domain edition.",
+    "artwork": "lantern",
+    "orientation": "portrait",
+    "coverImageURL": "covers/pg-14872.jpg",
+    "ageRange": "3–5",
+    "readingLevel": "Early Reader",
+    "language": "en",
+    "themes": [
+      "Adventure",
+      "Learning",
+      "Kindness"
+    ],
+    "contentSource": "Project Gutenberg #14872 (PG trademark stripped)",
+    "license": "Public Domain (Published 1903)",
+    "attribution": "By Beatrix Potter, illustrated by Beatrix Potter (1903). Public domain.",
+    "downloadURL": "books/pd-squirrel-nutkin.pdf",
+    "expectedSHA256": "b156cbd793b2d018450e998c390d2e77cc69222ec353799ee85633b132e44edf",
+    "version": "1.0",
+    "availability": "available",
+    "pricing": {
+      "free": {}
+    },
+    "isFeatured": false,
+    "isEmBriOriginal": false,
+    "isSampleContent": false,
+    "pageCount": 51,
+    "publicationYear": 1903,
+    "territories": "Worldwide (US, UK, EU, CA, AU)",
+    "collectionTag": "Public Domain Classics",
+    "pages": [
+      {
+        "pageID": "pd-squirrel-nutkin-1",
+        "text": "The Tale of Squirrel Nutkin",
+        "illustrationNote": "Cover",
+        "layout": "illustratedTop"
+      }
+    ]
+  },
+  {
+    "id": "pd-tom-kitten",
+    "title": "The Tale of Tom Kitten",
+    "author": "Beatrix Potter",
+    "illustrator": "Beatrix Potter",
+    "description": "The Tale of Tom Kitten (1907) — Illustrated classic public-domain edition.",
+    "artwork": "lantern",
+    "orientation": "portrait",
+    "coverImageURL": "covers/pg-14837.jpg",
+    "ageRange": "0–3",
+    "readingLevel": "Read to Me",
+    "language": "en",
+    "themes": [
+      "Family",
+      "Emotions"
+    ],
+    "contentSource": "Project Gutenberg #14837 (PG trademark stripped)",
+    "license": "Public Domain (Published 1907)",
+    "attribution": "By Beatrix Potter, illustrated by Beatrix Potter (1907). Public domain.",
+    "downloadURL": "books/pd-tom-kitten.pdf",
+    "expectedSHA256": "5c11be646a3715ac1a2c7b1d7b4d36171a2d54f57b94fb4c4bccae9302f82729",
+    "version": "1.0",
+    "availability": "available",
+    "pricing": {
+      "free": {}
+    },
+    "isFeatured": false,
+    "isEmBriOriginal": false,
+    "isSampleContent": false,
+    "pageCount": 44,
+    "publicationYear": 1907,
+    "territories": "Worldwide (US, UK, EU, CA, AU)",
+    "collectionTag": "Public Domain Classics",
+    "pages": [
+      {
+        "pageID": "pd-tom-kitten-1",
+        "text": "The Tale of Tom Kitten",
+        "illustrationNote": "Cover",
+        "layout": "illustratedTop"
+      }
+    ]
+  },
+  {
+    "id": "pd-a-apple-pie",
+    "title": "A Apple Pie",
+    "author": "Kate Greenaway",
+    "illustrator": "Kate Greenaway",
+    "description": "A Apple Pie (1886) — Illustrated classic public-domain edition.",
+    "artwork": "lantern",
+    "orientation": "portrait",
+    "coverImageURL": "covers/pg-15809.jpg",
+    "ageRange": "0–3",
+    "readingLevel": "Read to Me",
+    "language": "en",
+    "themes": [
+      "Learning",
+      "Kindness",
+      "Family"
+    ],
+    "contentSource": "Project Gutenberg #15809 (PG trademark stripped)",
+    "license": "Public Domain (Published 1886)",
+    "attribution": "By Kate Greenaway, illustrated by Kate Greenaway (1886). Public domain.",
+    "downloadURL": "books/pd-a-apple-pie.pdf",
+    "expectedSHA256": "8fadee36e826602fddb5987587969bd553d958f449b5b75720444eb061ef09bd",
+    "version": "1.0",
+    "availability": "available",
+    "pricing": {
+      "free": {}
+    },
+    "isFeatured": false,
+    "isEmBriOriginal": false,
+    "isSampleContent": false,
+    "pageCount": 22,
+    "publicationYear": 1886,
+    "territories": "Worldwide",
+    "collectionTag": "Public Domain Classics",
+    "pages": [
+      {
+        "pageID": "pd-a-apple-pie-1",
+        "text": "A Apple Pie",
+        "illustrationNote": "Cover",
+        "layout": "illustratedTop"
+      }
+    ]
+  },
+  {
+    "id": "pd-real-mother-goose",
+    "title": "The Real Mother Goose",
+    "author": "Traditional",
+    "illustrator": "Blanche Fisher Wright",
+    "description": "The Real Mother Goose (1916) — Illustrated classic public-domain edition.",
+    "artwork": "lantern",
+    "orientation": "portrait",
+    "coverImageURL": "covers/pg-10607.jpg",
+    "ageRange": "0–3",
+    "readingLevel": "Read to Me",
+    "language": "en",
+    "themes": [
+      "Bedtime",
+      "Family",
+      "Learning"
+    ],
+    "contentSource": "Project Gutenberg #10607 (PG trademark stripped)",
+    "license": "Public Domain (Published 1916)",
+    "attribution": "By Traditional, illustrated by Blanche Fisher Wright (1916). Public domain.",
+    "downloadURL": "books/pd-real-mother-goose.pdf",
+    "expectedSHA256": "b6f009214e100c1dc415ff83dd87eab1625f8a4891ebb954e8ab8900ba8b97bd",
+    "version": "1.0",
+    "availability": "available",
+    "pricing": {
+      "free": {}
+    },
+    "isFeatured": false,
+    "isEmBriOriginal": false,
+    "isSampleContent": false,
+    "pageCount": 174,
+    "publicationYear": 1916,
+    "territories": "Worldwide (US, UK, EU, CA, AU)",
+    "collectionTag": "Public Domain Classics",
+    "pages": [
+      {
+        "pageID": "pd-real-mother-goose-1",
+        "text": "The Real Mother Goose",
+        "illustrationNote": "Cover",
+        "layout": "illustratedTop"
+      }
+    ]
+  },
+  {
+    "id": "pd-raton-perez",
+    "title": "Ratón Pérez: cuento infantil",
+    "author": "Luis Coloma",
+    "illustrator": "Mariano Pedrero",
+    "description": "Ratón Pérez: cuento infantil (1902) — Illustrated classic public-domain edition.",
+    "artwork": "lantern",
+    "orientation": "portrait",
+    "coverImageURL": "covers/pg-36558.jpg",
+    "ageRange": "5–8",
+    "readingLevel": "Early Reader",
+    "language": "es",
+    "themes": [
+      "Bedtime",
+      "Kindness",
+      "Culture"
+    ],
+    "contentSource": "Project Gutenberg #36558 (PG trademark stripped)",
+    "license": "Public Domain (Published 1902)",
+    "attribution": "By Luis Coloma, illustrated by Mariano Pedrero (1902). Public domain.",
+    "downloadURL": "books/pd-raton-perez.pdf",
+    "expectedSHA256": "a13818fe97bbf14aa2353a592138b94464d7bef4c6917b60d0ca67849927295b",
+    "version": "1.0",
+    "availability": "available",
+    "pricing": {
+      "free": {}
+    },
+    "isFeatured": true,
+    "isEmBriOriginal": false,
+    "isSampleContent": false,
+    "pageCount": 76,
+    "publicationYear": 1902,
+    "territories": "Mundial (US, ES, LATAM)",
+    "collectionTag": "Public Domain Classics",
+    "pages": [
+      {
+        "pageID": "pd-raton-perez-1",
+        "text": "Ratón Pérez: cuento infantil",
+        "illustrationNote": "Cover",
+        "layout": "illustratedTop"
+      }
+    ]
+  },
+  {
+    "id": "pd-la-edad-de-oro",
+    "title": "La Edad de Oro",
+    "author": "José Martí",
+    "illustrator": "Historical Edition",
+    "description": "La Edad de Oro (1889) — Illustrated classic public-domain edition.",
+    "artwork": "lantern",
+    "orientation": "portrait",
+    "coverImageURL": "covers/pg-19898.jpg",
+    "ageRange": "8+",
+    "readingLevel": "Independent",
+    "language": "es",
+    "themes": [
+      "Culture",
+      "Learning",
+      "Family"
+    ],
+    "contentSource": "Project Gutenberg #19898 (PG trademark stripped)",
+    "license": "Public Domain (Published 1889)",
+    "attribution": "By José Martí, illustrated by Historical Edition (1889). Public domain.",
+    "downloadURL": "books/pd-la-edad-de-oro.pdf",
+    "expectedSHA256": "848ec2a57f826cf4836f3fb31e9d45d447c177a9a2dfc210f5faae2a00bba5b0",
+    "version": "1.0",
+    "availability": "available",
+    "pricing": {
+      "free": {}
+    },
+    "isFeatured": false,
+    "isEmBriOriginal": false,
+    "isSampleContent": false,
+    "pageCount": 245,
+    "publicationYear": 1889,
+    "territories": "Mundial",
+    "collectionTag": "Public Domain Classics",
+    "pages": [
+      {
+        "pageID": "pd-la-edad-de-oro-1",
+        "text": "La Edad de Oro",
+        "illustrationNote": "Cover",
+        "layout": "illustratedTop"
+      }
+    ]
+  },
+  {
+    "id": "pd-mrs-tiggy-winkle",
+    "title": "The Tale of Mrs. Tiggy-Winkle",
+    "author": "Beatrix Potter",
+    "illustrator": "Beatrix Potter",
+    "description": "Little Lucie discovers Mrs. Tiggy-Winkle, the tidy hedgehog washerwoman living inside a grassy hillside.",
+    "artwork": "forest",
+    "orientation": "portrait",
+    "coverImageURL": "covers/pg-15137.jpg",
+    "ageRange": "3–5",
+    "readingLevel": "Read to Me",
+    "language": "en",
+    "themes": [
+      "Kindness",
+      "Family",
+      "Adventure"
+    ],
+    "contentSource": "Project Gutenberg #15137 (PG trademark stripped)",
+    "license": "Public Domain (Published 1905; Beatrix Potter d. 1943)",
+    "attribution": "Text & illustrations by Beatrix Potter (1905). Public domain.",
+    "downloadURL": "books/pd-mrs-tiggy-winkle.pdf",
+    "expectedSHA256": "a5240689fadb35a097bcfa7428ae71aed00489cbad1bade39b064763c025381a",
+    "version": "1.0",
+    "availability": "available",
+    "pricing": {
+      "free": {}
+    },
+    "isFeatured": false,
+    "isEmBriOriginal": false,
+    "isSampleContent": false,
+    "pageCount": 52,
+    "publicationYear": 1905,
+    "territories": "Worldwide (US, UK, EU, CA, AU)",
+    "collectionTag": "Public Domain Classics",
+    "pages": [
+      {
+        "pageID": "pd-mrs-tiggy-winkle-1",
+        "text": "The Tale of Mrs. Tiggy-Winkle",
+        "illustrationNote": "Cover",
+        "layout": "illustratedTop"
+      }
+    ]
+  },
+  {
+    "id": "pd-two-bad-mice",
+    "title": "The Tale of Two Bad Mice",
+    "author": "Beatrix Potter",
+    "illustrator": "Beatrix Potter",
+    "description": "Tom Thumb and Hunca Munca explore a charming dollhouse while the dolls are away for a drive.",
+    "artwork": "lantern",
+    "orientation": "portrait",
+    "coverImageURL": "covers/pg-45264.jpg",
+    "ageRange": "3–5",
+    "readingLevel": "Read to Me",
+    "language": "en",
+    "themes": [
+      "Adventure",
+      "Family"
+    ],
+    "contentSource": "Project Gutenberg #45264 (PG trademark stripped)",
+    "license": "Public Domain (Published 1904; Beatrix Potter d. 1943)",
+    "attribution": "Text & illustrations by Beatrix Potter (1904). Public domain.",
+    "downloadURL": "books/pd-two-bad-mice.pdf",
+    "expectedSHA256": "70f02fd35ab9c1264418f88b0e804fc5cdaeb4e4c31a3dc28b835c1715d0a602",
+    "version": "1.0",
+    "availability": "available",
+    "pricing": {
+      "free": {}
+    },
+    "isFeatured": false,
+    "isEmBriOriginal": false,
+    "isSampleContent": false,
+    "pageCount": 35,
+    "publicationYear": 1904,
+    "territories": "Worldwide (US, UK, EU, CA, AU)",
+    "collectionTag": "Public Domain Classics",
+    "pages": [
+      {
+        "pageID": "pd-two-bad-mice-1",
+        "text": "The Tale of Two Bad Mice",
+        "illustrationNote": "Cover",
+        "layout": "illustratedTop"
+      }
+    ]
+  },
+  {
+    "id": "pd-johnny-town-mouse",
+    "title": "The Tale of Johnny Town-Mouse",
+    "author": "Beatrix Potter",
+    "illustrator": "Beatrix Potter",
+    "description": "Country mouse Timmy Willie and city mouse Johnny Town-Mouse trade homes and discover where they belong.",
+    "artwork": "littleFox",
+    "orientation": "portrait",
+    "coverImageURL": "covers/pg-15284.jpg",
+    "ageRange": "3–5",
+    "readingLevel": "Early Reader",
+    "language": "en",
+    "themes": [
+      "Friendship",
+      "Kindness",
+      "Adventure"
+    ],
+    "contentSource": "Project Gutenberg #15284 (PG trademark stripped)",
+    "license": "Public Domain (Published 1918; Beatrix Potter d. 1943)",
+    "attribution": "Text & illustrations by Beatrix Potter (1918). Public domain.",
+    "downloadURL": "books/pd-johnny-town-mouse.pdf",
+    "expectedSHA256": "bdc78d8cf9a152a003be2294cf36eb79375db3b24504d5c2e20c903e4302f4a7",
+    "version": "1.0",
+    "availability": "available",
+    "pricing": {
+      "free": {}
+    },
+    "isFeatured": false,
+    "isEmBriOriginal": false,
+    "isSampleContent": false,
+    "pageCount": 43,
+    "publicationYear": 1918,
+    "territories": "Worldwide (US, UK, EU, CA, AU)",
+    "collectionTag": "Public Domain Classics",
+    "pages": [
+      {
+        "pageID": "pd-johnny-town-mouse-1",
+        "text": "The Tale of Johnny Town-Mouse",
+        "illustrationNote": "Cover",
+        "layout": "illustratedTop"
+      }
+    ]
+  },
+  {
+    "id": "pd-flopsy-bunnies",
+    "title": "The Tale of the Flopsy Bunnies",
+    "author": "Beatrix Potter",
+    "illustrator": "Beatrix Potter",
+    "description": "Benjamin Bunny and Flopsy's six little bunnies drift off to sleep in a sunny garden until Thomasina Tittlemouse helps them home.",
+    "artwork": "forest",
+    "orientation": "portrait",
+    "coverImageURL": "covers/pg-14220.jpg",
+    "ageRange": "3–5",
+    "readingLevel": "Read to Me",
+    "language": "en",
+    "themes": [
+      "Family",
+      "Bedtime",
+      "Kindness"
+    ],
+    "contentSource": "Project Gutenberg #14220 (PG trademark stripped)",
+    "license": "Public Domain (Published 1909; Beatrix Potter d. 1943)",
+    "attribution": "Text & illustrations by Beatrix Potter (1909). Public domain.",
+    "downloadURL": "books/pd-flopsy-bunnies.pdf",
+    "expectedSHA256": "76e143af68ed768bcd5896f6b23427621294d991ac93a22b93bb65c69893069c",
+    "version": "1.0",
+    "availability": "available",
+    "pricing": {
+      "free": {}
+    },
+    "isFeatured": false,
+    "isEmBriOriginal": false,
+    "isSampleContent": false,
+    "pageCount": 55,
+    "publicationYear": 1909,
+    "territories": "Worldwide (US, UK, EU, CA, AU)",
+    "collectionTag": "Public Domain Classics",
+    "pages": [
+      {
+        "pageID": "pd-flopsy-bunnies-1",
+        "text": "The Tale of the Flopsy Bunnies",
+        "illustrationNote": "Cover",
+        "layout": "illustratedTop"
+      }
+    ]
+  },
+  {
+    "id": "pd-babys-own-aesop",
+    "title": "The Baby's Own Aesop",
+    "author": "Aesop",
+    "illustrator": "Walter Crane",
+    "description": "Aesop's fables condensed in playful rhymes with Walter Crane's celebrated Victorian woodblock illustrations.",
+    "artwork": "pocketWatch",
+    "orientation": "portrait",
+    "coverImageURL": "covers/pg-25433.jpg",
+    "ageRange": "3–5",
+    "readingLevel": "Read to Me",
+    "language": "en",
+    "themes": [
+      "Kindness",
+      "Learning",
+      "Courage"
+    ],
+    "contentSource": "Project Gutenberg #25433 (PG trademark stripped)",
+    "license": "Public Domain (Published 1887; Walter Crane d. 1915)",
+    "attribution": "Illustrated by Walter Crane (1887). Public domain worldwide.",
+    "downloadURL": "books/pd-babys-own-aesop.pdf",
+    "expectedSHA256": "b9ece2822cc8b1ee0b0870b42e1a0cc76f7585f88ef54a471046f239b0b42911",
+    "version": "1.0",
+    "availability": "available",
+    "pricing": {
+      "free": {}
+    },
+    "isFeatured": false,
+    "isEmBriOriginal": false,
+    "isSampleContent": false,
+    "pageCount": 113,
+    "publicationYear": 1887,
+    "territories": "Worldwide",
+    "collectionTag": "Public Domain Classics",
+    "pages": [
+      {
+        "pageID": "pd-babys-own-aesop-1",
+        "text": "The Baby's Own Aesop",
+        "illustrationNote": "Cover",
+        "layout": "illustratedTop"
+      }
+    ]
+  },
+  {
+    "id": "pd-babys-opera",
+    "title": "The Baby's Opera",
+    "author": "Traditional",
+    "illustrator": "Walter Crane",
+    "description": "Old nursery rhymes and gentle lullabies set to illustrated borders by Walter Crane.",
+    "artwork": "starrySky",
+    "orientation": "portrait",
+    "coverImageURL": "covers/pg-25418.jpg",
+    "ageRange": "0–3",
+    "readingLevel": "Read to Me",
+    "language": "en",
+    "themes": [
+      "Bedtime",
+      "Family",
+      "Culture"
+    ],
+    "contentSource": "Project Gutenberg #25418 (PG trademark stripped)",
+    "license": "Public Domain (Published 1877; Walter Crane d. 1915)",
+    "attribution": "Illustrated by Walter Crane (1877). Public domain worldwide.",
+    "downloadURL": "books/pd-babys-opera.pdf",
+    "expectedSHA256": "e70360a2dfebb5783d30f161aebf5f38de9576f1990b0bf3bb668e964447a70c",
+    "version": "1.0",
+    "availability": "available",
+    "pricing": {
+      "free": {}
+    },
+    "isFeatured": false,
+    "isEmBriOriginal": false,
+    "isSampleContent": false,
+    "pageCount": 97,
+    "publicationYear": 1877,
+    "territories": "Worldwide",
+    "collectionTag": "Public Domain Classics",
+    "pages": [
+      {
+        "pageID": "pd-babys-opera-1",
+        "text": "The Baby's Opera",
+        "illustrationNote": "Cover",
+        "layout": "illustratedTop"
+      }
+    ]
+  },
+  {
+    "id": "pd-under-the-window",
+    "title": "Under the Window",
+    "author": "Kate Greenaway",
+    "illustrator": "Kate Greenaway",
+    "description": "Gentle verses and delicate garden illustrations celebrating childhood play and quiet wonder.",
+    "artwork": "moonCloud",
+    "orientation": "portrait",
+    "coverImageURL": "covers/pg-22888.jpg",
+    "ageRange": "3–5",
+    "readingLevel": "Read to Me",
+    "language": "en",
+    "themes": [
+      "Family",
+      "Emotions",
+      "Bedtime"
+    ],
+    "contentSource": "Project Gutenberg #22888 (PG trademark stripped)",
+    "license": "Public Domain (Published 1878; Kate Greenaway d. 1901)",
+    "attribution": "Written & illustrated by Kate Greenaway (1878). Public domain worldwide.",
+    "downloadURL": "books/pd-under-the-window.pdf",
+    "expectedSHA256": "f42bff6d2bec8f669cd481776cc4dddf79e8b8279d5f2c57d16b2e5fb57a6b3a",
+    "version": "1.0",
+    "availability": "available",
+    "pricing": {
+      "free": {}
+    },
+    "isFeatured": false,
+    "isEmBriOriginal": false,
+    "isSampleContent": false,
+    "pageCount": 113,
+    "publicationYear": 1878,
+    "territories": "Worldwide",
+    "collectionTag": "Public Domain Classics",
+    "pages": [
+      {
+        "pageID": "pd-under-the-window-1",
+        "text": "Under the Window",
+        "illustrationNote": "Cover",
+        "layout": "illustratedTop"
+      }
+    ]
+  },
+  {
+    "id": "pd-hey-diddle-diddle",
+    "title": "Hey Diddle Diddle Picture Book",
+    "author": "Traditional",
+    "illustrator": "Randolph Caldecott",
+    "description": "Randolph Caldecott's lively picture-book collection of classic rhymes, including Hey Diddle Diddle and Baby Bunting.",
+    "artwork": "starrySky",
+    "orientation": "portrait",
+    "coverImageURL": "covers/pg-19177.jpg",
+    "ageRange": "0–3",
+    "readingLevel": "Read to Me",
+    "language": "en",
+    "themes": [
+      "Bedtime",
+      "Family",
+      "Learning"
+    ],
+    "contentSource": "Project Gutenberg #19177 (PG trademark stripped)",
+    "license": "Public Domain (Published 1882; Randolph Caldecott d. 1886)",
+    "attribution": "Illustrated by Randolph Caldecott (1882). Public domain worldwide.",
+    "downloadURL": "books/pd-hey-diddle-diddle.pdf",
+    "expectedSHA256": "61f3fdc1509830ba67e7f2f48ae45ef4ccc6837ec9e9ae278b942a4eda2b2cc6",
+    "version": "1.0",
+    "availability": "available",
+    "pricing": {
+      "free": {}
+    },
+    "isFeatured": false,
+    "isEmBriOriginal": false,
+    "isSampleContent": false,
+    "pageCount": 28,
+    "publicationYear": 1882,
+    "territories": "Worldwide",
+    "collectionTag": "Public Domain Classics",
+    "pages": [
+      {
+        "pageID": "pd-hey-diddle-diddle-1",
+        "text": "Hey Diddle Diddle Picture Book",
+        "illustrationNote": "Cover",
+        "layout": "illustratedTop"
+      }
+    ]
+  },
+  {
+    "id": "pd-fabulas-samaniego",
+    "title": "Fábulas en Verso",
+    "author": "Félix María Samaniego",
+    "illustrator": "Historical Engravings",
+    "description": "Fábulas clásicas en verso con más de doscientos grabados históricos para leer en familia.",
+    "artwork": "forest",
+    "orientation": "portrait",
+    "coverImageURL": "covers/pg-55206.jpg",
+    "ageRange": "5–8",
+    "readingLevel": "Early Reader",
+    "language": "es",
+    "themes": [
+      "Kindness",
+      "Learning",
+      "Culture"
+    ],
+    "contentSource": "Project Gutenberg #55206 (PG trademark stripped)",
+    "license": "Dominio Público (Publicado 1781; Félix María Samaniego m. 1801)",
+    "attribution": "Escrito por Félix María Samaniego (1781). Dominio público mundial.",
+    "downloadURL": "books/pd-fabulas-samaniego.pdf",
+    "expectedSHA256": "91db6502787c57e09a16db9d5c898b17c13ae47b699a93b5e5ed4450aab52815",
+    "version": "1.0",
+    "availability": "available",
+    "pricing": {
+      "free": {}
+    },
+    "isFeatured": false,
+    "isEmBriOriginal": false,
+    "isSampleContent": false,
+    "pageCount": 308,
+    "publicationYear": 1781,
+    "territories": "Mundial",
+    "collectionTag": "Public Domain Classics",
+    "pages": [
+      {
+        "pageID": "pd-fabulas-samaniego-1",
+        "text": "Fábulas en Verso",
+        "illustrationNote": "Cover",
+        "layout": "illustratedTop"
+      }
+    ]
+  },
+  {
+    "id": "pd-fabulas-iriarte",
+    "title": "Fábulas Literarias",
+    "author": "Tomás de Iriarte",
+    "illustrator": "Historical Edition",
+    "description": "Breves fábulas en verso llenas de ingenio, música y enseñanzas sobre el esfuerzo y la amistad.",
+    "artwork": "pocketWatch",
+    "orientation": "portrait",
+    "coverImageURL": "covers/pg-29497.jpg",
+    "ageRange": "8+",
+    "readingLevel": "Independent",
+    "language": "es",
+    "themes": [
+      "Learning",
+      "Culture",
+      "Courage"
+    ],
+    "contentSource": "Project Gutenberg #29497 (PG trademark stripped)",
+    "license": "Dominio Público (Publicado 1782; Tomás de Iriarte m. 1791)",
+    "attribution": "Escrito por Tomás de Iriarte (1782). Dominio público mundial.",
+    "downloadURL": "books/pd-fabulas-iriarte.pdf",
+    "expectedSHA256": "327304432ae570da1514d7ef4ffbd8b43a890661eb8f30d93dcd6e47bbf0cb9b",
+    "version": "1.0",
+    "availability": "available",
+    "pricing": {
+      "free": {}
+    },
+    "isFeatured": false,
+    "isEmBriOriginal": false,
+    "isSampleContent": false,
+    "pageCount": 15,
+    "publicationYear": 1782,
+    "territories": "Mundial",
+    "collectionTag": "Public Domain Classics",
+    "pages": [
+      {
+        "pageID": "pd-fabulas-iriarte-1",
+        "text": "Fábulas Literarias",
+        "illustrationNote": "Cover",
+        "layout": "illustratedTop"
+      }
+    ]
+  },
+  {
+    "id": "pd-cuentos-de-navidad",
+    "title": "Cuentos de Navidad y Reyes",
+    "author": "Emilia Pardo Bazán",
+    "illustrator": "Historical Edition",
+    "description": "Relatos entrañables de invierno, hogar y generosidad escritos por Emilia Pardo Bazán.",
+    "artwork": "moonCloud",
+    "orientation": "portrait",
+    "coverImageURL": "covers/pg-55812.jpg",
+    "ageRange": "8+",
+    "readingLevel": "Independent",
+    "language": "es",
+    "themes": [
+      "Family",
+      "Kindness",
+      "Bedtime"
+    ],
+    "contentSource": "Project Gutenberg #55812 (PG trademark stripped)",
+    "license": "Dominio Público (Publicado 1900; Emilia Pardo Bazán m. 1921)",
+    "attribution": "Escrito por Emilia Pardo Bazán (1900). Dominio público mundial.",
+    "downloadURL": "books/pd-cuentos-de-navidad.pdf",
+    "expectedSHA256": "3dcef4f96b47b8f83be6c5b7caae9652c26bdd5756f4db6cb4d8f6cdfca9eba2",
+    "version": "1.0",
+    "availability": "available",
+    "pricing": {
+      "free": {}
+    },
+    "isFeatured": false,
+    "isEmBriOriginal": false,
+    "isSampleContent": false,
+    "pageCount": 342,
+    "publicationYear": 1900,
+    "territories": "Mundial",
+    "collectionTag": "Public Domain Classics",
+    "pages": [
+      {
+        "pageID": "pd-cuentos-de-navidad-1",
+        "text": "Cuentos de Navidad y Reyes",
+        "illustrationNote": "Cover",
+        "layout": "illustratedTop"
+      }
+    ]
+  }
+]
