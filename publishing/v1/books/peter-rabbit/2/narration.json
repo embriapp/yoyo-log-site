@@ -1,0 +1,200 @@
+{
+  "narrationSchemaVersion": 1,
+  "bookId": "peter-rabbit",
+  "bookVersion": 2,
+  "bookManifestSha256": "a616195a0089891579358b40f911817ea898da2517e138d2531e0965d60b6d4b",
+  "tracks": [
+    {
+      "pageId": "the-warning",
+      "lang": "en",
+      "path": "audio/the-warning/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 170792,
+      "sha256": "fa19869c653effb3d7ffa819fa63389790eb29b6dd88f4077b297272793b4072"
+    },
+    {
+      "pageId": "the-warning",
+      "lang": "es",
+      "path": "audio/the-warning/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 147460,
+      "sha256": "c4019929c335b56c605eac1a13d97cc7a5faae951c820d669a3da1399d9ebd5d"
+    },
+    {
+      "pageId": "under-the-gate",
+      "lang": "en",
+      "path": "audio/under-the-gate/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 96527,
+      "sha256": "f2f73b605103a0d16594305efe34a5d411c82f6f5dc63e72a87edb0c4f9876f2"
+    },
+    {
+      "pageId": "under-the-gate",
+      "lang": "es",
+      "path": "audio/under-the-gate/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 110124,
+      "sha256": "19ad92e3288445276a294d21770b7abe1bfb1246f017b25be058de1679abeacf"
+    },
+    {
+      "pageId": "a-garden-snack",
+      "lang": "en",
+      "path": "audio/a-garden-snack/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 107504,
+      "sha256": "79a49d521fa0509f8611d6cff0fce1b8bee6896d3caefe072703eda289f9318f"
+    },
+    {
+      "pageId": "a-garden-snack",
+      "lang": "es",
+      "path": "audio/a-garden-snack/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 118884,
+      "sha256": "b369f412d5f5c6597ab663fa5d6261d29f3f991ba3f3776b872705e1bc4e7652"
+    },
+    {
+      "pageId": "the-gardener",
+      "lang": "en",
+      "path": "audio/the-gardener/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 105046,
+      "sha256": "989d5d8b67555db82a0eca04aa3ce2ef79989f5abadecd661eea14c94ff340ee"
+    },
+    {
+      "pageId": "the-gardener",
+      "lang": "es",
+      "path": "audio/the-gardener/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 123189,
+      "sha256": "8658f90d504e6c6b3915dfa4af979ecdc26520a3f47dd2facbee14ec41def259"
+    },
+    {
+      "pageId": "two-lost-shoes",
+      "lang": "en",
+      "path": "audio/two-lost-shoes/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 101078,
+      "sha256": "03ae2981b27120f7f62cb273603e82b57171b0ea6de33da746f4ecd28a10f0ab"
+    },
+    {
+      "pageId": "two-lost-shoes",
+      "lang": "es",
+      "path": "audio/two-lost-shoes/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 115640,
+      "sha256": "b3dc0effbdd8e33c6debeef248afd0feba6886f7a20d300aadaa167b076988e6"
+    },
+    {
+      "pageId": "caught-in-the-net",
+      "lang": "en",
+      "path": "audio/caught-in-the-net/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 121745,
+      "sha256": "c074dc7e47ae379155790ae58d6fc488394724732e66a3a2e13dfafc995b04a6"
+    },
+    {
+      "pageId": "caught-in-the-net",
+      "lang": "es",
+      "path": "audio/caught-in-the-net/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 141667,
+      "sha256": "cc5d7524c0e3540947e834c306de210672eec8ebfb3a63fbf087e55ad1b1cd78"
+    },
+    {
+      "pageId": "the-watering-can",
+      "lang": "en",
+      "path": "audio/the-watering-can/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 163993,
+      "sha256": "8efbfb3a84b72c70319c7f9a6f5d1acdf4de1534c4e0befe15dddceb0caa2d98"
+    },
+    {
+      "pageId": "the-watering-can",
+      "lang": "es",
+      "path": "audio/the-watering-can/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 154631,
+      "sha256": "e8e509a79cd58da4e4c1e2102e35cd74dcbeb6a6b581e0d1b61017a941db79c2"
+    },
+    {
+      "pageId": "the-mouse",
+      "lang": "en",
+      "path": "audio/the-mouse/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 91857,
+      "sha256": "f86645880b6581bae18e3c18194a70308683aa8fcb905a469e673363dc1ec549"
+    },
+    {
+      "pageId": "the-mouse",
+      "lang": "es",
+      "path": "audio/the-mouse/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 104342,
+      "sha256": "22b244a701574083706e75d906ce5f387d15230287d73902d77338872244c478"
+    },
+    {
+      "pageId": "the-pond",
+      "lang": "en",
+      "path": "audio/the-pond/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 120114,
+      "sha256": "cb2d538234d229043fe9ee69c24f44c0fb370c5e245e6128f43232265137482c"
+    },
+    {
+      "pageId": "the-pond",
+      "lang": "es",
+      "path": "audio/the-pond/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 113239,
+      "sha256": "9047469b40f21bf03fba69ddc31e28c8099366c7fbf6a559978fe7bffc19fa06"
+    },
+    {
+      "pageId": "there-is-the-gate",
+      "lang": "en",
+      "path": "audio/there-is-the-gate/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 113731,
+      "sha256": "11f7c026a42a82d409871189810dfa442823a1179fc74cf0e31c8fdfdd5e3b0d"
+    },
+    {
+      "pageId": "there-is-the-gate",
+      "lang": "es",
+      "path": "audio/there-is-the-gate/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 111856,
+      "sha256": "2a39566e653f55068b73c154bd33903b727295adecb0c0fe424795ca7da5b823"
+    },
+    {
+      "pageId": "safe-at-last",
+      "lang": "en",
+      "path": "audio/safe-at-last/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 107426,
+      "sha256": "828f2d737753de85fba001e440f8a6b36f78bfb25c5c2ec3ca531c7eac303a02"
+    },
+    {
+      "pageId": "safe-at-last",
+      "lang": "es",
+      "path": "audio/safe-at-last/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 102701,
+      "sha256": "79ea6456e967a5efa26995f7e05d3023c51bbde7dc16cff07399538d76a3313c"
+    },
+    {
+      "pageId": "home-at-last",
+      "lang": "en",
+      "path": "audio/home-at-last/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 113960,
+      "sha256": "c3ca4991527fd8cc50d6331a0e6ea098de98994d04ebbdbaa4e5df6ac19be5c1"
+    },
+    {
+      "pageId": "home-at-last",
+      "lang": "es",
+      "path": "audio/home-at-last/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 113968,
+      "sha256": "c548a03080dcdcb4491914d7b4327d329ccca5696297a5c82af4e5c6987516fd"
+    }
+  ]
+}
