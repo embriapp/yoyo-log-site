@@ -70,6 +70,41 @@
       "manifestPath": "books/three-little-pigs/1/manifest.json",
       "manifestBytes": 11575,
       "manifestSha256": "d7c05fb571492386598cd0a25c71c1f26aecbdec25bfc3f1f462716af1c9e4cc"
+    },
+    {
+      "bookId": "ugly-duckling",
+      "version": 1,
+      "title": {
+        "en": "The Ugly Duckling",
+        "es": "El patito feo"
+      },
+      "description": {
+        "en": "A little gray bird follows the seasons around a pond and learns what it feels like to be welcomed.",
+        "es": "Un pajarito gris recorre un estanque durante las cuatro estaciones y descubre qué se siente cuando le hacen un sitio."
+      },
+      "author": "Hans Christian Andersen · Retold by EmBri Classics",
+      "categories": [
+        "classic",
+        "animals"
+      ],
+      "recommendedAges": {
+        "min": 4,
+        "max": 8
+      },
+      "availability": "free",
+      "cover": {
+        "path": "images/cover.jpg",
+        "bytes": 534393,
+        "sha256": "d1e587471b46884d4e5e128667bea246daf58ba01342d3afbe9a06ca641f3a4c",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "A young gray bird floats beneath a willow while two white swans glide in the distance.",
+          "es": "Un pajarito gris flota bajo un sauce mientras dos cisnes blancos nadan a lo lejos."
+        }
+      },
+      "manifestPath": "books/ugly-duckling/1/manifest.json",
+      "manifestBytes": 12276,
+      "manifestSha256": "b34ad65d7a538e216713f17e1a7f55214f61cc970d3c7bdd502c4a4db17c332b"
     }
   ]
 }
