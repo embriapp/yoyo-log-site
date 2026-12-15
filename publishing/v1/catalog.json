@@ -38,7 +38,7 @@
     },
     {
       "bookId": "three-little-pigs",
-      "version": 1,
+      "version": 2,
       "title": {
         "en": "The Three Little Pigs",
         "es": "Los tres cerditos"
@@ -67,13 +67,13 @@
           "es": "Nico, Milo y Lola recorren un sendero que lleva a tres casas de paja, de palitos y de ladrillos."
         }
       },
-      "manifestPath": "books/three-little-pigs/1/manifest.json",
-      "manifestBytes": 11575,
-      "manifestSha256": "d7c05fb571492386598cd0a25c71c1f26aecbdec25bfc3f1f462716af1c9e4cc"
+      "manifestPath": "books/three-little-pigs/2/manifest.json",
+      "manifestBytes": 26601,
+      "manifestSha256": "4c3dc72254673e1de36f7f2cefd8592eab25da25739021dcf074773277034a00"
     },
     {
       "bookId": "ugly-duckling",
-      "version": 1,
+      "version": 2,
       "title": {
         "en": "The Ugly Duckling",
         "es": "El patito feo"
@@ -102,9 +102,9 @@
           "es": "Un pajarito gris flota bajo un sauce mientras dos cisnes blancos nadan a lo lejos."
         }
       },
-      "manifestPath": "books/ugly-duckling/1/manifest.json",
-      "manifestBytes": 12276,
-      "manifestSha256": "b34ad65d7a538e216713f17e1a7f55214f61cc970d3c7bdd502c4a4db17c332b"
+      "manifestPath": "books/ugly-duckling/2/manifest.json",
+      "manifestBytes": 27492,
+      "manifestSha256": "dac2ff275405319f4083366b982ca7d607bd2fefaa3cbac24d162a2f373ef20c"
     }
   ]
 }
