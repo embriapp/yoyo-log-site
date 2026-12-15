@@ -1,0 +1,783 @@
+{
+  "schemaVersion": 1,
+  "bookId": "peter-rabbit",
+  "version": 4,
+  "title": {
+    "en": "The Tale of Peter Rabbit",
+    "es": "El cuento de Peter Rabbit"
+  },
+  "description": {
+    "en": "A little rabbit in a blue jacket slips under a garden gate. Can Peter find his way home before Mr. McGregor catches him? An illustrated English and Spanish read-aloud from EmBri Classics.",
+    "es": "Un conejito de chaqueta azul se cuela por debajo de un portón. ¿Podrá Peter volver a casa antes de que lo atrape el señor McGregor? Un cuento ilustrado para leer en voz alta en español e inglés, de EmBri Classics."
+  },
+  "author": "Beatrix Potter · Retold by EmBri Classics",
+  "categories": [
+    "classic",
+    "animals"
+  ],
+  "recommendedAges": {
+    "min": 4,
+    "max": 8
+  },
+  "availability": "free",
+  "rights": {
+    "credit": "Adapted from The Tale of Peter Rabbit by Beatrix Potter (1902; source text public domain in the United States). English retelling and Spanish adaptation prepared for EmBri Classics. New AI-assisted illustrations created for this edition. Not affiliated with the original publisher.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/14838"
+  },
+  "pages": [
+    {
+      "pageId": "the-warning",
+      "text": {
+        "en": "Four little rabbits lived with their mother beneath the roots of a tall fir tree: Flopsy, Mopsy, Cotton-tail, and Peter. One morning Mama said, “You may play in the fields, but stay out of Mr. McGregor’s garden.” Peter tugged at the buttons on his blue jacket. He had a different plan.",
+        "es": "Cuatro conejitos vivían con su mamá bajo las raíces de un abeto alto: Flopsy, Mopsy, Colita de Algodón y Peter. Una mañana, mamá les dijo: «Pueden jugar en el campo, pero no entren en el jardín del señor McGregor». Peter jugueteó con los botones de su chaqueta azul. Tenía otro plan."
+      },
+      "illustration": {
+        "path": "images/illustration-1.jpg",
+        "bytes": 474310,
+        "sha256": "64a760421a5380ac200d9ec52d67e5af0c4835d195d9a371f771f1c84d69fd72",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Mother Rabbit speaks to Peter and his three sisters outside their home beneath the tree roots.",
+          "es": "Mamá Coneja habla con Peter y sus tres hermanas afuera de su casa, bajo las raíces del árbol."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "image": {
+              "path": "images/page-1-portrait.jpg",
+              "bytes": 461281,
+              "sha256": "e6fd71994dad3446a8773e4e5ad6ebbb4ca3b2cb726ae0f5a8ca21cc245ce2ae",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Mother Rabbit speaks to Peter and his three sisters outside their home beneath the tree roots.",
+                "es": "Mamá Coneja habla con Peter y sus tres hermanas afuera de su casa, bajo las raíces del árbol."
+              }
+            },
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.095,
+              "y": 0.665,
+              "width": 0.81,
+              "height": 0.3
+            }
+          },
+          "wide": {
+            "image": {
+              "path": "images/page-1-wide.jpg",
+              "bytes": 432902,
+              "sha256": "aa065f752ef44b0c36724e1fa10df8be2771f543857489cf0624bb1596655220",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Mother Rabbit speaks to Peter and his three sisters outside their home beneath the tree roots.",
+                "es": "Mamá Coneja habla con Peter y sus tres hermanas afuera de su casa, bajo las raíces del árbol."
+              }
+            },
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.69,
+              "y": 0.17,
+              "width": 0.265,
+              "height": 0.66
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "under-the-gate",
+      "text": {
+        "en": "His sisters went down the lane to pick blackberries. Peter ran the other way. At the garden gate, he flattened his ears, took a deep breath, and squeezed underneath. He was in!",
+        "es": "Sus hermanas bajaron por el sendero a recoger moras. Peter corrió en la dirección contraria. Al llegar al portón del jardín, agachó las orejas, respiró hondo y se coló por debajo. ¡Ya estaba dentro!"
+      },
+      "illustration": {
+        "path": "images/illustration-2.jpg",
+        "bytes": 476863,
+        "sha256": "e7b8bcbf35f28a50880bd9a7eca09c34c0d518cf1c0147d29eb344f0260810b4",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Peter squeezes under a closed wooden garden gate.",
+          "es": "Peter se cuela por debajo de un portón de madera cerrado."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "image": {
+              "path": "images/page-2-portrait.jpg",
+              "bytes": 488115,
+              "sha256": "5173856bf96418d2164a9865fc54623f37a9e357da60e9646f151299dfb551e8",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Peter squeezes under a closed wooden garden gate.",
+                "es": "Peter se cuela por debajo de un portón de madera cerrado."
+              }
+            },
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.09,
+              "y": 0.663,
+              "width": 0.82,
+              "height": 0.292
+            }
+          },
+          "wide": {
+            "image": {
+              "path": "images/page-2-wide.jpg",
+              "bytes": 524441,
+              "sha256": "ba7456a973f5770aff335c48d3fb896c25628f06ebed0c81c2960e9761d8520e",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Peter squeezes under a closed wooden garden gate.",
+                "es": "Peter se cuela por debajo de un portón de madera cerrado."
+              }
+            },
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.677,
+              "y": 0.168,
+              "width": 0.274,
+              "height": 0.672
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "a-garden-snack",
+      "text": {
+        "en": "Peter nibbled a lettuce leaf. Then came the green beans, and then a crunchy radish. Crunch, crunch, crunch! Before long, his belly ached. “A little parsley might help,” he thought.",
+        "es": "Peter mordisqueó una hoja de lechuga. Luego probó las ejotes y, después, un rábano crujiente. ¡Croc, croc, croc! Al poco rato le dolió la barriga. «Quizás me ayude un poquito de perejil», pensó."
+      },
+      "illustration": {
+        "path": "images/illustration-3.jpg",
+        "bytes": 457252,
+        "sha256": "e0185b5dacf542ca7e90d952e95ab7410869d82d24e527ae369cfbfd3d7f68cb",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Peter eats a red radish among the leafy vegetables.",
+          "es": "Peter come un rábano rojo entre las hortalizas de hojas verdes."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "image": {
+              "path": "images/page-3-portrait.jpg",
+              "bytes": 474202,
+              "sha256": "c613ff1d8843efc3102518ec1d6675c86a04a38ae5dd7f4e396f21b5222e868b",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Peter eats a red radish among the leafy vegetables.",
+                "es": "Peter come un rábano rojo entre las hortalizas de hojas verdes."
+              }
+            },
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.09,
+              "y": 0.663,
+              "width": 0.82,
+              "height": 0.292
+            }
+          },
+          "wide": {
+            "image": {
+              "path": "images/page-3-wide.jpg",
+              "bytes": 492977,
+              "sha256": "f830220e731e39b7435c9a1116d2ee6eb4206fb48edd355d1690fb90ea3c2bbd",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Peter eats a red radish among the leafy vegetables.",
+                "es": "Peter come un rábano rojo entre las hortalizas de hojas verdes."
+              }
+            },
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.677,
+              "y": 0.168,
+              "width": 0.274,
+              "height": 0.672
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "the-gardener",
+      "text": {
+        "en": "Just as Peter rounded a row of cucumbers, Mr. McGregor looked up from his cabbages. Their eyes met. “Out of my garden!” cried the gardener, jumping to his feet. Peter bolted.",
+        "es": "Justo cuando Peter doblaba al final de una hilera de pepinos, el señor McGregor levantó la vista de sus repollos. Se miraron a los ojos. «¡Fuera de mi jardín!», gritó el jardinero, poniéndose de pie de un salto. Peter salió disparado."
+      },
+      "illustration": {
+        "path": "images/illustration-4.jpg",
+        "bytes": 458286,
+        "sha256": "108a0e41b1eea9305a8f9ab6a7bedc83503f60f29abd1ee3d59195998b7922b0",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Mr. McGregor spots Peter among the rows of vegetables.",
+          "es": "El señor McGregor descubre a Peter entre las hileras de hortalizas."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "image": {
+              "path": "images/page-4-portrait.jpg",
+              "bytes": 539457,
+              "sha256": "ff1f65f53586326e1d6793889ff52811f9fb87896f45a9a2d4e488a9e64857d0",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Mr. McGregor spots Peter among the rows of vegetables.",
+                "es": "El señor McGregor descubre a Peter entre las hileras de hortalizas."
+              }
+            },
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.09,
+              "y": 0.663,
+              "width": 0.82,
+              "height": 0.292
+            }
+          },
+          "wide": {
+            "image": {
+              "path": "images/page-4-wide.jpg",
+              "bytes": 465121,
+              "sha256": "a3bfb9d8ec4d52ef91fe8c20de168c50e960250a2c6dd24a1c7974f212d90c9c",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Mr. McGregor spots Peter among the rows of vegetables.",
+                "es": "El señor McGregor descubre a Peter entre las hileras de hortalizas."
+              }
+            },
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.677,
+              "y": 0.168,
+              "width": 0.274,
+              "height": 0.672
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "two-lost-shoes",
+      "text": {
+        "en": "Where was the gate? Peter turned left, then right. One shoe slipped off among the cabbages. The other flew into the potatoes. Barefoot and on all fours, Peter ran even faster.",
+        "es": "¿Dónde estabal portón? Peter giró a la izquierda y luego a la derecha. Un zapato se le salió entre los repollos. El otro salió volando entre las papas. Descalzo y a cuatro patas, Peter corrió todavía más rápido."
+      },
+      "illustration": {
+        "path": "images/illustration-5.jpg",
+        "bytes": 162169,
+        "sha256": "029648508d8ce91b83b1898761803b0cf0920199c4af26bc2dc318ab8a024d7b",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Peter races away through the vegetables, leaving his little brown shoes behind.",
+          "es": "Peter corre entre las hortalizas y deja atrás sus zapatitos marrones."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "image": {
+              "path": "images/page-5-portrait.jpg",
+              "bytes": 569948,
+              "sha256": "58ba9bdc51ea9cf589b938128c010e2831125846d77eb8a9ee6ccd0d1333b32e",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Peter races away through the vegetables, leaving his little brown shoes behind.",
+                "es": "Peter corre entre las hortalizas y deja atrás sus zapatitos marrones."
+              }
+            },
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.09,
+              "y": 0.663,
+              "width": 0.82,
+              "height": 0.292
+            }
+          },
+          "wide": {
+            "image": {
+              "path": "images/page-5-wide.jpg",
+              "bytes": 546365,
+              "sha256": "0a80433c38e42852dcfaaf599450faa38a37f916317f2befa9f1b3f1d0b411b6",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Peter races away through the vegetables, leaving his little brown shoes behind.",
+                "es": "Peter corre entre las hortalizas y deja atrás sus zapatitos marrones."
+              }
+            },
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.677,
+              "y": 0.168,
+              "width": 0.274,
+              "height": 0.672
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "caught-in-the-net",
+      "text": {
+        "en": "Tug! A button on his jacket caught in a net. Peter tried to pull free, but the net pulled back. Three sparrows fluttered close and chirped as if to say, “Keep going!” Peter slipped out of his jacket and left it hanging.",
+        "es": "¡Tirón! Un botón de su chaqueta se enganchó en una red. Peter tiró para soltarse, pero la red no cedía. Tres gorriones se acercaron aleteando y piaron como si dijeran: «¡Sigue, tú puedes!». Peter sacó una pata, luego la otra, y dejó la chaqueta colgando."
+      },
+      "illustration": {
+        "path": "images/illustration-6.jpg",
+        "bytes": 165186,
+        "sha256": "1c690254da1b5e517127f11a5f762b8bdc15702b3008616b10fd47e773cbc5e7",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Sparrows flutter near Peter as he leaves his blue jacket snagged in the garden net.",
+          "es": "Unos gorriones revolotean cerca de Peter, que deja su chaqueta azul enganchada en la red del jardín."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "image": {
+              "path": "images/page-6-portrait.jpg",
+              "bytes": 546733,
+              "sha256": "d874a758c3396b577f5abba9fa91167af3a408293561107a46e9e9a67efcb843",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Sparrows flutter near Peter as he leaves his blue jacket snagged in the garden net.",
+                "es": "Unos gorriones revolotean cerca de Peter, que deja su chaqueta azul enganchada en la red del jardín."
+              }
+            },
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.09,
+              "y": 0.663,
+              "width": 0.82,
+              "height": 0.292
+            }
+          },
+          "wide": {
+            "image": {
+              "path": "images/page-6-wide.jpg",
+              "bytes": 532367,
+              "sha256": "78745fa5a36bc0862a88bb3e8625e4ee90076ce5498f6309f19ecf44db6fc202",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Sparrows flutter near Peter as he leaves his blue jacket snagged in the garden net.",
+                "es": "Unos gorriones revolotean cerca de Peter, que deja su chaqueta azul enganchada en la red del jardín."
+              }
+            },
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.677,
+              "y": 0.168,
+              "width": 0.274,
+              "height": 0.672
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "the-watering-can",
+      "text": {
+        "en": "Peter dashed into the shed and hopped into a watering can. Splash! It was colder and wetter than he’d hoped. Mr. McGregor began lifting flowerpots. Peter tried to stay quiet, but his nose tickled. “Ah… ah… ACHOO!” Out the little window he went.",
+        "es": "Peter entró corriendo en el cobertizo y saltó dentro de una regadera. ¡Chof! Estaba más fría y mojada de lo que esperaba. El señor McGregor empezó a levantar las macetas. Peter quiso quedarse calladito, pero le picó la nariz. «Ah… ah… ¡achís!». Y salió por la ventanita."
+      },
+      "illustration": {
+        "path": "images/illustration-7.jpg",
+        "bytes": 150140,
+        "sha256": "39ea2e772d2a19cf28fed01455ff08d8e7df81e723b17d4ec31c8e3a65f39ce9",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Peter hides inside a metal watering can in the garden shed.",
+          "es": "Peter se esconde dentro de una regadera metálica en el cobertizo."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "image": {
+              "path": "images/page-7-portrait.jpg",
+              "bytes": 495219,
+              "sha256": "d96a9555de4273927e2cfae08bd7271d6026f9d680871e87c1b55c1ae092c207",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Peter hides inside a metal watering can in the garden shed.",
+                "es": "Peter se esconde dentro de una regadera metálica en el cobertizo."
+              }
+            },
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.09,
+              "y": 0.663,
+              "width": 0.82,
+              "height": 0.292
+            }
+          },
+          "wide": {
+            "image": {
+              "path": "images/page-7-wide.jpg",
+              "bytes": 486102,
+              "sha256": "dd8429d1c81b7e35a87bf48afc211e2961c159e4c3c1be0870cb31b8f32d93a3",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Peter hides inside a metal watering can in the garden shed.",
+                "es": "Peter se esconde dentro de una regadera metálica en el cobertizo."
+              }
+            },
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.677,
+              "y": 0.168,
+              "width": 0.274,
+              "height": 0.672
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "the-mouse",
+      "text": {
+        "en": "In the stone wall, Peter found a door just big enough for a mouse. “Do you know the way out?” he asked the mouse at the doorway. She held a pea between her paws and shook her head.",
+        "es": "En el muro de piedra, Peter encontró una puerta del tamaño de un ratón. «¿Sabes por dónde se sale?», le preguntó a la ratoncita que estaba en la entrada. Ella sostenía un chícharo entre las patitas y negó con la cabeza."
+      },
+      "illustration": {
+        "path": "images/illustration-8.jpg",
+        "bytes": 283849,
+        "sha256": "9dd0b0707cb0a88d13dab324a305a3924dc9e44095f57fe9dabd6f14505a53ea",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "By the stone wall, Peter watches a mouse holding a green pea.",
+          "es": "Junto al muro de piedra, Peter mira a una ratoncita que sostiene un chícharo."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "image": {
+              "path": "images/page-8-portrait.jpg",
+              "bytes": 557926,
+              "sha256": "4c61792f57c4ba86c405d454a08f402d12e8c23cb244c231fcb44d6aeaa6c327",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "By the stone wall, Peter watches a mouse holding a green pea.",
+                "es": "Junto al muro de piedra, Peter mira a una ratoncita que sostiene un chícharo."
+              }
+            },
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.09,
+              "y": 0.663,
+              "width": 0.82,
+              "height": 0.292
+            }
+          },
+          "wide": {
+            "image": {
+              "path": "images/page-8-wide.jpg",
+              "bytes": 521810,
+              "sha256": "598e75e84ae0af1602ec25692f07dec82a2d36d91780f4b7fd16acd42eff83c1",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "By the stone wall, Peter watches a mouse holding a green pea.",
+                "es": "Junto al muro de piedra, Peter mira a una ratoncita que sostiene un chícharo."
+              }
+            },
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.677,
+              "y": 0.168,
+              "width": 0.274,
+              "height": 0.672
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "the-pond",
+      "text": {
+        "en": "At the pond, a white cat stared at the goldfish. She didn’t move a whisker. Only the tip of her tail twitched. Peter decided not to ask her for directions. He crept away, one quiet step at a time.",
+        "es": "En el estanque, una gata blanca miraba a los peces dorados. No movía ni un bigote. Solo se le agitaba la punta de la cola. Peter decidió no preguntarle por la salida. Se alejó despacito, procurando no hacer ruido."
+      },
+      "illustration": {
+        "path": "images/illustration-9.jpg",
+        "bytes": 159109,
+        "sha256": "b2a66aa7ed66187ce65fb19bc6a3219000841e66f3cd9e2af91155a86e6d1832",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Peter watches from the plants while a white cat peers into a pond.",
+          "es": "Peter observa entre las plantas mientras una gata blanca mira dentro del estanque."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "image": {
+              "path": "images/page-9-portrait.jpg",
+              "bytes": 549041,
+              "sha256": "a4a128c21b7e4aa63687dc5bbd4b5a9e6dee0ceb2ce293b7ed03345b6ccd1bf8",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Peter watches from the plants while a white cat peers into a pond.",
+                "es": "Peter observa entre las plantas mientras una gata blanca mira dentro del estanque."
+              }
+            },
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.09,
+              "y": 0.663,
+              "width": 0.82,
+              "height": 0.292
+            }
+          },
+          "wide": {
+            "image": {
+              "path": "images/page-9-wide.jpg",
+              "bytes": 572723,
+              "sha256": "d4526493adcd46f2650caab591af067d08e00b0146303d9c5f1ff2a71bcc0e2f",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Peter watches from the plants while a white cat peers into a pond.",
+                "es": "Peter observa entre las plantas mientras una gata blanca mira dentro del estanque."
+              }
+            },
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.677,
+              "y": 0.168,
+              "width": 0.274,
+              "height": 0.672
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "there-is-the-gate",
+      "text": {
+        "en": "Scratch, scratch. That was Mr. McGregor’s hoe. Peter climbed onto a wheelbarrow for a better look. The gardener’s back was turned. And just beyond him, at the end of the path, was the gate!",
+        "es": "Ras, ras. Era el sonido del azadón del señor McGregor. Peter se subió a una carretilla para ver mejor. El jardinero estaba de espaldas. Y justo detrás de él, al final del sendero, ¡estabal portón!"
+      },
+      "illustration": {
+        "path": "images/illustration-10.jpg",
+        "bytes": 167738,
+        "sha256": "bcdf8b467741fd5c6749f2ca82651bb2e1cca3a288351c654628fa556284ab7b",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "From the wheelbarrow, Peter looks toward the gate while Mr. McGregor works in the garden.",
+          "es": "Desde la carretilla, Peter mira hacial portón mientras el señor McGregor trabaja en el jardín."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "image": {
+              "path": "images/page-10-portrait.jpg",
+              "bytes": 578861,
+              "sha256": "8e13dc35871917e565dbceb6de2bccee137408c7675074d58d1df79819159312",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "From the wheelbarrow, Peter looks toward the gate while Mr. McGregor works in the garden.",
+                "es": "Desde la carretilla, Peter mira hacial portón mientras el señor McGregor trabaja en el jardín."
+              }
+            },
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.09,
+              "y": 0.663,
+              "width": 0.82,
+              "height": 0.292
+            }
+          },
+          "wide": {
+            "image": {
+              "path": "images/page-10-wide.jpg",
+              "bytes": 599113,
+              "sha256": "5c60f9988861b4d4df15736b5c8e720a20ba414b6257d14dec947d19b4848008",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "From the wheelbarrow, Peter looks toward the gate while Mr. McGregor works in the garden.",
+                "es": "Desde la carretilla, Peter mira hacial portón mientras el señor McGregor trabaja en el jardín."
+              }
+            },
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.677,
+              "y": 0.168,
+              "width": 0.274,
+              "height": 0.672
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "safe-at-last",
+      "text": {
+        "en": "Peter ran straight down the path, slipped past the gate, and didn’t stop until he reached the fir tree. Back in the garden, Mr. McGregor hung the little blue jacket and the shoes on a pole to scare away the birds.",
+        "es": "Peter corrió por el sendero, se escabulló por el portón y no paró hasta llegar al abeto. En el jardín, el señor McGregor colgó la chaquetita azul y los zapatos en un palo para espantar a los pájaros."
+      },
+      "illustration": {
+        "path": "images/illustration-11.jpg",
+        "bytes": 168039,
+        "sha256": "763c554c80e16129bb610c6a0555a6d586c1481f203a44fa33cdc3b5e7308e0d",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Peter runs to safety outside the garden as his jacket and shoes hang near the vegetables.",
+          "es": "Peter corre a ponerse a salvo fuera del jardín mientras su chaqueta y sus zapatos cuelgan cerca de las hortalizas."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "image": {
+              "path": "images/page-11-portrait.jpg",
+              "bytes": 559322,
+              "sha256": "3564a443095f7a3d08c06c32d7eadb03ef36a2a228d67e32d7f08b1ab0a404f4",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Peter runs to safety outside the garden as his jacket and shoes hang near the vegetables.",
+                "es": "Peter corre a ponerse a salvo fuera del jardín mientras su chaqueta y sus zapatos cuelgan cerca de las hortalizas."
+              }
+            },
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.09,
+              "y": 0.663,
+              "width": 0.82,
+              "height": 0.292
+            }
+          },
+          "wide": {
+            "image": {
+              "path": "images/page-11-wide.jpg",
+              "bytes": 548108,
+              "sha256": "0122d67f64c501b6a4f7a51938679ae0d7fda3e057736d742603df37be40cc76",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Peter runs to safety outside the garden as his jacket and shoes hang near the vegetables.",
+                "es": "Peter corre a ponerse a salvo fuera del jardín mientras su chaqueta y sus zapatos cuelgan cerca de las hortalizas."
+              }
+            },
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.677,
+              "y": 0.168,
+              "width": 0.274,
+              "height": 0.672
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "home-at-last",
+      "text": {
+        "en": "Mama tucked Peter into bed and brought him a cup of chamomile tea. His sisters shared bread and blackberries at the table. Peter took a little sip and listened to their voices. After a day of running, it felt good to be home.",
+        "es": "Mamá arropó a Peter y le trajo una taza de té de manzanilla. Sus hermanas compartían pan y moras en la mesa. Peter dio un sorbito y escuchó sus voces. Después de tanto correr, qué bien se sentía estar en casa."
+      },
+      "illustration": {
+        "path": "images/illustration-12.jpg",
+        "bytes": 145826,
+        "sha256": "01639da2f480ec561e54e70997e356778b99bc3167cc513c36fea7efd6dd68f1",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Mother Rabbit brings Peter a warm drink while his sisters eat together in the burrow.",
+          "es": "Mamá Coneja le trae a Peter una bebida caliente mientras sus hermanas comen juntas en la madriguera."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "image": {
+              "path": "images/page-12-portrait.jpg",
+              "bytes": 517803,
+              "sha256": "95a933e482b4a85b020c435a862f00b5f113bd11d47555e518b32ffb140c8edc",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Mother Rabbit brings Peter a warm drink while his sisters eat together in the burrow.",
+                "es": "Mamá Coneja le trae a Peter una bebida caliente mientras sus hermanas comen juntas en la madriguera."
+              }
+            },
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.09,
+              "y": 0.663,
+              "width": 0.82,
+              "height": 0.292
+            }
+          },
+          "wide": {
+            "image": {
+              "path": "images/page-12-wide.jpg",
+              "bytes": 515986,
+              "sha256": "ee1f867330e5e425aa37af1eefd3e2d88518d2e014bdc46956c72d19b111b87c",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Mother Rabbit brings Peter a warm drink while his sisters eat together in the burrow.",
+                "es": "Mamá Coneja le trae a Peter una bebida caliente mientras sus hermanas comen juntas en la madriguera."
+              }
+            },
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.677,
+              "y": 0.168,
+              "width": 0.274,
+              "height": 0.672
+            }
+          }
+        }
+      }
+    }
+  ],
+  "cover": {
+    "path": "images/cover.jpg",
+    "bytes": 404645,
+    "sha256": "69d143fd094934b288f6aca15c064fbd48523e464511fe32056557e3d2442ecb",
+    "mimeType": "image/jpeg",
+    "alt": {
+      "en": "Peter Rabbit in a blue jacket stands by a wooden gate at the edge of a sunny garden.",
+      "es": "Peter Rabbit, con su chaqueta azul, está junto a un portón de madera al borde de un jardín soleado."
+    }
+  }
+}
