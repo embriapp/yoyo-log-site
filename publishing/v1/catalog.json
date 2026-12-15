@@ -35,6 +35,41 @@
       "manifestPath": "books/peter-rabbit/5/manifest.json",
       "manifestSha256": "c91e16e8939f70637e36f8c8239d7e04f25f3a1dcd4c2f90c1b5d20e348e45e9",
       "manifestBytes": 32498
+    },
+    {
+      "bookId": "three-little-pigs",
+      "version": 1,
+      "title": {
+        "en": "The Three Little Pigs",
+        "es": "Los tres cerditos"
+      },
+      "description": {
+        "en": "Three pigs build three very different houses. When a wolf comes knocking, they find out what holds up.",
+        "es": "Tres cerditos construyen casas muy distintas. Cuando un lobo llama a la puerta, descubren cuál resiste."
+      },
+      "author": "EmBri Classics · Traditional folktale",
+      "categories": [
+        "classic",
+        "animals"
+      ],
+      "recommendedAges": {
+        "min": 3,
+        "max": 7
+      },
+      "availability": "free",
+      "cover": {
+        "path": "images/cover.jpg",
+        "bytes": 431926,
+        "sha256": "e3d64e358e417ca9b79976b5b7d526d620667afed0d5a5ea51c97f623b89b801",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Nico, Milo, and Lola walk a winding path toward three houses made of straw, sticks, and bricks.",
+          "es": "Nico, Milo y Lola recorren un sendero que lleva a tres casas de paja, de palitos y de ladrillos."
+        }
+      },
+      "manifestPath": "books/three-little-pigs/1/manifest.json",
+      "manifestBytes": 11575,
+      "manifestSha256": "d7c05fb571492386598cd0a25c71c1f26aecbdec25bfc3f1f462716af1c9e4cc"
     }
   ]
 }
