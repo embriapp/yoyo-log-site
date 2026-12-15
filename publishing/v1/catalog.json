@@ -38,7 +38,7 @@
     },
     {
       "bookId": "three-little-pigs",
-      "version": 2,
+      "version": 3,
       "title": {
         "en": "The Three Little Pigs",
         "es": "Los tres cerditos"
@@ -59,17 +59,17 @@
       "availability": "free",
       "cover": {
         "path": "images/cover.jpg",
-        "bytes": 431926,
-        "sha256": "e3d64e358e417ca9b79976b5b7d526d620667afed0d5a5ea51c97f623b89b801",
+        "bytes": 255516,
+        "sha256": "c25609d879cda4d8a2926d451f1e8849c250a21ca34bd6af14d12bd49501fa82",
         "mimeType": "image/jpeg",
         "alt": {
           "en": "Nico, Milo, and Lola walk a winding path toward three houses made of straw, sticks, and bricks.",
           "es": "Nico, Milo y Lola recorren un sendero que lleva a tres casas de paja, de palitos y de ladrillos."
         }
       },
-      "manifestPath": "books/three-little-pigs/2/manifest.json",
+      "manifestPath": "books/three-little-pigs/3/manifest.json",
       "manifestBytes": 26601,
-      "manifestSha256": "4c3dc72254673e1de36f7f2cefd8592eab25da25739021dcf074773277034a00"
+      "manifestSha256": "43aca3a65dc22a21de4ff1b17835127b3bb993fc42bbe3a12b891cbf75ebcf6b"
     },
     {
       "bookId": "ugly-duckling",
