@@ -3,7 +3,7 @@
   "books": [
     {
       "bookId": "peter-rabbit",
-      "version": 1,
+      "version": 2,
       "title": {
         "en": "The Tale of Peter Rabbit",
         "es": "El cuento de Peter Rabbit"
@@ -32,9 +32,9 @@
           "es": "Peter Rabbit, con su chaqueta azul, está junto a un portón de madera al borde de un jardín soleado."
         }
       },
-      "manifestPath": "books/peter-rabbit/1/manifest.json",
-      "manifestSha256": "ff63474c41817df64c8547e0f1e47118ea2529a415cb6c12358243f375c73219",
-      "manifestBytes": 14700
+      "manifestPath": "books/peter-rabbit/2/manifest.json",
+      "manifestSha256": "a616195a0089891579358b40f911817ea898da2517e138d2531e0965d60b6d4b",
+      "manifestBytes": 14699
     }
   ]
 }
