@@ -3,7 +3,7 @@
   "books": [
     {
       "bookId": "peter-rabbit",
-      "version": 4,
+      "version": 5,
       "title": {
         "en": "The Tale of Peter Rabbit",
         "es": "El cuento de Peter Rabbit"
@@ -24,17 +24,17 @@
       "availability": "free",
       "cover": {
         "path": "images/cover.jpg",
-        "bytes": 404645,
-        "sha256": "69d143fd094934b288f6aca15c064fbd48523e464511fe32056557e3d2442ecb",
+        "bytes": 759992,
+        "sha256": "a2e7d5084643beb29d491310bd55c90c14fd08e7c1b40e7aace6d1f10fffc7dd",
         "mimeType": "image/jpeg",
         "alt": {
-          "en": "Peter Rabbit in a blue jacket stands by a wooden gate at the edge of a sunny garden.",
-          "es": "Peter Rabbit, con su chaqueta azul, está junto a un portón de madera al borde de un jardín soleado."
+          "en": "Storybook cover: Peter Rabbit in a blue jacket squeezes beneath a wooden garden gate.",
+          "es": "Portada ilustrada: Peter Rabbit, con su chaqueta azul, se cuela por debajo de un portón de madera."
         }
       },
-      "manifestPath": "books/peter-rabbit/4/manifest.json",
-      "manifestSha256": "4b78203646c4c21b3c4ae73a49346282c6fc67f643d0126c7def6a56333fb264",
-      "manifestBytes": 32500
+      "manifestPath": "books/peter-rabbit/5/manifest.json",
+      "manifestSha256": "c91e16e8939f70637e36f8c8239d7e04f25f3a1dcd4c2f90c1b5d20e348e45e9",
+      "manifestBytes": 32498
     }
   ]
 }
