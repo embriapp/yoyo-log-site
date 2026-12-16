@@ -105,6 +105,42 @@
       "manifestPath": "books/ugly-duckling/2/manifest.json",
       "manifestBytes": 27492,
       "manifestSha256": "dac2ff275405319f4083366b982ca7d607bd2fefaa3cbac24d162a2f373ef20c"
+    },
+    {
+      "bookId": "one-more-for-the-crew",
+      "version": 1,
+      "title": {
+        "en": "One More for the Crew",
+        "es": "Uno más para la tripulación"
+      },
+      "description": {
+        "en": "Nico knows how to play soccer. Asking to join is harder. When a mysterious blue book carries him aboard a pirate ship, there’s a place for him at the ropes. Maybe there’s a place for him back at recess, too.",
+        "es": "Nico sabe jugar al fútbol. Lo difícil es preguntar si puede jugar con los demás. Cuando un misterioso libro azul lo lleva a un barco pirata, hay un lugar para él entre quienes tiran de las cuerdas. Quizá en el recreo también haya un lugar para él."
+      },
+      "author": "EmBri Originals",
+      "categories": [
+        "adventure",
+        "friendship",
+        "original"
+      ],
+      "recommendedAges": {
+        "min": 4,
+        "max": 8
+      },
+      "availability": "free",
+      "cover": {
+        "path": "images/cover.jpg",
+        "bytes": 486591,
+        "sha256": "73efbd763e9e6b502151751b8b1ece164d5969f06c9339e583ffd4e9cc3b6018",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Nico opens a midnight-blue book and a sail rises out of its cream pages.",
+          "es": "Nico abre un libro azul y una vela se alza de sus páginas color crema."
+        }
+      },
+      "manifestPath": "books/one-more-for-the-crew/1/manifest.json",
+      "manifestSha256": "a84b9dd04591dafa731d9dcd4ae31f5700aef8b98ed685c217e056aa4ec5727a",
+      "manifestBytes": 30549
     }
   ]
 }
