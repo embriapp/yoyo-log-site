@@ -108,7 +108,7 @@
     },
     {
       "bookId": "one-more-for-the-crew",
-      "version": 1,
+      "version": 2,
       "title": {
         "en": "One More for the Crew",
         "es": "Uno más para la tripulación"
@@ -130,17 +130,17 @@
       "availability": "free",
       "cover": {
         "path": "images/cover.jpg",
-        "bytes": 486591,
-        "sha256": "73efbd763e9e6b502151751b8b1ece164d5969f06c9339e583ffd4e9cc3b6018",
+        "bytes": 433008,
+        "sha256": "2bdc1c3ca38f7e3195ea6ec7a07a9912359195eb65afd61e737ea9ba699a2b30",
         "mimeType": "image/jpeg",
         "alt": {
           "en": "Nico opens a midnight-blue book and a sail rises out of its cream pages.",
           "es": "Nico abre un libro azul y una vela se alza de sus páginas color crema."
         }
       },
-      "manifestPath": "books/one-more-for-the-crew/1/manifest.json",
-      "manifestSha256": "a84b9dd04591dafa731d9dcd4ae31f5700aef8b98ed685c217e056aa4ec5727a",
-      "manifestBytes": 30549
+      "manifestPath": "books/one-more-for-the-crew/2/manifest.json",
+      "manifestSha256": "808ef73d7c26ec8a8bd7f14b5249cc82806f9e8d777b56fcd1b1f173851699b6",
+      "manifestBytes": 32649
     }
   ]
 }
