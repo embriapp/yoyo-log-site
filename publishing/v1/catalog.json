@@ -108,7 +108,7 @@
     },
     {
       "bookId": "one-more-for-the-crew",
-      "version": 8,
+      "version": 10,
       "title": {
         "en": "One More for the Crew",
         "es": "Uno más para la tripulación"
@@ -130,17 +130,17 @@
       "availability": "free",
       "cover": {
         "path": "images/cover.jpg",
-        "bytes": 325699,
-        "sha256": "b19073d6f00d46d9630dd489e9203bae65314dee6c29eb457e9fe515497e6ae1",
+        "bytes": 324478,
+        "sha256": "b857b3c2e2abf793351e670fae40bb4ed3bcdc7efd577479d92f9e52ec09c873",
         "mimeType": "image/jpeg",
         "alt": {
           "en": "Nico sits at the playground with a lighter blue book marked only by a golden compass. A sail and waves rise from its pages.",
           "es": "Nico está sentado en el patio con un libro azul claro que solo lleva una rosa de los vientos dorada. Una vela y unas olas surgen de sus páginas."
         }
       },
-      "manifestPath": "books/one-more-for-the-crew/8/manifest.json",
-      "manifestSha256": "12a86cd4f1b75b5d97a7222812a67055aab0c6dc7de3219b415be96fc63dd1f4",
-      "manifestBytes": 33781
+      "manifestPath": "books/one-more-for-the-crew/10/manifest.json",
+      "manifestSha256": "96afb78ebf3e8fc37e22562ee2e34af88eff8d5693bc4ec4e5e3f6ab21de4b48",
+      "manifestBytes": 33783
     }
   ]
 }
