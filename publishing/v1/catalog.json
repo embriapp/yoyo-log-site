@@ -108,7 +108,7 @@
     },
     {
       "bookId": "one-more-for-the-crew",
-      "version": 2,
+      "version": 3,
       "title": {
         "en": "One More for the Crew",
         "es": "Uno más para la tripulación"
@@ -130,17 +130,17 @@
       "availability": "free",
       "cover": {
         "path": "images/cover.jpg",
-        "bytes": 433008,
-        "sha256": "2bdc1c3ca38f7e3195ea6ec7a07a9912359195eb65afd61e737ea9ba699a2b30",
+        "bytes": 329406,
+        "sha256": "6ee5d3be35b5aaf17b07281af2de10ae642edd6447d250b741d223b940f10e2c",
         "mimeType": "image/jpeg",
         "alt": {
-          "en": "Nico opens a midnight-blue book and a sail rises out of its cream pages.",
-          "es": "Nico abre un libro azul y una vela se alza de sus páginas color crema."
+          "en": "Nico sits at the playground holding an open copy of The Magical Blue Book. A sail and painted waves rise from its pages.",
+          "es": "Nico se sienta en el patio con El mágico libro azul abierto. Una vela y olas pintadas surgen de sus páginas."
         }
       },
-      "manifestPath": "books/one-more-for-the-crew/2/manifest.json",
-      "manifestSha256": "808ef73d7c26ec8a8bd7f14b5249cc82806f9e8d777b56fcd1b1f173851699b6",
-      "manifestBytes": 32649
+      "manifestPath": "books/one-more-for-the-crew/3/manifest.json",
+      "manifestSha256": "2f1573e08233536a36bd305ae6282978b4389a9339475d590c8f27eda7fd547a",
+      "manifestBytes": 33367
     }
   ]
 }
