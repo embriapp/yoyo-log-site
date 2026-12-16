@@ -3,7 +3,7 @@
   "books": [
     {
       "bookId": "peter-rabbit",
-      "version": 5,
+      "version": 6,
       "title": {
         "en": "The Tale of Peter Rabbit",
         "es": "El cuento de Peter Rabbit"
@@ -32,13 +32,13 @@
           "es": "Portada ilustrada: Peter Rabbit, con su chaqueta azul, se cuela por debajo de un portón de madera."
         }
       },
-      "manifestPath": "books/peter-rabbit/5/manifest.json",
-      "manifestSha256": "c91e16e8939f70637e36f8c8239d7e04f25f3a1dcd4c2f90c1b5d20e348e45e9",
-      "manifestBytes": 32498
+      "manifestPath": "books/peter-rabbit/6/manifest.json",
+      "manifestSha256": "675c267b56ec0853bf879815d231e212615a5e57fb5b6000e057d87dc27e1fef",
+      "manifestBytes": 41541
     },
     {
       "bookId": "three-little-pigs",
-      "version": 3,
+      "version": 4,
       "title": {
         "en": "The Three Little Pigs",
         "es": "Los tres cerditos"
@@ -67,13 +67,13 @@
           "es": "Nico, Milo y Lola recorren un sendero que lleva a tres casas de paja, de palitos y de ladrillos."
         }
       },
-      "manifestPath": "books/three-little-pigs/3/manifest.json",
-      "manifestBytes": 26601,
-      "manifestSha256": "43aca3a65dc22a21de4ff1b17835127b3bb993fc42bbe3a12b891cbf75ebcf6b"
+      "manifestPath": "books/three-little-pigs/4/manifest.json",
+      "manifestBytes": 34204,
+      "manifestSha256": "88c9d7effeb4b99d77e083d0c26de0e2e5de2f45244346985a282b1e3d5ec744"
     },
     {
       "bookId": "ugly-duckling",
-      "version": 2,
+      "version": 3,
       "title": {
         "en": "The Ugly Duckling",
         "es": "El patito feo"
@@ -102,13 +102,13 @@
           "es": "Un pajarito gris flota bajo un sauce mientras dos cisnes blancos nadan a lo lejos."
         }
       },
-      "manifestPath": "books/ugly-duckling/2/manifest.json",
-      "manifestBytes": 27492,
-      "manifestSha256": "dac2ff275405319f4083366b982ca7d607bd2fefaa3cbac24d162a2f373ef20c"
+      "manifestPath": "books/ugly-duckling/3/manifest.json",
+      "manifestBytes": 35190,
+      "manifestSha256": "5117bad7d818da05510dc4b8144d6249c9bf58ee682e16705793ebc77c466e08"
     },
     {
       "bookId": "one-more-for-the-crew",
-      "version": 10,
+      "version": 11,
       "title": {
         "en": "One More for the Crew",
         "es": "Uno más para la tripulación"
@@ -138,9 +138,9 @@
           "es": "Nico está sentado en el patio con un libro azul claro que solo lleva una rosa de los vientos dorada. Una vela y unas olas surgen de sus páginas."
         }
       },
-      "manifestPath": "books/one-more-for-the-crew/10/manifest.json",
-      "manifestSha256": "96afb78ebf3e8fc37e22562ee2e34af88eff8d5693bc4ec4e5e3f6ab21de4b48",
-      "manifestBytes": 33783
+      "manifestPath": "books/one-more-for-the-crew/11/manifest.json",
+      "manifestSha256": "0ddc61c3f4b6f7fd055183afa0f695072d69ffa4812f5acf13a65774d37baa6d",
+      "manifestBytes": 43518
     }
   ]
 }
