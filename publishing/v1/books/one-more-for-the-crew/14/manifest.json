@@ -1,0 +1,1093 @@
+{
+  "schemaVersion": 1,
+  "bookId": "one-more-for-the-crew",
+  "version": 14,
+  "title": {
+    "en": "One More for the Crew",
+    "es": "Uno más para la tripulación"
+  },
+  "description": {
+    "en": "Nico knows how to play soccer. Asking to join is harder. When a mysterious blue book carries him aboard a pirate ship, there’s a place for him at the ropes. Maybe there’s a place for him back at recess, too.",
+    "es": "Nico sabe jugar al fútbol. Lo difícil es preguntar si puede jugar con los demás. Cuando un misterioso libro azul lo lleva a un barco pirata, hay un lugar para él entre quienes tiran de las cuerdas. Quizá en el recreo también haya un lugar para él."
+  },
+  "author": "EmBri Originals",
+  "categories": [
+    "adventure",
+    "friendship",
+    "original"
+  ],
+  "recommendedAges": {
+    "min": 4,
+    "max": 8
+  },
+  "availability": "free",
+  "rights": {
+    "credit": "An original bilingual picture book from EmBri Originals. Story and illustrations prepared for EmBri Originals.",
+    "sourceUrl": "https://embriapp.com/publishing/v1/books/one-more-for-the-crew/14/read.html"
+  },
+  "cover": {
+    "path": "images/cover.jpg",
+    "bytes": 324478,
+    "sha256": "b857b3c2e2abf793351e670fae40bb4ed3bcdc7efd577479d92f9e52ec09c873",
+    "mimeType": "image/jpeg",
+    "alt": {
+      "en": "Nico sits at the playground with a lighter blue book marked only by a golden compass. A sail and waves rise from its pages.",
+      "es": "Nico está sentado en el patio con un libro azul claro que solo lleva una rosa de los vientos dorada. Una vela y unas olas surgen de sus páginas."
+    }
+  },
+  "pages": [
+    {
+      "pageId": "recess",
+      "text": {
+        "en": "At recess, Nico watched the other children play.\n\nThe ball rolled across the grass, and sneakers thudded softly. Nico had played this game before. He knew where to run and when to pass.\n\nHe just didn’t know how to ask if he could play.",
+        "es": "En el recreo, Nico miraba a los demás jugar.\n\nLa pelota rodó por el pasto entre pisadas suaves. Nico ya había jugado antes. Sabía adónde correr y cuándo pasar la pelota.\n\nLo que no sabía era cómo preguntar si podía jugar."
+      },
+      "illustration": {
+        "path": "images/illustration-1.jpg",
+        "bytes": 138648,
+        "sha256": "57ccfa51cc4e9b5df049f2968e8eb7c95dbd61309e0760dcbe642182c6afc9fc",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Nico watches the soccer game. The school is on the left and the orange slide is behind the field on the right.",
+          "es": "Nico mira el partido. La escuela está a la izquierda y el tobogán naranja está detrás de la cancha, a la derecha."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.078,
+              "y": 0.091,
+              "width": 0.836,
+              "height": 0.338
+            },
+            "image": {
+              "path": "images/page-01-portrait.jpg",
+              "bytes": 258060,
+              "sha256": "a1115467775be6cb987821888846a749525d0050ba6614267a6af42df5788da1",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico watches the soccer game. The school is on the left and the orange slide is behind the field on the right.",
+                "es": "Nico mira el partido. La escuela está a la izquierda y el tobogán naranja está detrás de la cancha, a la derecha."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.66,
+              "y": 0.1,
+              "width": 0.296,
+              "height": 0.592
+            },
+            "image": {
+              "path": "images/page-01-wide.jpg",
+              "bytes": 255982,
+              "sha256": "e03906b28c704f7606419166f1c3658afc43f188d8f50e7508b86b28e5cc223d",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico watches the soccer game. The school is on the left and the orange slide is behind the field on the right.",
+                "es": "Nico mira el partido. La escuela está a la izquierda y el tobogán naranja está detrás de la cancha, a la derecha."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.085,
+              "y": 0.075,
+              "width": 0.83,
+              "height": 0.32
+            },
+            "image": {
+              "path": "images/page-01-tall-phone.jpg",
+              "bytes": 818366,
+              "sha256": "7b62e83987d086bfb3b608df7f4cc4673de246376ce919ff61e7d66ed6d1a843",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico watches the soccer game. The school is on the left and the orange slide is behind the field on the right.",
+                "es": "Nico mira el partido. La escuela está a la izquierda y el tobogán naranja está detrás de la cancha, a la derecha."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "one-step",
+      "text": {
+        "en": "“Maybe I could play,” he whispered.\n\nHe took one step, then another. He opened his mouth, but the words wouldn’t come out.\n\n“Never mind.”",
+        "es": "—Tal vez podría jugar —susurró.\n\nDio un paso, luego otro. Abrió la boca, pero no le salieron las palabras.\n\n—Mejor no."
+      },
+      "illustration": {
+        "path": "images/illustration-2.jpg",
+        "bytes": 130221,
+        "sha256": "04a5e38b3811696a4992163ffd10400fd138fa805885167a1bbb5b66d98d574b",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Nico pauses with both feet in the grass just outside the chalk line, watching the others play.",
+          "es": "Nico se detiene con los dos pies en el pasto, justo fuera de la línea de tiza, y mira a los demás jugar."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.089,
+              "y": 0.102,
+              "width": 0.782,
+              "height": 0.255
+            },
+            "image": {
+              "path": "images/page-02-portrait.jpg",
+              "bytes": 248384,
+              "sha256": "42d4b3c5c04f164d8c6fb3c98d65ce186d292ed7c05c08cf1ae0ebd98cc51c8c",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico pauses with both feet in the grass just outside the chalk line, watching the others play.",
+                "es": "Nico se detiene con los dos pies en el pasto, justo fuera de la línea de tiza, y mira a los demás jugar."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.66,
+              "y": 0.146,
+              "width": 0.286,
+              "height": 0.457
+            },
+            "image": {
+              "path": "images/page-02-wide.jpg",
+              "bytes": 244784,
+              "sha256": "893c14473ab70afba1ffaf0140c8b788175b3e0b0303660a50b1581243a44481",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico pauses with both feet in the grass just outside the chalk line, watching the others play.",
+                "es": "Nico se detiene con los dos pies en el pasto, justo fuera de la línea de tiza, y mira a los demás jugar."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.085,
+              "y": 0.089,
+              "width": 0.83,
+              "height": 0.318
+            },
+            "image": {
+              "path": "images/page-02-tall-phone.jpg",
+              "bytes": 770354,
+              "sha256": "a60b58d3155194ae4299b1fd502e3c9ac121df1770839767442dff0e8325f5d6",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico pauses with both feet in the grass just outside the chalk line, watching the others play.",
+                "es": "Nico se detiene con los dos pies en el pasto, justo fuera de la línea de tiza, y mira a los demás jugar."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "under-the-bench",
+      "text": {
+        "en": "As Nico walked away, something caught his eye.\n\nA blue book lay in the grass. A golden star glinted on its cover.\n\n“What’s this?” he wondered.",
+        "es": "Mientras se alejaba, algo le llamó la atención.\n\nHabía un libro azul en el pasto. En la portada brillaba una estrella dorada.\n\n«¿Qué será esto?», pensó."
+      },
+      "illustration": {
+        "path": "images/illustration-3.jpg",
+        "bytes": 131643,
+        "sha256": "110cfb2f056766cc10e3f0d1ab2885055c77f99c189279ae738f671ea1522e53",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Nico crouches to look at the blue book in the grass just outside the marked field.",
+          "es": "Nico se agacha para mirar el libro azul en el pasto, justo fuera de la cancha."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.101,
+              "y": 0.1,
+              "width": 0.789,
+              "height": 0.277
+            },
+            "image": {
+              "path": "images/page-03-portrait.jpg",
+              "bytes": 250615,
+              "sha256": "a980f674c5290ca6b75571b3769bd6ce7d6f2435ff119d6fcb0f0b7f46d3aac7",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico crouches to look at the blue book in the grass just outside the marked field.",
+                "es": "Nico se agacha para mirar el libro azul en el pasto, justo fuera de la cancha."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.66,
+              "y": 0.138,
+              "width": 0.283,
+              "height": 0.476
+            },
+            "image": {
+              "path": "images/page-03-wide.jpg",
+              "bytes": 249718,
+              "sha256": "1b32224a26395a59a5b946d9d0aa396567f3dd526a2934769ef2a9a48b46172f",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico crouches to look at the blue book in the grass just outside the marked field.",
+                "es": "Nico se agacha para mirar el libro azul en el pasto, justo fuera de la cancha."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.085,
+              "y": 0.089,
+              "width": 0.83,
+              "height": 0.318
+            },
+            "image": {
+              "path": "images/page-03-tall-phone.jpg",
+              "bytes": 773633,
+              "sha256": "ecc349065013b160ae56a47017cd8b9cca4cfb2e45bfb2f8343a92ada0196c88",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico crouches to look at the blue book in the grass just outside the marked field.",
+                "es": "Nico se agacha para mirar el libro azul en el pasto, justo fuera de la cancha."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "opening-the-book",
+      "text": {
+        "en": "Nico picked up the book and opened it.\n\nOn the first page, he read:\n\nOne More for the Crew.\n\nSuddenly, the pages began to flutter.",
+        "es": "Nico recogió el libro y lo abrió.\n\nEn la primera página leyó:\n\nUno más para la tripulación.\n\nDe pronto, las páginas empezaron a agitarse."
+      },
+      "illustration": {
+        "path": "images/illustration-4.jpg",
+        "bytes": 236294,
+        "sha256": "bbe0ef0569a21c16c2c60c2e4d7a0cd922ce71d0fff6a2a7f92996a2ff6fab6f",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Nico sits in the grass and watches the cream pages of the blue book begin to lift.",
+          "es": "Nico se sienta en el pasto y mira cómo se alzan las páginas color crema del libro azul."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.105,
+              "y": 0.074,
+              "width": 0.787,
+              "height": 0.273
+            },
+            "image": {
+              "path": "images/page-04-portrait.jpg",
+              "bytes": 251241,
+              "sha256": "e987a0869f3c85a2214f47ccc479607444b591fe9ab8e8a2c11bcb2f525973d3",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico sits in the grass and watches the cream pages of the blue book begin to lift.",
+                "es": "Nico se sienta en el pasto y mira cómo se alzan las páginas color crema del libro azul."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.735,
+              "y": 0.165,
+              "width": 0.221,
+              "height": 0.625
+            },
+            "image": {
+              "path": "images/page-04-wide.jpg",
+              "bytes": 265801,
+              "sha256": "60424ebfb2c433caa7ba3c6b6fde703efa2d6a8188f5adb0d997aefe0ef4d8e7",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico sits in the grass and watches the cream pages of the blue book begin to lift.",
+                "es": "Nico se sienta en el pasto y mira cómo se alzan las páginas color crema del libro azul."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.085,
+              "y": 0.089,
+              "width": 0.83,
+              "height": 0.318
+            },
+            "image": {
+              "path": "images/page-04-tall-phone.jpg",
+              "bytes": 776940,
+              "sha256": "8a3bb36bec9a2dac31ca23112a5814b2aa0b709c9342a4e4a6af5fa05ae3174f",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico sits in the grass and watches the cream pages of the blue book begin to lift.",
+                "es": "Nico se sienta en el pasto y mira cómo se alzan las páginas color crema del libro azul."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "pages-like-sails",
+      "text": {
+        "en": "Whoosh!\n\nThe pages rose like sails. The playground disappeared, and Nico found himself aboard a pirate ship.",
+        "es": "¡Fuuuush!\n\nLas páginas se alzaron como velas. El patio desapareció y Nico se encontró a bordo de un barco pirata."
+      },
+      "illustration": {
+        "path": "images/illustration-5.jpg",
+        "bytes": 294594,
+        "sha256": "cafa07b325e5119ea45a101b29a888954fe57e33a67433366106687aab490854",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "The curled cream sail unfurls above Nico as he stands on the ship’s deck.",
+          "es": "La vela color crema se despliega sobre Nico, que está de pie en la cubierta del barco."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.102,
+              "y": 0.098,
+              "width": 0.768,
+              "height": 0.24
+            },
+            "image": {
+              "path": "images/page-05-portrait.jpg",
+              "bytes": 277119,
+              "sha256": "87eef89afb63b737d76402b82c5e0d6b0fcd9a201f18285a8cbfea0ff670c53a",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The curled cream sail unfurls above Nico as he stands on the ship’s deck.",
+                "es": "La vela color crema se despliega sobre Nico, que está de pie en la cubierta del barco."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.648,
+              "y": 0.162,
+              "width": 0.286,
+              "height": 0.47
+            },
+            "image": {
+              "path": "images/page-05-wide.jpg",
+              "bytes": 294429,
+              "sha256": "7a7b9747574677bff3e5072fa6d9ca9e2d6a08cb0c19b290bd96543e4882fdee",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The curled cream sail unfurls above Nico as he stands on the ship’s deck.",
+                "es": "La vela color crema se despliega sobre Nico, que está de pie en la cubierta del barco."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.085,
+              "y": 0.089,
+              "width": 0.83,
+              "height": 0.318
+            },
+            "image": {
+              "path": "images/page-05-tall-phone.jpg",
+              "bytes": 725837,
+              "sha256": "67a736656b3f0e36f7f579b091a8169a865691e6920ece8a50463bef6ef9c245",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The curled cream sail unfurls above Nico as he stands on the ship’s deck.",
+                "es": "La vela color crema se despliega sobre Nico, que está de pie en la cubierta del barco."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "storm-ahead",
+      "text": {
+        "en": "“Storm ahead!” shouted the captain.\n\n“We need one more at the ropes!”\n\nNico looked behind him. Nobody else was there.\n\n“Me?”",
+        "es": "—¡Tormenta a la vista! —gritó la capitana—. ¡Necesitamos a uno más en las cuerdas!\n\nNico miró hacia atrás. No había nadie más.\n\n—¿Yo?"
+      },
+      "illustration": {
+        "path": "images/illustration-6.jpg",
+        "bytes": 362939,
+        "sha256": "9cb93f3a9cc52f946132ab517f6e8febc6654f28e1d5732cc8246bebbb37b9f1",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "The captain points toward the storm. Nico turns to see who she called.",
+          "es": "La capitana señala la tormenta. Nico se gira para ver a quién llamó."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.1,
+              "y": 0.086,
+              "width": 0.779,
+              "height": 0.265
+            },
+            "image": {
+              "path": "images/page-06-portrait.jpg",
+              "bytes": 283719,
+              "sha256": "c3b634cf53c0922443daf45cf2a5fe27128cc205ec62ec8907925a2349675b62",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The captain points toward the storm. Nico turns to see who she called.",
+                "es": "La capitana señala la tormenta. Nico se gira para ver a quién llamó."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.665,
+              "y": 0.166,
+              "width": 0.274,
+              "height": 0.501
+            },
+            "image": {
+              "path": "images/page-06-wide.jpg",
+              "bytes": 260297,
+              "sha256": "59f619a4c279fd382ca9bc3650254c4fdb629cafe6795286a7a9b9771579512e",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The captain points toward the storm. Nico turns to see who she called.",
+                "es": "La capitana señala la tormenta. Nico se gira para ver a quién llamó."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.085,
+              "y": 0.089,
+              "width": 0.83,
+              "height": 0.318
+            },
+            "image": {
+              "path": "images/page-06-tall-phone.jpg",
+              "bytes": 736141,
+              "sha256": "06967ea04541d473a7e57632ac532c2ac70b21e502d6fe8659e51de3e047a47c",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The captain points toward the storm. Nico turns to see who she called.",
+                "es": "La capitana señala la tormenta. Nico se gira para ver a quién llamó."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "grab-here",
+      "text": {
+        "en": "“But I don’t know how,” Nico said.\n\nA sailor wearing a red cap smiled.\n\n“That’s okay. I’ll show you. Grab here and pull with us.”",
+        "es": "—Pero no sé cómo —dijo Nico.\n\nUn marinero de gorra roja sonrió.\n\n—No pasa nada. Yo te enseño. Agarra aquí y tira con nosotros."
+      },
+      "illustration": {
+        "path": "images/illustration-7.jpg",
+        "bytes": 340846,
+        "sha256": "29c28edd591071562eed729981332f421db67d87cc88b4164948cdf2afcb21e3",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "A sailor in a red cap shows Nico where to grab the rope.",
+          "es": "Un marinero de gorra roja le enseña a Nico de dónde agarrar la cuerda."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.1,
+              "y": 0.107,
+              "width": 0.786,
+              "height": 0.25
+            },
+            "image": {
+              "path": "images/page-07-portrait.jpg",
+              "bytes": 261070,
+              "sha256": "d0df3b8d77a1489ec81d7b104fd06d7b2475e19206e25ea466f94d50f1d26606",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "A sailor in a red cap shows Nico where to grab the rope.",
+                "es": "Un marinero de gorra roja le enseña a Nico de dónde agarrar la cuerda."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.66,
+              "y": 0.165,
+              "width": 0.28,
+              "height": 0.479
+            },
+            "image": {
+              "path": "images/page-07-wide.jpg",
+              "bytes": 248978,
+              "sha256": "f54de17732b66e96fd9dc7e7056a51d2f869c8b7722bb1a2ab7b803f21bc619e",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "A sailor in a red cap shows Nico where to grab the rope.",
+                "es": "Un marinero de gorra roja le enseña a Nico de dónde agarrar la cuerda."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.085,
+              "y": 0.089,
+              "width": 0.83,
+              "height": 0.318
+            },
+            "image": {
+              "path": "images/page-07-tall-phone.jpg",
+              "bytes": 703807,
+              "sha256": "3396720c01823fd3904382790c2976bc7bd1f511940dc678aec1229d17cc76eb",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "A sailor in a red cap shows Nico where to grab the rope.",
+                "es": "Un marinero de gorra roja le enseña a Nico de dónde agarrar la cuerda."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "hold-on",
+      "text": {
+        "en": "Nico grabbed the rope.\n\n“One, two, three!” called the crew.\n\nThe wind blew. His shoes slipped. The rope pulled back.\n\nBut Nico held on.",
+        "es": "Nico agarró la cuerda.\n\n—¡Uno, dos, tres! —gritó la tripulación.\n\nEl viento sopló. Sus tenis resbalaron. La cuerda tiró con fuerza.\n\nPero Nico no la soltó."
+      },
+      "illustration": {
+        "path": "images/illustration-8.jpg",
+        "bytes": 377875,
+        "sha256": "0120c9593f6dcd2914a00065bcbb52dc60983f7c7e2fafdee4039882c2d1122f",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Nico and the crew pull on the rope together as the ship pitches.",
+          "es": "Nico y la tripulación tiran de la cuerda juntos mientras el barco se balancea."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.105,
+              "y": 0.103,
+              "width": 0.776,
+              "height": 0.265
+            },
+            "image": {
+              "path": "images/page-08-portrait.jpg",
+              "bytes": 293109,
+              "sha256": "4c3bb8f30b85d07b92cda64893c80ae8411b08d3178c624fc21b694863291277",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico and the crew pull on the rope together as the ship pitches.",
+                "es": "Nico y la tripulación tiran de la cuerda juntos mientras el barco se balancea."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.664,
+              "y": 0.159,
+              "width": 0.272,
+              "height": 0.512
+            },
+            "image": {
+              "path": "images/page-08-wide.jpg",
+              "bytes": 273530,
+              "sha256": "618c4eb3bcc5cb5ebac5163289acf509c91032d3a50347c8c7949200aafd915b",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico and the crew pull on the rope together as the ship pitches.",
+                "es": "Nico y la tripulación tiran de la cuerda juntos mientras el barco se balancea."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.085,
+              "y": 0.089,
+              "width": 0.83,
+              "height": 0.318
+            },
+            "image": {
+              "path": "images/page-08-tall-phone.jpg",
+              "bytes": 804514,
+              "sha256": "426f753e54ef439516b1632b548b99f8d051611665c28a22251222bc6ae54e1f",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico and the crew pull on the rope together as the ship pitches.",
+                "es": "Nico y la tripulación tiran de la cuerda juntos mientras el barco se balancea."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "past-the-rocks",
+      "text": {
+        "en": "The enormous sail turned, and the ship sailed safely past the rocks.\n\n“We did it!” shouted the crew.\n\nNico smiled.\n\nHe had helped.",
+        "es": "La enorme vela giró y el barco pasó junto a las rocas sin tocarlas.\n\n—¡Lo logramos! —gritó la tripulación.\n\nNico sonrió.\n\nHabía ayudado."
+      },
+      "illustration": {
+        "path": "images/illustration-9.jpg",
+        "bytes": 357126,
+        "sha256": "181dc84f66cba5e4491d328015096ada735127c0a9eae9cb26debdfa41a1e1ae",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "The ship sails past the rocks. Nico and his crewmates smile.",
+          "es": "El barco pasa junto a las rocas. Nico y sus compañeros sonríen."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.099,
+              "y": 0.093,
+              "width": 0.783,
+              "height": 0.269
+            },
+            "image": {
+              "path": "images/page-09-portrait.jpg",
+              "bytes": 285033,
+              "sha256": "b6d5c144c3d0e0741c0ebc81392aa98426fa0abb4a4ec86f31d6cb05fa1271cc",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The ship sails past the rocks. Nico and his crewmates smile.",
+                "es": "El barco pasa junto a las rocas. Nico y sus compañeros sonríen."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.657,
+              "y": 0.168,
+              "width": 0.279,
+              "height": 0.492
+            },
+            "image": {
+              "path": "images/page-09-wide.jpg",
+              "bytes": 266162,
+              "sha256": "35d7b30510bf6ebdb75fc43b9e0f267e1298497b0ab8706090d01099720ce841",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The ship sails past the rocks. Nico and his crewmates smile.",
+                "es": "El barco pasa junto a las rocas. Nico y sus compañeros sonríen."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.085,
+              "y": 0.089,
+              "width": 0.83,
+              "height": 0.318
+            },
+            "image": {
+              "path": "images/page-09-tall-phone.jpg",
+              "bytes": 738988,
+              "sha256": "7f10f100dcebe2c6285fe5a8d45f3086f25194908f3c41b27d1a0745a771204e",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The ship sails past the rocks. Nico and his crewmates smile.",
+                "es": "El barco pasa junto a las rocas. Nico y sus compañeros sonríen."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "the-blue-book",
+      "text": {
+        "en": "The captain walked toward Nico, holding something familiar.\n\nIt was the blue book.\n\n“We couldn’t have done it without you,” she said.\n\nNico took the book and closed it.",
+        "es": "La capitana se acercó con algo que Nico reconoció.\n\nEra el libro azul.\n\n—No lo habríamos logrado sin ti —dijo.\n\nNico tomó el libro y lo cerró."
+      },
+      "illustration": {
+        "path": "images/illustration-10.jpg",
+        "bytes": 231386,
+        "sha256": "bd753ffaee58eb7389a1cef6e917e0b23d40bddab2b78d27914872af12ed88eb",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "The captain hands Nico the open blue book. Its two covers face outward, with the golden compass star on the front.",
+          "es": "La capitana le entrega el libro azul abierto a Nico. Las dos tapas se ven por fuera y la estrella dorada está en la portada."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.106,
+              "y": 0.108,
+              "width": 0.77,
+              "height": 0.28
+            },
+            "image": {
+              "path": "images/page-10-portrait.jpg",
+              "bytes": 293000,
+              "sha256": "af23d64783ea8135843adb7b5882b3889eed11029775553f92c4122d751c900c",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The captain hands Nico the open blue book. Its two covers face outward, with the golden compass star on the front.",
+                "es": "La capitana le entrega el libro azul abierto a Nico. Las dos tapas se ven por fuera y la estrella dorada está en la portada."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.612,
+              "y": 0.222,
+              "width": 0.305,
+              "height": 0.49
+            },
+            "image": {
+              "path": "images/page-10-wide.jpg",
+              "bytes": 304621,
+              "sha256": "a000e06595cd471eba85a675052dbe5b45f2085b776f646d9747f20c9938be4c",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The captain hands Nico the open blue book. Its two covers face outward, with the golden compass star on the front.",
+                "es": "La capitana le entrega el libro azul abierto a Nico. Las dos tapas se ven por fuera y la estrella dorada está en la portada."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.075,
+              "y": 0.105,
+              "width": 0.84,
+              "height": 0.335
+            },
+            "image": {
+              "path": "images/page-10-tall-phone.jpg",
+              "bytes": 860179,
+              "sha256": "5bbf134a33725b0bca1468cb401f20df891e456fd3313ec901f1da7017c6442b",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The captain hands Nico the open blue book. Its two covers face outward, with the golden compass star on the front.",
+                "es": "La capitana le entrega el libro azul abierto a Nico. Las dos tapas se ven por fuera y la estrella dorada está en la portada."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "can-i-play",
+      "text": {
+        "en": "Thump!\n\nNico was back beside the playground. The other children were still playing.\n\nHe set the book back where he’d found it. He took a deep breath and walked toward them.\n\n“Can I play?”\n\n“Sure!” a child replied. “We need one more.”",
+        "es": "¡Pum!\n\nNico estaba otra vez junto al patio. Los demás seguían jugando.\n\nDejó el libro donde lo había encontrado. Respiró hondo y se acercó.\n\n—¿Puedo jugar?\n\n—¡Claro! —respondió alguien—. Nos falta uno."
+      },
+      "illustration": {
+        "path": "images/illustration-11.jpg",
+        "bytes": 137108,
+        "sha256": "61029227389abda648b629dd1ccb01e23f4c79091d763ec4c12f2de69918b658",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Back at recess, Nico approaches one of the soccer players.",
+          "es": "De vuelta en el recreo, Nico se acerca a una de las jugadoras."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.08,
+              "y": 0.059,
+              "width": 0.831,
+              "height": 0.37
+            },
+            "image": {
+              "path": "images/page-11-portrait.jpg",
+              "bytes": 255080,
+              "sha256": "90dc9b00ffc3df9310a3406381a3aa1246c2ef02b91db1e6d8ef7728bcd7b5c1",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Back at recess, Nico approaches one of the soccer players.",
+                "es": "De vuelta en el recreo, Nico se acerca a una de las jugadoras."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.685,
+              "y": 0.082,
+              "width": 0.274,
+              "height": 0.694
+            },
+            "image": {
+              "path": "images/page-11-wide.jpg",
+              "bytes": 258162,
+              "sha256": "12f37f12ae526019722f75a4f553b20069a953d4891fc3cbaefc1b951804a790",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Back at recess, Nico approaches one of the soccer players.",
+                "es": "De vuelta en el recreo, Nico se acerca a una de las jugadoras."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.085,
+              "y": 0.075,
+              "width": 0.83,
+              "height": 0.32
+            },
+            "image": {
+              "path": "images/page-11-tall-phone.jpg",
+              "bytes": 774230,
+              "sha256": "36e0043d3ca89bf5d377e60fe3a55e3acc1e1477d05027b5e74c6b84c7df033a",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Back at recess, Nico approaches one of the soccer players.",
+                "es": "De vuelta en el recreo, Nico se acerca a una de las jugadoras."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "one-more",
+      "text": {
+        "en": "Nico ran onto the field, laughing as the ball rolled toward him. He passed it to a teammate.\n\n“Nice pass, Nico!”",
+        "es": "Nico corrió a la cancha riendo. La pelota rodó hacia él y se la pasó a otro jugador.\n\n—¡Buen pase, Nico!"
+      },
+      "illustration": {
+        "path": "images/illustration-12.jpg",
+        "bytes": 135253,
+        "sha256": "62d06c8b791bda86e3b3aed7310f12249b9a9b347b9ab40fec1ca58d4e6b4bd9",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Nico sends the soccer ball rolling toward his teammate.",
+          "es": "Nico le pasa la pelota a su compañera."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.099,
+              "y": 0.108,
+              "width": 0.785,
+              "height": 0.23
+            },
+            "image": {
+              "path": "images/page-12-portrait.jpg",
+              "bytes": 255262,
+              "sha256": "163c3f10159508d4f86e572482eda6061b75d3ffa386a9e0503466c0e8e7bb4a",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico sends the soccer ball rolling toward his teammate.",
+                "es": "Nico le pasa la pelota a su compañera."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.66,
+              "y": 0.152,
+              "width": 0.282,
+              "height": 0.41
+            },
+            "image": {
+              "path": "images/page-12-wide.jpg",
+              "bytes": 255730,
+              "sha256": "cd00640e49c2e23b649aca166427168494bc3f2af294f1248bd0b0030aa43dce",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico sends the soccer ball rolling toward his teammate.",
+                "es": "Nico le pasa la pelota a su compañera."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.085,
+              "y": 0.089,
+              "width": 0.83,
+              "height": 0.318
+            },
+            "image": {
+              "path": "images/page-12-tall-phone.jpg",
+              "bytes": 782304,
+              "sha256": "c4784fdfa89eac83713a75b5fad83451b5f4b0841ac3e280ab6baa59d2024866",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico sends the soccer ball rolling toward his teammate.",
+                "es": "Nico le pasa la pelota a su compañera."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "the-book-vanishes",
+      "text": {
+        "en": "Behind him, in the same patch of grass, the golden star shimmered.\n\nAnd just like that, the book disappeared.",
+        "es": "A su espalda, en el mismo rincón del pasto, brilló la estrella dorada.\n\nY así, sin más, el libro desapareció."
+      },
+      "illustration": {
+        "path": "images/illustration-13.jpg",
+        "bytes": 126961,
+        "sha256": "c391f8ceaca8c9fcce137cc549a154d04541740e24088072aefba81b3d379c9e",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "The book starts to disappear in the same patch of grass while Nico and the others play on the field in the distance.",
+          "es": "El libro empieza a desaparecer en el mismo rincón del pasto mientras Nico y los demás juegan a lo lejos."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.1,
+              "y": 0.112,
+              "width": 0.79,
+              "height": 0.234
+            },
+            "image": {
+              "path": "images/page-13-portrait.jpg",
+              "bytes": 250346,
+              "sha256": "3c9a8822b4f3a00db21bddc378437d3d32ba36a96aa660298f18fc53adf8bbc2",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The book starts to disappear in the same patch of grass while Nico and the others play on the field in the distance.",
+                "es": "El libro empieza a desaparecer en el mismo rincón del pasto mientras Nico y los demás juegan a lo lejos."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.66,
+              "y": 0.152,
+              "width": 0.28,
+              "height": 0.46
+            },
+            "image": {
+              "path": "images/page-13-wide.jpg",
+              "bytes": 242887,
+              "sha256": "1aace564d3244dabb4934e03f467871b0f500cd599f13fc1d17c5e664ff97f3a",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The book starts to disappear in the same patch of grass while Nico and the others play on the field in the distance.",
+                "es": "El libro empieza a desaparecer en el mismo rincón del pasto mientras Nico y los demás juegan a lo lejos."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.085,
+              "y": 0.089,
+              "width": 0.83,
+              "height": 0.318
+            },
+            "image": {
+              "path": "images/page-13-tall-phone.jpg",
+              "bytes": 790903,
+              "sha256": "dc8cfbbd93663899da983c424d78ff600b2888861f91720606de7b2449ec41b8",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The book starts to disappear in the same patch of grass while Nico and the others play on the field in the distance.",
+                "es": "El libro empieza a desaparecer en el mismo rincón del pasto mientras Nico y los demás juegan a lo lejos."
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
