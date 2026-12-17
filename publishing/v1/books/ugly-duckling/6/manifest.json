@@ -1,0 +1,849 @@
+{
+  "schemaVersion": 1,
+  "bookId": "ugly-duckling",
+  "version": 6,
+  "title": {
+    "en": "The Ugly Duckling",
+    "es": "El patito feo"
+  },
+  "description": {
+    "en": "A little gray bird follows the seasons around a pond and learns what it feels like to be welcomed.",
+    "es": "Un pajarito gris recorre un estanque durante las cuatro estaciones y descubre qué se siente cuando le hacen un sitio."
+  },
+  "author": "Hans Christian Andersen · Retold by EmBri Classics",
+  "categories": [
+    "classic",
+    "animals"
+  ],
+  "recommendedAges": {
+    "min": 4,
+    "max": 8
+  },
+  "availability": "free",
+  "rights": {
+    "credit": "Original bilingual retelling by EmBri Classics, based on The Ugly Duckling by Hans Christian Andersen. Reference edition: Hans Andersen’s Fairy Tales, First Series (Project Gutenberg 32571; public domain in the U.S.). New original illustrations for EmBri Classics.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/32571"
+  },
+  "pages": [
+    {
+      "pageId": "last-egg",
+      "text": {
+        "en": "Tap. Tap. Crack! The biggest egg hatched last. Out came a gray little bird with a long neck. The yellow ducklings were already waddling down to the pond. Mama Duck waited. “Come on, little one. There’s room for you, too.”",
+        "es": "Toc. Toc. ¡Cras! El huevo más grande se abrió al final. De él salió un pajarito gris de cuello largo. Los patitos amarillos ya caminaban hacia el estanque. Mamá Pata lo esperó. «Ven, pequeño. También hay sitio para ti»."
+      },
+      "illustration": {
+        "path": "images/illustration-1.jpg",
+        "bytes": 441514,
+        "sha256": "f256dcd11029cfa62250ff05be7ce04f4013a1cb033f2795b5f66ce2639f9bfc",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "A gray hatchling steps out of a large eggshell as Mama Duck waits near the nest.",
+          "es": "Un polluelo gris sale de un huevo grande mientras Mamá Pata lo espera cerca del nido."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.073,
+              "y": 0.652,
+              "width": 0.854,
+              "height": 0.335
+            },
+            "image": {
+              "path": "images/page-01-portrait.jpg",
+              "bytes": 238907,
+              "sha256": "20f13d12ddab476680ba86b188e2c1776cf3b2e01267188116f3bfa032e3e9ba",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "A gray hatchling steps out of a large eggshell as Mama Duck waits near the nest.",
+                "es": "Un polluelo gris sale de un huevo grande mientras Mamá Pata lo espera cerca del nido."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.674,
+              "y": 0.11,
+              "width": 0.284,
+              "height": 0.79
+            },
+            "image": {
+              "path": "images/page-01-wide.jpg",
+              "bytes": 238374,
+              "sha256": "4e16c6a48317a283496d5695af34d6e8dcb71f3c42f4d35e9145a8eb6010fd4d",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "A gray hatchling steps out of a large eggshell as Mama Duck waits near the nest.",
+                "es": "Un polluelo gris sale de un huevo grande mientras Mamá Pata lo espera cerca del nido."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.092,
+              "y": 0.53803683737646,
+              "width": 0.816,
+              "height": 0.346
+            },
+            "image": {
+              "path": "images/page-01-tall-phone.jpg",
+              "bytes": 417522,
+              "sha256": "2cab5fc4f330b4699b57caf56fcf39b7fd7def00d2ccfbb2e145d359cec736d1",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "A gray hatchling steps out of a large eggshell as Mama Duck waits near the nest.",
+                "es": "Un polluelo gris sale de un huevo grande mientras Mamá Pata lo espera cerca del nido."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "first-swim",
+      "text": {
+        "en": "The yellow ducklings slipped into the pond. The little gray bird put in one foot, then the other. Splish! He paddled in a wobbly circle. Mama Duck swam next to him. “Take your time,” she said. He tried again. This time he glided.",
+        "es": "Los patitos amarillos se metieron al estanque. El pajarito gris puso una pata en el agua, luego la otra. ¡Splash! Pataleó y dio una vuelta tambaleándose. Mamá Pata nadó a su lado. «Tómate tu tiempo», le dijo. Volvió a intentarlo. Esta vez se deslizó sobre el agua."
+      },
+      "illustration": {
+        "path": "images/illustration-2.jpg",
+        "bytes": 395098,
+        "sha256": "22ad21c0a79aa33e30b2fed0ab6dfb0af9dacb78bf13b8defdf8a24c8dc9c373",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "The little gray bird tries swimming while Mama Duck stays beside him and the yellow ducklings paddle nearby.",
+          "es": "El pajarito gris prueba a nadar. Mamá Pata se queda a su lado y los patitos amarillos nadan cerca."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.073,
+              "y": 0.652,
+              "width": 0.854,
+              "height": 0.335
+            },
+            "image": {
+              "path": "images/page-02-portrait.jpg",
+              "bytes": 210776,
+              "sha256": "c0a47d6b3369029f46f777fea96c775fc7334c92e48405d108573f0f49f7d5ee",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The little gray bird tries swimming while Mama Duck stays beside him and the yellow ducklings paddle nearby.",
+                "es": "El pajarito gris prueba a nadar. Mamá Pata se queda a su lado y los patitos amarillos nadan cerca."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.674,
+              "y": 0.11,
+              "width": 0.284,
+              "height": 0.79
+            },
+            "image": {
+              "path": "images/page-02-wide.jpg",
+              "bytes": 210251,
+              "sha256": "3574312c2b0ddb00608aeb495a17e9bdd3cc2f65eca68e991594d6922f5c263f",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The little gray bird tries swimming while Mama Duck stays beside him and the yellow ducklings paddle nearby.",
+                "es": "El pajarito gris prueba a nadar. Mamá Pata se queda a su lado y los patitos amarillos nadan cerca."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.092,
+              "y": 0.53803683737646,
+              "width": 0.816,
+              "height": 0.346
+            },
+            "image": {
+              "path": "images/page-02-tall-phone.jpg",
+              "bytes": 377287,
+              "sha256": "63c2aab8e8ddc983bc32ddf7fd0c67f2000fd9b15ff44a30f50d19ec87ef8a84",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The little gray bird tries swimming while Mama Duck stays beside him and the yellow ducklings paddle nearby.",
+                "es": "El pajarito gris prueba a nadar. Mamá Pata se queda a su lado y los patitos amarillos nadan cerca."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "pond",
+      "text": {
+        "en": "The little gray bird could swim as well as anyone. But two young ducks on the bank giggled. “Why is your neck so long?” one asked. He tucked in his neck and paddled away, leaving a little V in the water.",
+        "es": "El pajarito gris nadaba tan bien como cualquiera. Pero dos patitos en la orilla se rieron. «¿Por qué tienes el cuello tan largo?», preguntó uno. Él encogió el cuello y se alejó, dejando una pequeña V en el agua."
+      },
+      "illustration": {
+        "path": "images/illustration-3.jpg",
+        "bytes": 347561,
+        "sha256": "5635d81a1bf66cab52087ff69008fe9eba1c4f19ade44894d6b2c4f12dee51da",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Two ducklings watch from the bank while the gray bird swims away, leaving a V-shaped wake.",
+          "es": "Dos patitos miran desde la orilla mientras el ave gris se aleja dejando una estela en forma de V."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.073,
+              "y": 0.652,
+              "width": 0.854,
+              "height": 0.335
+            },
+            "image": {
+              "path": "images/page-03-portrait.jpg",
+              "bytes": 182282,
+              "sha256": "5b91bf79afe36b1997644792b876e6c7f9fec2a11b0dee20661eadd209d949f5",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Two ducklings watch from the bank while the gray bird swims away, leaving a V-shaped wake.",
+                "es": "Dos patitos miran desde la orilla mientras el ave gris se aleja dejando una estela en forma de V."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.674,
+              "y": 0.11,
+              "width": 0.284,
+              "height": 0.79
+            },
+            "image": {
+              "path": "images/page-03-wide.jpg",
+              "bytes": 181149,
+              "sha256": "a4d10bec9cb1000b7f7a9f0ee2ff3682ca2f0f3838c3e7b2dd74d778e6a2b800",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Two ducklings watch from the bank while the gray bird swims away, leaving a V-shaped wake.",
+                "es": "Dos patitos miran desde la orilla mientras el ave gris se aleja dejando una estela en forma de V."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.092,
+              "y": 0.53803683737646,
+              "width": 0.816,
+              "height": 0.346
+            },
+            "image": {
+              "path": "images/page-03-tall-phone.jpg",
+              "bytes": 333129,
+              "sha256": "b33e0f6c429fa5a66cba0389fff84c60d2ee9d8de071231d1e41e4cb03c7ad43",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Two ducklings watch from the bank while the gray bird swims away, leaving a V-shaped wake.",
+                "es": "Dos patitos miran desde la orilla mientras el ave gris se aleja dejando una estela en forma de V."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "far-bank",
+      "text": {
+        "en": "He followed the reeds to the far side of the pond. Under the leaning willow, the water was still. He stretched his neck a little. Then a little more. Nobody was there to tell him to stop.",
+        "es": "Siguió los juncos hasta el otro lado del estanque. Bajo el sauce inclinado, el agua estaba quieta. Estiró un poquito el cuello. Y luego un poquito más. No había nadie que le dijera que parara."
+      },
+      "illustration": {
+        "path": "images/illustration-4.jpg",
+        "bytes": 377135,
+        "sha256": "4346ffb28dbc106d474080ef1e8cdfe617363c449fbc21c9938a5ccf9ee3fbde",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Under the willow, the gray bird stretches his long neck over still water.",
+          "es": "Bajo el sauce, el ave gris estira su largo cuello sobre el agua tranquila."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.073,
+              "y": 0.652,
+              "width": 0.854,
+              "height": 0.335
+            },
+            "image": {
+              "path": "images/page-04-portrait.jpg",
+              "bytes": 205854,
+              "sha256": "be188aae31fb2f82756b798b4fed9d2bffcf1753fe8e948bf3b102da92593e6e",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Under the willow, the gray bird stretches his long neck over still water.",
+                "es": "Bajo el sauce, el ave gris estira su largo cuello sobre el agua tranquila."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.674,
+              "y": 0.11,
+              "width": 0.284,
+              "height": 0.79
+            },
+            "image": {
+              "path": "images/page-04-wide.jpg",
+              "bytes": 204364,
+              "sha256": "65785e6577e7a8c20750e0205632662ed454f88ecf39bd337c61e1d822bd6af1",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Under the willow, the gray bird stretches his long neck over still water.",
+                "es": "Bajo el sauce, el ave gris estira su largo cuello sobre el agua tranquila."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.092,
+              "y": 0.53803683737646,
+              "width": 0.816,
+              "height": 0.346
+            },
+            "image": {
+              "path": "images/page-04-tall-phone.jpg",
+              "bytes": 366013,
+              "sha256": "113688e0dca66b8d3664ced24566aff057257c518ea8f7802c9beb2182d5565e",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Under the willow, the gray bird stretches his long neck over still water.",
+                "es": "Bajo el sauce, el ave gris estira su largo cuello sobre el agua tranquila."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "white-wings",
+      "text": {
+        "en": "By autumn, the willow had turned gold. Three white birds lifted off from the far end of the pond. The little gray bird stretched his neck and called after them. He surprised himself with how far his voice carried.",
+        "es": "En otoño, el sauce se volvió dorado. Tres aves blancas alzaron el vuelo desde el otro lado del estanque. El pajarito gris estiró el cuello y las llamó. Se sorprendió de lo lejos que llegó su voz."
+      },
+      "illustration": {
+        "path": "images/illustration-5.jpg",
+        "bytes": 454942,
+        "sha256": "5c4780769a962c8befcb5e4be411ef5ebd091e2d4d2f1fb1ad0382bac78cd59e",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "The gray bird calls from the reeds as three white swans fly above the golden willow.",
+          "es": "El ave gris llama desde los juncos mientras tres cisnes blancos vuelan sobre el sauce dorado."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.073,
+              "y": 0.652,
+              "width": 0.854,
+              "height": 0.335
+            },
+            "image": {
+              "path": "images/page-05-portrait.jpg",
+              "bytes": 245209,
+              "sha256": "9c1fa4dcc3251f596437ccd29c7b76773701bc6e2d7918e132861d8674255e6e",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The gray bird calls from the reeds as three white swans fly above the golden willow.",
+                "es": "El ave gris llama desde los juncos mientras tres cisnes blancos vuelan sobre el sauce dorado."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.674,
+              "y": 0.11,
+              "width": 0.284,
+              "height": 0.79
+            },
+            "image": {
+              "path": "images/page-05-wide.jpg",
+              "bytes": 242025,
+              "sha256": "3f36742576b6d6258ee61447c293d81ee0028945ccc2d124ad062c590c8889b2",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The gray bird calls from the reeds as three white swans fly above the golden willow.",
+                "es": "El ave gris llama desde los juncos mientras tres cisnes blancos vuelan sobre el sauce dorado."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.092,
+              "y": 0.53803683737646,
+              "width": 0.816,
+              "height": 0.346
+            },
+            "image": {
+              "path": "images/page-05-tall-phone.jpg",
+              "bytes": 431108,
+              "sha256": "a89586c75442b99d8d5e268cda107e307db1734af6f40d6c4639583e6aa7a322",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The gray bird calls from the reeds as three white swans fly above the golden willow.",
+                "es": "El ave gris llama desde los juncos mientras tres cisnes blancos vuelan sobre el sauce dorado."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "winter",
+      "text": {
+        "en": "Snow covered the reeds, and ice closed in around him. A farmer saw him by the willow and lifted him gently into a warm coat. For the coldest part of winter, the gray bird slept on soft straw.",
+        "es": "La nieve cubrió los juncos y el hielo fue cerrándose a su alrededor. Un campesino lo vio junto al sauce y lo recogió con cuidado. Durante los días más fríos, el ave gris durmió sobre paja suave y calentita."
+      },
+      "illustration": {
+        "path": "images/illustration-6.jpg",
+        "bytes": 484516,
+        "sha256": "a0a9177ce68ed8c17e5c72df3371f5c8c28461ca2aa05df63091a3dde3d8b75e",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Beside the frozen pond, a farmer gently warms the gray bird inside a coat.",
+          "es": "Junto al estanque helado, un campesino abriga con cuidado al ave gris en su abrigo."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.073,
+              "y": 0.652,
+              "width": 0.854,
+              "height": 0.335
+            },
+            "image": {
+              "path": "images/page-06-portrait.jpg",
+              "bytes": 265937,
+              "sha256": "8e643c3d222db5acfc9a491b1b9c166ab5d7ffd6fd1e5ea494478e82b1db9c79",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Beside the frozen pond, a farmer gently warms the gray bird inside a coat.",
+                "es": "Junto al estanque helado, un campesino abriga con cuidado al ave gris en su abrigo."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.674,
+              "y": 0.11,
+              "width": 0.284,
+              "height": 0.79
+            },
+            "image": {
+              "path": "images/page-06-wide.jpg",
+              "bytes": 265109,
+              "sha256": "70214499cea90f5bf57794f9c1df4d0bebac0b32f98e446734391ca924d81537",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Beside the frozen pond, a farmer gently warms the gray bird inside a coat.",
+                "es": "Junto al estanque helado, un campesino abriga con cuidado al ave gris en su abrigo."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.092,
+              "y": 0.53803683737646,
+              "width": 0.816,
+              "height": 0.346
+            },
+            "image": {
+              "path": "images/page-06-tall-phone.jpg",
+              "bytes": 456651,
+              "sha256": "495f7827b901227ff6681f28d4999025d85cd73d998fe1e812bce6164658bcec",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Beside the frozen pond, a farmer gently warms the gray bird inside a coat.",
+                "es": "Junto al estanque helado, un campesino abriga con cuidado al ave gris en su abrigo."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "straw-shelter",
+      "text": {
+        "en": "One snowy evening, a sparrow hopped in through a crack in the barn door. The little gray bird nudged some straw toward her. She tucked her feet into it and settled down beside him. Outside, the snow kept falling. Inside, neither of them was alone.",
+        "es": "Una tarde de nieve, una gorrión entró dando saltitos por una rendija de la puerta del granero. El pajarito gris le acercó un poco de paja. El gorrión escondió las patitas entre la paja y se acurrucó a su lado. Afuera seguía nevando. Adentro, se hacían compañía."
+      },
+      "illustration": {
+        "path": "images/illustration-7.jpg",
+        "bytes": 525130,
+        "sha256": "4c194dce598f7c13eb8017d04a0deaaeac98d5847e734978c67ae11b5cf3cbf0",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "The gray bird pushes a little straw toward a sparrow in the warm barn, while snow falls outside.",
+          "es": "El ave gris le acerca un poco de paja a un gorrión en el granero, mientras afuera cae la nieve."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.073,
+              "y": 0.652,
+              "width": 0.854,
+              "height": 0.335
+            },
+            "image": {
+              "path": "images/page-07-portrait.jpg",
+              "bytes": 287192,
+              "sha256": "047ac97b041539684cd3acdf37c76e9973698a82c67b6116de5356bb7d33f4ac",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The gray bird pushes a little straw toward a sparrow in the warm barn, while snow falls outside.",
+                "es": "El ave gris le acerca un poco de paja a un gorrión en el granero, mientras afuera cae la nieve."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.674,
+              "y": 0.11,
+              "width": 0.284,
+              "height": 0.79
+            },
+            "image": {
+              "path": "images/page-07-wide.jpg",
+              "bytes": 287145,
+              "sha256": "1789dbe949757912b8a3656b97b4bcf8348ae054651e5cdbc3c3ddb81fafcb6b",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The gray bird pushes a little straw toward a sparrow in the warm barn, while snow falls outside.",
+                "es": "El ave gris le acerca un poco de paja a un gorrión en el granero, mientras afuera cae la nieve."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.092,
+              "y": 0.53803683737646,
+              "width": 0.816,
+              "height": 0.346
+            },
+            "image": {
+              "path": "images/page-07-tall-phone.jpg",
+              "bytes": 484468,
+              "sha256": "dd7b2728e9fc79d0e8c8d4fd45862090aa27b40b8382a61785086a361300076c",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The gray bird pushes a little straw toward a sparrow in the warm barn, while snow falls outside.",
+                "es": "El ave gris le acerca un poco de paja a un gorrión en el granero, mientras afuera cae la nieve."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "thaw",
+      "text": {
+        "en": "When the ice melted, he followed the reeds back to the willow. Three swans floated in the open water. He stopped at the bank, then took one small step into the pond. One of the swans turned toward him and waited.",
+        "es": "Cuando se derritió el hielo, siguió los juncos de vuelta al sauce. Tres cisnes flotaban en el agua. Se detuvo en la orilla y luego dio un pasito hacia el estanque. Uno de los cisnes se volvió y lo esperó."
+      },
+      "illustration": {
+        "path": "images/illustration-8.jpg",
+        "bytes": 403617,
+        "sha256": "8090ac4cfb1b4d8590166d027951a75db984734e366d961abcbe8c2df6041cbf",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "The young bird enters the thawed pond, where a swan turns to face him.",
+          "es": "El ave joven entra al estanque ya descongelado. Un cisne se vuelve para mirarla."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.073,
+              "y": 0.652,
+              "width": 0.854,
+              "height": 0.335
+            },
+            "image": {
+              "path": "images/page-08-portrait.jpg",
+              "bytes": 214720,
+              "sha256": "a94ab7f80d80cfd3aa096a17c836117eabe1f75168d19ee90135535c69cc058e",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The young bird enters the thawed pond, where a swan turns to face him.",
+                "es": "El ave joven entra al estanque ya descongelado. Un cisne se vuelve para mirarla."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.674,
+              "y": 0.11,
+              "width": 0.284,
+              "height": 0.79
+            },
+            "image": {
+              "path": "images/page-08-wide.jpg",
+              "bytes": 213847,
+              "sha256": "f1fe2bbb91cf5889dcf17b5c2d0b73715f9b468472b06d9d3b284f6af289e879",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The young bird enters the thawed pond, where a swan turns to face him.",
+                "es": "El ave joven entra al estanque ya descongelado. Un cisne se vuelve para mirarla."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.092,
+              "y": 0.53803683737646,
+              "width": 0.816,
+              "height": 0.346
+            },
+            "image": {
+              "path": "images/page-08-tall-phone.jpg",
+              "bytes": 383192,
+              "sha256": "16bfafd81091ae3b986e556754a23305c3dd59802c4131b1d4b0faf8f6871055",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The young bird enters the thawed pond, where a swan turns to face him.",
+                "es": "El ave joven entra al estanque ya descongelado. Un cisne se vuelve para mirarla."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "reflection",
+      "text": {
+        "en": "The swan swam close. He bent his head and saw two long white necks in the water. He lifted his head. So did the bird in the water. That was him. He was a swan, too.",
+        "es": "El cisne se acercó. Él bajó la cabeza y vio dos cuellos largos y blancos en el agua. Levantó la cabeza. El ave del agua hizo lo mismo. Era él. Él también era un cisne."
+      },
+      "illustration": {
+        "path": "images/illustration-9.jpg",
+        "bytes": 380579,
+        "sha256": "30a069480af758a55dcfef8271eeb7493eba154d26c280562d829212970c6642",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Two white swans lean over the water. The young swan sees his own reflection beside the other swan's.",
+          "es": "Dos cisnes blancos se inclinan sobre el agua. El cisne joven ve su reflejo junto al del otro."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.073,
+              "y": 0.652,
+              "width": 0.854,
+              "height": 0.335
+            },
+            "image": {
+              "path": "images/page-09-portrait.jpg",
+              "bytes": 208254,
+              "sha256": "d95f36c696159c7c1c110a71aaf1ced89ae8d8b469b677f1bdedef904ca15785",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Two white swans lean over the water. The young swan sees his own reflection beside the other swan's.",
+                "es": "Dos cisnes blancos se inclinan sobre el agua. El cisne joven ve su reflejo junto al del otro."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.674,
+              "y": 0.11,
+              "width": 0.284,
+              "height": 0.79
+            },
+            "image": {
+              "path": "images/page-09-wide.jpg",
+              "bytes": 205767,
+              "sha256": "f94367ba0585e2c0d8a1da664971974e41109f6935ac433d01b9cbeb04968958",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Two white swans lean over the water. The young swan sees his own reflection beside the other swan's.",
+                "es": "Dos cisnes blancos se inclinan sobre el agua. El cisne joven ve su reflejo junto al del otro."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.092,
+              "y": 0.53803683737646,
+              "width": 0.816,
+              "height": 0.346
+            },
+            "image": {
+              "path": "images/page-09-tall-phone.jpg",
+              "bytes": 371271,
+              "sha256": "a3d069879bc96858dfb60d7acd1e286386255c734a272fdfc3e5ee18240e1206",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Two white swans lean over the water. The young swan sees his own reflection beside the other swan's.",
+                "es": "Dos cisnes blancos se inclinan sobre el agua. El cisne joven ve su reflejo junto al del otro."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "together",
+      "text": {
+        "en": "The swans made room for him beside the willow. Then he saw a little brown duck at the edge of the pond, waiting all alone. He moved over. “Come on, little one,” he said. “There’s room for you, too.”",
+        "es": "Los cisnes le hicieron sitio junto al sauce. Entonces vio un patito marrón que esperaba solito en la orilla. Se hizo a un lado. «Ven, pequeño», le dijo. «También hay sitio para ti»."
+      },
+      "illustration": {
+        "path": "images/illustration-10.jpg",
+        "bytes": 417400,
+        "sha256": "4051fda0ac352edbcf9cad061bbdcc3f9daea8c0b49f48bd779b4eb897a920e4",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "The young swan makes a space beside him for a little brown duckling at the pond's edge.",
+          "es": "El cisne joven hace sitio a un patito marrón cerca de la orilla."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.073,
+              "y": 0.652,
+              "width": 0.854,
+              "height": 0.335
+            },
+            "image": {
+              "path": "images/page-10-portrait.jpg",
+              "bytes": 221755,
+              "sha256": "18c60e183da3af11ab7f0d2b25ec5d88834a1ea2c05b1f89dd27aa9496fca6c2",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The young swan makes a space beside him for a little brown duckling at the pond's edge.",
+                "es": "El cisne joven hace sitio a un patito marrón cerca de la orilla."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.674,
+              "y": 0.11,
+              "width": 0.284,
+              "height": 0.79
+            },
+            "image": {
+              "path": "images/page-10-wide.jpg",
+              "bytes": 221800,
+              "sha256": "31766b904f340eec86e83b05eb6702395ddd5aed49b421f558647e029e2221c4",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The young swan makes a space beside him for a little brown duckling at the pond's edge.",
+                "es": "El cisne joven hace sitio a un patito marrón cerca de la orilla."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.092,
+              "y": 0.53803683737646,
+              "width": 0.816,
+              "height": 0.346
+            },
+            "image": {
+              "path": "images/page-10-tall-phone.jpg",
+              "bytes": 397765,
+              "sha256": "deb6a0d11023250cd859aee4ba83004a08cdc4067623b7c19c93cba6e482bc4e",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The young swan makes a space beside him for a little brown duckling at the pond's edge.",
+                "es": "El cisne joven hace sitio a un patito marrón cerca de la orilla."
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "cover": {
+    "path": "images/cover.jpg",
+    "bytes": 534393,
+    "sha256": "d1e587471b46884d4e5e128667bea246daf58ba01342d3afbe9a06ca641f3a4c",
+    "mimeType": "image/jpeg",
+    "alt": {
+      "en": "A young gray bird floats beneath a willow while two white swans glide in the distance.",
+      "es": "Un pajarito gris flota bajo un sauce mientras dos cisnes blancos nadan a lo lejos."
+    }
+  }
+}

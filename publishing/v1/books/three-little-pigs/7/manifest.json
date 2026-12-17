@@ -1,0 +1,849 @@
+{
+  "schemaVersion": 1,
+  "bookId": "three-little-pigs",
+  "version": 7,
+  "title": {
+    "en": "The Three Little Pigs",
+    "es": "Los tres cerditos"
+  },
+  "description": {
+    "en": "Three pigs build three very different houses. When a wolf comes knocking, they find out what holds up.",
+    "es": "Tres cerditos construyen casas muy distintas. Cuando un lobo llama a la puerta, descubren cuál resiste."
+  },
+  "author": "EmBri Classics · Traditional folktale",
+  "categories": [
+    "classic",
+    "animals"
+  ],
+  "recommendedAges": {
+    "min": 3,
+    "max": 7
+  },
+  "availability": "free",
+  "rights": {
+    "credit": "Original bilingual retelling by EmBri Classics, based on a traditional folktale. Reference edition: The Story of the Three Little Pigs, illustrated by L. Leslie Brooke (Project Gutenberg 18155; public domain in the U.S.). New illustrations for EmBri Classics.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/18155"
+  },
+  "pages": [
+    {
+      "pageId": "three-builders",
+      "text": {
+        "en": "Nico carried straw. Milo balanced a bundle of sticks. Lola pulled a cart of bricks that went bump, bump, bump. The three little pigs were off to build their own homes.",
+        "es": "Nico llevaba paja. Milo cargaba un manojo de palitos. Lola tiraba de un carrito de ladrillos que hacía ¡pum, pum, pum! Los tres cerditos iban a construir sus propias casas."
+      },
+      "illustration": {
+        "path": "images/illustration-1.jpg",
+        "bytes": 278299,
+        "sha256": "8cbef27f0f2bd9da3d9b3850f1af9ca3fe6b0aea6b8d73e3dfd31c274b8138eb",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Nico carries straw, Milo carries sticks, and Lola pulls a cart of bricks along the winding path.",
+          "es": "Nico lleva paja, Milo lleva palitos y Lola tira de un carrito de ladrillos por el sendero."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.073,
+              "y": 0.652,
+              "width": 0.854,
+              "height": 0.335
+            },
+            "image": {
+              "path": "images/page-01-portrait.jpg",
+              "bytes": 150256,
+              "sha256": "b0c52a3ef1b8686d5a93d16b28fdc5b88c4d7a2c478e57d779204dcfe0539318",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico carries straw, Milo carries sticks, and Lola pulls a cart of bricks along the winding path.",
+                "es": "Nico lleva paja, Milo lleva palitos y Lola tira de un carrito de ladrillos por el sendero."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.674,
+              "y": 0.11,
+              "width": 0.284,
+              "height": 0.79
+            },
+            "image": {
+              "path": "images/page-01-wide.jpg",
+              "bytes": 150501,
+              "sha256": "7634fb359febc785b569b44022a47ca9749bc390f984612cc1a12d8c2b705892",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico carries straw, Milo carries sticks, and Lola pulls a cart of bricks along the winding path.",
+                "es": "Nico lleva paja, Milo lleva palitos y Lola tira de un carrito de ladrillos por el sendero."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.092,
+              "y": 0.53803683737646,
+              "width": 0.816,
+              "height": 0.346
+            },
+            "image": {
+              "path": "images/page-01-tall-phone.jpg",
+              "bytes": 282925,
+              "sha256": "f49732936b0c96bb7f1d02fc9a2c16eef51a89faa616bb71a6ca4826620cb3f1",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico carries straw, Milo carries sticks, and Lola pulls a cart of bricks along the winding path.",
+                "es": "Nico lleva paja, Milo lleva palitos y Lola tira de un carrito de ladrillos por el sendero."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "straw",
+      "text": {
+        "en": "Nico finished his straw house before lunch. Knock, knock! A wolf was at the door.\n\n“Little pig, little pig, little pig! Let me in!”\n\n“Not by the hair on my chinny-chin-chin!”\n\nThe wolf took a great big breath.",
+        "es": "Nico terminó su casa de paja antes del almuerzo. ¡Toc, toc! Era el lobo.\n\n«¡Cerdito, cerdito, cerdito! ¡Déjame entrar!»\n\n«¡Ni por los pelitos de mi barbilla!»\n\nEl lobo tomó una gran bocanada de aire."
+      },
+      "illustration": {
+        "path": "images/illustration-2.jpg",
+        "bytes": 327601,
+        "sha256": "7ca67dd71d4915f33854a5593a7caa98a1688b270a886abace78658e03ebcaea",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "The wolf knocks at the straw house, and Nico answers through the window.",
+          "es": "El lobo llama a la casa de paja y Nico le contesta desde la ventana."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.073,
+              "y": 0.652,
+              "width": 0.854,
+              "height": 0.335
+            },
+            "image": {
+              "path": "images/page-02-portrait.jpg",
+              "bytes": 177720,
+              "sha256": "83ac3637807c0bacddc1e3060f629fb2a961bc3448f06466ca183a490fe149d4",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The wolf knocks at the straw house, and Nico answers through the window.",
+                "es": "El lobo llama a la casa de paja y Nico le contesta desde la ventana."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.674,
+              "y": 0.11,
+              "width": 0.284,
+              "height": 0.79
+            },
+            "image": {
+              "path": "images/page-02-wide.jpg",
+              "bytes": 179220,
+              "sha256": "7c0ae2b690c36357b1752c6fc03ec19018b39a6c480c2a0f9431d63d1de21dd8",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The wolf knocks at the straw house, and Nico answers through the window.",
+                "es": "El lobo llama a la casa de paja y Nico le contesta desde la ventana."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.092,
+              "y": 0.53803683737646,
+              "width": 0.816,
+              "height": 0.346
+            },
+            "image": {
+              "path": "images/page-02-tall-phone.jpg",
+              "bytes": 322668,
+              "sha256": "d35a27024bd051e306092645353577a9540c89962282154f46568e067a3dbf41",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The wolf knocks at the straw house, and Nico answers through the window.",
+                "es": "El lobo llama a la casa de paja y Nico le contesta desde la ventana."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "first-run",
+      "text": {
+        "en": "He huffed, and he puffed, and straw flew across the meadow. Nico raced along the yellow path. Milo opened his door. “Quick! There’s room for you in here.”",
+        "es": "El lobo sopló y resopló, y la paja salió volando por el prado. Nico corrió por el sendero amarillo. Milo abrió la puerta. «¡Rápido! Aquí hay sitio para ti»."
+      },
+      "illustration": {
+        "path": "images/illustration-3.jpg",
+        "bytes": 218726,
+        "sha256": "b8a3676d9f208ff4becc99f0c5dbffe0ec9f231068b304a7ad6a417f0011fa00",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Nico runs to Milo's open door, leaving a trail of loose straw.",
+          "es": "Nico corre hacia la puerta abierta de Milo y deja un rastro de paja."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.073,
+              "y": 0.652,
+              "width": 0.854,
+              "height": 0.335
+            },
+            "image": {
+              "path": "images/page-03-portrait.jpg",
+              "bytes": 179006,
+              "sha256": "cfdbc3067be698c6f94621ee9e4544ca6e51d3c78a4fffe3a891dd90748385fb",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico runs to Milo's open door, leaving a trail of loose straw.",
+                "es": "Nico corre hacia la puerta abierta de Milo y deja un rastro de paja."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.674,
+              "y": 0.11,
+              "width": 0.284,
+              "height": 0.79
+            },
+            "image": {
+              "path": "images/page-03-wide.jpg",
+              "bytes": 178675,
+              "sha256": "f48402fe224998afc8724832b197c9fce8f696b68b658bf270caf1c08ca4a65e",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico runs to Milo's open door, leaving a trail of loose straw.",
+                "es": "Nico corre hacia la puerta abierta de Milo y deja un rastro de paja."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.092,
+              "y": 0.53803683737646,
+              "width": 0.816,
+              "height": 0.346
+            },
+            "image": {
+              "path": "images/page-03-tall-phone.jpg",
+              "bytes": 325081,
+              "sha256": "c7cdb3f17988c9328246c4d9c0657b3706313b17b740edf9b598cc3bc81addd0",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico runs to Milo's open door, leaving a trail of loose straw.",
+                "es": "Nico corre hacia la puerta abierta de Milo y deja un rastro de paja."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "sticks-knock",
+      "text": {
+        "en": "Knock, knock! The wolf had followed the trail of straw. This time, Nico and Milo answered together.\n\n“Little pig, little pig! Let me in!”\n\n“Not by the hair on our chinny-chin-chins!”\n\nThe wolf planted his feet and filled his cheeks.",
+        "es": "¡Toc, toc! El lobo había seguido el rastro de paja. Esta vez, Nico y Milo contestaron juntos.\n\n«¡Cerdito, cerdito! ¡Déjame entrar!»\n\n«¡Ni por los pelitos de nuestras barbillas!»\n\nEl lobo plantó bien las patas e infló los cachetes."
+      },
+      "illustration": {
+        "path": "images/illustration-4.jpg",
+        "bytes": 246465,
+        "sha256": "16c1292ec5589fa2ae55d51b14f66a7a00eab5de47c1045c37ccf03410979f0c",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "The wolf knocks on the blue door of the stick house. Nico and Milo answer from a window.",
+          "es": "El lobo llama a la puerta azul de la casa de palitos. Nico y Milo contestan desde la ventana."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.073,
+              "y": 0.652,
+              "width": 0.854,
+              "height": 0.335
+            },
+            "image": {
+              "path": "images/page-04-portrait.jpg",
+              "bytes": 190357,
+              "sha256": "f412d247126f94c459180c4f7d496daf1878857b6df6c42ff6de95cd51705c27",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The wolf knocks on the blue door of the stick house. Nico and Milo answer from a window.",
+                "es": "El lobo llama a la puerta azul de la casa de palitos. Nico y Milo contestan desde la ventana."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.674,
+              "y": 0.11,
+              "width": 0.284,
+              "height": 0.79
+            },
+            "image": {
+              "path": "images/page-04-wide.jpg",
+              "bytes": 192471,
+              "sha256": "01c99c0fec5238ca05ff8b82cc17b3d289517febc832f8a1dc45d5765ef61775",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The wolf knocks on the blue door of the stick house. Nico and Milo answer from a window.",
+                "es": "El lobo llama a la puerta azul de la casa de palitos. Nico y Milo contestan desde la ventana."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.092,
+              "y": 0.53803683737646,
+              "width": 0.816,
+              "height": 0.346
+            },
+            "image": {
+              "path": "images/page-04-tall-phone.jpg",
+              "bytes": 342423,
+              "sha256": "91c8edd42444f7160c34f86e48e2fadb629978f147a09e8a9f407eae06aa49e2",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The wolf knocks on the blue door of the stick house. Nico and Milo answer from a window.",
+                "es": "El lobo llama a la puerta azul de la casa de palitos. Nico y Milo contestan desde la ventana."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "sticks",
+      "text": {
+        "en": "He huffed, and he puffed. Crack, crack! The sticks came tumbling down. Milo grabbed Nico’s hoof. Together they ran toward the little brick house on the hill.",
+        "es": "El lobo sopló y resopló. ¡Cras, cras! Los palitos se vinieron abajo. Milo tomó a Nico de la mano y juntos corrieron hacia la casita de ladrillos en la colina."
+      },
+      "illustration": {
+        "path": "images/illustration-5.jpg",
+        "bytes": 227947,
+        "sha256": "670aac682a3a7d8762d1c972a564add362736c150e801cfec286bf8808de921f",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "The stick house falls apart behind both pigs as they follow the path to Lola's brick house.",
+          "es": "La casa de palitos se derrumba detrás de los cerditos mientras corren hacia la casa de Lola."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.073,
+              "y": 0.652,
+              "width": 0.854,
+              "height": 0.335
+            },
+            "image": {
+              "path": "images/page-05-portrait.jpg",
+              "bytes": 169858,
+              "sha256": "80cfc66c662eed509e49eb563af17d3633415b3e5edb6af42c54a4317d12982d",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The stick house falls apart behind both pigs as they follow the path to Lola's brick house.",
+                "es": "La casa de palitos se derrumba detrás de los cerditos mientras corren hacia la casa de Lola."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.674,
+              "y": 0.11,
+              "width": 0.284,
+              "height": 0.79
+            },
+            "image": {
+              "path": "images/page-05-wide.jpg",
+              "bytes": 170381,
+              "sha256": "22c5b77e52d2401c269c0bb46ac2a544803c52bf71ba446043b19faabae19f7a",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The stick house falls apart behind both pigs as they follow the path to Lola's brick house.",
+                "es": "La casa de palitos se derrumba detrás de los cerditos mientras corren hacia la casa de Lola."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.092,
+              "y": 0.53803683737646,
+              "width": 0.816,
+              "height": 0.346
+            },
+            "image": {
+              "path": "images/page-05-tall-phone.jpg",
+              "bytes": 310585,
+              "sha256": "798d0f903c70c3ab96f77f74731662800c0d6f7eb42c3ee7e1f2f7e9622f0a16",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The stick house falls apart behind both pigs as they follow the path to Lola's brick house.",
+                "es": "La casa de palitos se derrumba detrás de los cerditos mientras corren hacia la casa de Lola."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "brick-knock",
+      "text": {
+        "en": "Lola hurried her brothers inside and shut the blue door. Knock, knock! All three pigs answered this time.\n\n“Little pig! Let me in!”\n\n“Not by the hair on our chinny-chin-chins!”\n\nThe wolf saved his biggest breath for last.",
+        "es": "Lola hizo pasar a sus hermanos y cerró la puerta azul. ¡Toc, toc! Esta vez contestaron los tres.\n\n«¡Cerdito! ¡Déjame entrar!»\n\n«¡Ni por los pelitos de nuestras barbillas!»\n\nEl lobo guardó su soplido más fuerte para el final."
+      },
+      "illustration": {
+        "path": "images/illustration-6.jpg",
+        "bytes": 281678,
+        "sha256": "8b1ec4bfd75ed21b4a01cd287c629f2f5c40d1079d17b9bc02b0dfaf889e15c9",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "The wolf calls at the brick house. All three pigs look through one window.",
+          "es": "El lobo llama a la casa de ladrillos. Los tres cerditos miran por la misma ventana."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.073,
+              "y": 0.652,
+              "width": 0.854,
+              "height": 0.335
+            },
+            "image": {
+              "path": "images/page-06-portrait.jpg",
+              "bytes": 155467,
+              "sha256": "a3d3d4074d9a8d331ad63148be177147d7248d83a8315a2c4b1a2db2c2165d01",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The wolf calls at the brick house. All three pigs look through one window.",
+                "es": "El lobo llama a la casa de ladrillos. Los tres cerditos miran por la misma ventana."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.674,
+              "y": 0.11,
+              "width": 0.284,
+              "height": 0.79
+            },
+            "image": {
+              "path": "images/page-06-wide.jpg",
+              "bytes": 158236,
+              "sha256": "9ce56ea7bcb947ac2b42a87503e5a2142c93744eaeb1b79034b67ce04c89ed0d",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The wolf calls at the brick house. All three pigs look through one window.",
+                "es": "El lobo llama a la casa de ladrillos. Los tres cerditos miran por la misma ventana."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.092,
+              "y": 0.53803683737646,
+              "width": 0.816,
+              "height": 0.346
+            },
+            "image": {
+              "path": "images/page-06-tall-phone.jpg",
+              "bytes": 293715,
+              "sha256": "4c857a4d943d844a532de74daa9880ff0abb314f05dbccc669bd4a38260f00b8",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The wolf calls at the brick house. All three pigs look through one window.",
+                "es": "El lobo llama a la casa de ladrillos. Los tres cerditos miran por la misma ventana."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "brick",
+      "text": {
+        "en": "He huffed, and he puffed, and he puffed some more. Not one brick moved. The pigs were safe. Then they heard a scrape on the roof.",
+        "es": "El lobo sopló, resopló y volvió a soplar. No se movió ni un ladrillo. Los cerditos estaban a salvo. Entonces oyeron un ruido en el tejado."
+      },
+      "illustration": {
+        "path": "images/illustration-7.jpg",
+        "bytes": 285863,
+        "sha256": "2f993c5300381d790519f73cf7225abde1b58a1c80a66f8a2c4eb327ae1942c3",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "The wolf runs out of breath outside the sturdy brick house while the three pigs are safe inside.",
+          "es": "El lobo se queda sin aire frente a la casa de ladrillos mientras los tres cerditos están a salvo adentro."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.073,
+              "y": 0.652,
+              "width": 0.854,
+              "height": 0.335
+            },
+            "image": {
+              "path": "images/page-07-portrait.jpg",
+              "bytes": 157622,
+              "sha256": "41d1f812720b9e83199732b58ac93eae26b6904f8525d9a08d3dc3cce7fedf8f",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The wolf runs out of breath outside the sturdy brick house while the three pigs are safe inside.",
+                "es": "El lobo se queda sin aire frente a la casa de ladrillos mientras los tres cerditos están a salvo adentro."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.674,
+              "y": 0.11,
+              "width": 0.284,
+              "height": 0.79
+            },
+            "image": {
+              "path": "images/page-07-wide.jpg",
+              "bytes": 159584,
+              "sha256": "7cd985c038285fe61eb261a2ca26a4422ecb51db1380697bdcc2171b800a715c",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The wolf runs out of breath outside the sturdy brick house while the three pigs are safe inside.",
+                "es": "El lobo se queda sin aire frente a la casa de ladrillos mientras los tres cerditos están a salvo adentro."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.092,
+              "y": 0.53803683737646,
+              "width": 0.816,
+              "height": 0.346
+            },
+            "image": {
+              "path": "images/page-07-tall-phone.jpg",
+              "bytes": 295197,
+              "sha256": "d3615d36874efbfe9b10a995e9f1b17031192ee297696dff1bfc47134ffc1715",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The wolf runs out of breath outside the sturdy brick house while the three pigs are safe inside.",
+                "es": "El lobo se queda sin aire frente a la casa de ladrillos mientras los tres cerditos están a salvo adentro."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "roof",
+      "text": {
+        "en": "The wolf was climbing toward the chimney! Inside, the soup was bubbling. Nico lifted the lid. A cloud of warm steam curled up, up, up.",
+        "es": "¡El lobo trepaba hacia la chimenea! Adentro, la sopa burbujeaba. Nico levantó la tapa. Una nube de vapor tibio subió y subió por la chimenea."
+      },
+      "illustration": {
+        "path": "images/illustration-8.jpg",
+        "bytes": 368775,
+        "sha256": "e368ab8db3fe9b7aa4947d8101371df9bb6479d5c7aab2a6061118f6f94c00ae",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Nico lifts the lid while Milo and Lola watch the steam rise into the chimney.",
+          "es": "Nico levanta la tapa mientras Milo y Lola ven subir el vapor por la chimenea."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.073,
+              "y": 0.652,
+              "width": 0.854,
+              "height": 0.335
+            },
+            "image": {
+              "path": "images/page-08-portrait.jpg",
+              "bytes": 204657,
+              "sha256": "4e8a801c678d84ae8ecab1641cdda4f2d5651304f02944d190feff9049dc7795",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico lifts the lid while Milo and Lola watch the steam rise into the chimney.",
+                "es": "Nico levanta la tapa mientras Milo y Lola ven subir el vapor por la chimenea."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.674,
+              "y": 0.11,
+              "width": 0.284,
+              "height": 0.79
+            },
+            "image": {
+              "path": "images/page-08-wide.jpg",
+              "bytes": 204850,
+              "sha256": "22199f1154811c9395a8dc2d1fc2eae8351e77f4a52658a98a82b489aa593556",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico lifts the lid while Milo and Lola watch the steam rise into the chimney.",
+                "es": "Nico levanta la tapa mientras Milo y Lola ven subir el vapor por la chimenea."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.092,
+              "y": 0.53803683737646,
+              "width": 0.816,
+              "height": 0.346
+            },
+            "image": {
+              "path": "images/page-08-tall-phone.jpg",
+              "bytes": 360379,
+              "sha256": "8383a2eb9d4db7f45199cd822a4f716ffe2dbf955528e95b6a35b48595826514",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Nico lifts the lid while Milo and Lola watch the steam rise into the chimney.",
+                "es": "Nico levanta la tapa mientras Milo y Lola ven subir el vapor por la chimenea."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "wolf-leaves",
+      "text": {
+        "en": "The steam tickled the wolf’s nose. “Ah… ah… ACHOO!” He scrambled down the ladder and ran away. Inside, the pigs listened until his footsteps faded.",
+        "es": "El vapor le hizo cosquillas al lobo en la nariz. «Ah… ah… ¡ACHÍS!». Bajó deprisa por la escalera y salió corriendo. Adentro, los cerditos escucharon hasta que dejaron de oír sus pasos."
+      },
+      "illustration": {
+        "path": "images/illustration-9.jpg",
+        "bytes": 303235,
+        "sha256": "261daea989fe51b792c68e60177e16f5c757933b3fe55c4842d6072e61b8b1c7",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "Steam rises from the chimney and the wolf runs away, holding his nose.",
+          "es": "El vapor sale de la chimenea y el lobo se aleja corriendo con una pata sobre la nariz."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.073,
+              "y": 0.652,
+              "width": 0.854,
+              "height": 0.335
+            },
+            "image": {
+              "path": "images/page-09-portrait.jpg",
+              "bytes": 167444,
+              "sha256": "78772ea368e07c3fb16d75562a711e04ee0d29b8a14c198375ae2b58d9ea5333",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Steam rises from the chimney and the wolf runs away, holding his nose.",
+                "es": "El vapor sale de la chimenea y el lobo se aleja corriendo con una pata sobre la nariz."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.674,
+              "y": 0.11,
+              "width": 0.284,
+              "height": 0.79
+            },
+            "image": {
+              "path": "images/page-09-wide.jpg",
+              "bytes": 168602,
+              "sha256": "1f48b19278fff1262f8f85d2735f3ec11f42e53c3a27afb739c2fcf830a58808",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Steam rises from the chimney and the wolf runs away, holding his nose.",
+                "es": "El vapor sale de la chimenea y el lobo se aleja corriendo con una pata sobre la nariz."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.092,
+              "y": 0.53803683737646,
+              "width": 0.816,
+              "height": 0.346
+            },
+            "image": {
+              "path": "images/page-09-tall-phone.jpg",
+              "bytes": 308232,
+              "sha256": "7f91525b9b01dca653d81bbecc878e532f237301572f17c18c28ab39fa70d392",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "Steam rises from the chimney and the wolf runs away, holding his nose.",
+                "es": "El vapor sale de la chimenea y el lobo se aleja corriendo con una pata sobre la nariz."
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "pageId": "big-pot",
+      "text": {
+        "en": "That evening, three bowls sat around one pot of soup. “Next time,” said Lola, “let’s build together.” Nico and Milo nodded. For now, there was room for all three.",
+        "es": "Esa noche había tres platos alrededor de una olla de sopa. «La próxima vez», dijo Lola, «construyamos juntos». Nico y Milo asintieron. Por ahora, había sitio para los tres."
+      },
+      "illustration": {
+        "path": "images/illustration-10.jpg",
+        "bytes": 347581,
+        "sha256": "52e9534b09ff04b81dd075db1ec83ee988ade52caf28fab860530941e3e7ab18",
+        "mimeType": "image/jpeg",
+        "alt": {
+          "en": "The three siblings share soup around one small table in the brick house.",
+          "es": "Los tres hermanos comparten sopa en una mesita de la casa de ladrillos."
+        }
+      },
+      "layout": {
+        "placement": "top",
+        "focalX": 0.5,
+        "focalY": 0.5,
+        "illustratedVariants": {
+          "portrait": {
+            "aspectRatio": 0.6666666666666666,
+            "textBox": {
+              "x": 0.073,
+              "y": 0.652,
+              "width": 0.854,
+              "height": 0.335
+            },
+            "image": {
+              "path": "images/page-10-portrait.jpg",
+              "bytes": 192033,
+              "sha256": "224a44bbb3b28799b74cbbda573ce66debe0c8827dee8c0105141fdacd75b0f5",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The three siblings share soup around one small table in the brick house.",
+                "es": "Los tres hermanos comparten sopa en una mesita de la casa de ladrillos."
+              }
+            }
+          },
+          "wide": {
+            "aspectRatio": 1.5,
+            "textBox": {
+              "x": 0.674,
+              "y": 0.11,
+              "width": 0.284,
+              "height": 0.79
+            },
+            "image": {
+              "path": "images/page-10-wide.jpg",
+              "bytes": 192996,
+              "sha256": "3c1a9b818dffc246ee1467dcc633cf86b2b72dafa4a185a08c9d6aa12d701837",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The three siblings share soup around one small table in the brick house.",
+                "es": "Los tres hermanos comparten sopa en una mesita de la casa de ladrillos."
+              }
+            }
+          },
+          "tallPortrait": {
+            "aspectRatio": 0.459954233409611,
+            "textBox": {
+              "x": 0.092,
+              "y": 0.53803683737646,
+              "width": 0.816,
+              "height": 0.346
+            },
+            "image": {
+              "path": "images/page-10-tall-phone.jpg",
+              "bytes": 342127,
+              "sha256": "34774c9c033acb754677adacb5e58c798c80e63ed66fe3d645eeb283fb793b1c",
+              "mimeType": "image/jpeg",
+              "alt": {
+                "en": "The three siblings share soup around one small table in the brick house.",
+                "es": "Los tres hermanos comparten sopa en una mesita de la casa de ladrillos."
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "cover": {
+    "path": "images/cover.jpg",
+    "bytes": 255516,
+    "sha256": "c25609d879cda4d8a2926d451f1e8849c250a21ca34bd6af14d12bd49501fa82",
+    "mimeType": "image/jpeg",
+    "alt": {
+      "en": "Nico, Milo, and Lola walk a winding path toward three houses made of straw, sticks, and bricks.",
+      "es": "Nico, Milo y Lola recorren un sendero que lleva a tres casas de paja, de palitos y de ladrillos."
+    }
+  }
+}
