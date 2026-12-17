@@ -1,0 +1,168 @@
+{
+  "narrationSchemaVersion": 1,
+  "bookId": "three-little-pigs",
+  "bookVersion": 6,
+  "bookManifestSha256": "2842123f7fc60270db4a96b8c9bac57fe64be58acb7212dd32bad5a6d17bb949",
+  "tracks": [
+    {
+      "pageId": "three-builders",
+      "lang": "en",
+      "path": "audio/three-builders/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 90113,
+      "sha256": "d945fbf32115adb5ca1a5eb191003f9d7d25dbe52c1ae0192c266d395adff56a"
+    },
+    {
+      "pageId": "three-builders",
+      "lang": "es",
+      "path": "audio/three-builders/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 88232,
+      "sha256": "ab751f9cc064a0b2baefa343a57c26108e91fc22fd39609118d6302a2607ce33"
+    },
+    {
+      "pageId": "straw",
+      "lang": "en",
+      "path": "audio/straw/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 156986,
+      "sha256": "fc919cfca181a780b15d95d4c7c3f8f658e9195e70b887156048af0e8a0e5a54"
+    },
+    {
+      "pageId": "straw",
+      "lang": "es",
+      "path": "audio/straw/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 110175,
+      "sha256": "5ad43b96bcd0958d7de3981dd21e218779e523478b04adada63795d7962a02fa"
+    },
+    {
+      "pageId": "first-run",
+      "lang": "en",
+      "path": "audio/first-run/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 98681,
+      "sha256": "ffb905b6346f6af98db7a727a843333521ce4d51eef1cbfa1c1683f4b3276e40"
+    },
+    {
+      "pageId": "first-run",
+      "lang": "es",
+      "path": "audio/first-run/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 84470,
+      "sha256": "a3955d26384c4072a399d8ce4587c583179cd6519f08dad1419772209aac752f"
+    },
+    {
+      "pageId": "sticks-knock",
+      "lang": "en",
+      "path": "audio/sticks-knock/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 173705,
+      "sha256": "9aa304f246268917cddb2aeaeaddb2fbe341448847747035231f8bc6d0f2047d"
+    },
+    {
+      "pageId": "sticks-knock",
+      "lang": "es",
+      "path": "audio/sticks-knock/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 127938,
+      "sha256": "27709f8a8191272e63ec41b432ca66004e1d70860a1dbd70eac6e2512f060aac"
+    },
+    {
+      "pageId": "sticks",
+      "lang": "en",
+      "path": "audio/sticks/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 104114,
+      "sha256": "db74108c3564321150595b13220ce1d8ce02ca22651963d8300deb3b94660220"
+    },
+    {
+      "pageId": "sticks",
+      "lang": "es",
+      "path": "audio/sticks/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 87187,
+      "sha256": "97617c018eab83458ed1c0685aeadab1c08f90d50377dbbbe85af9c96732108e"
+    },
+    {
+      "pageId": "brick-knock",
+      "lang": "en",
+      "path": "audio/brick-knock/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 144238,
+      "sha256": "ac6cb606ec6558f870869435fd14418ea014a6d1d7281617de3441770ad448ea"
+    },
+    {
+      "pageId": "brick-knock",
+      "lang": "es",
+      "path": "audio/brick-knock/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 113518,
+      "sha256": "6b8e700402f3e00b13b7106c7c7d521280528a17dca510909600e5afbb3feff8"
+    },
+    {
+      "pageId": "brick",
+      "lang": "en",
+      "path": "audio/brick/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 86769,
+      "sha256": "e66cee005e318432e339d94e3362e681dc325490afe44bdbbe8999c8b1fb113a"
+    },
+    {
+      "pageId": "brick",
+      "lang": "es",
+      "path": "audio/brick/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 79037,
+      "sha256": "5f7148e27b87b03b82d8c8a6dab7be1605ee0c17af83673a5a054556eeac973f"
+    },
+    {
+      "pageId": "roof",
+      "lang": "en",
+      "path": "audio/roof/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 99099,
+      "sha256": "d6668d78ec570228e53ea21d21817500ee921a0cd712d6198c890ffe6b88fbd9"
+    },
+    {
+      "pageId": "roof",
+      "lang": "es",
+      "path": "audio/roof/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 78619,
+      "sha256": "e8f306d60ef61e819946b9f12953b4c6d249a599de3b01b3ab030d0a41d79cc4"
+    },
+    {
+      "pageId": "wolf-leaves",
+      "lang": "en",
+      "path": "audio/wolf-leaves/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 116444,
+      "sha256": "c11ee0e59a4f4596736ebcfcfd46cf51964d3696c4b271b81a6677d470529313"
+    },
+    {
+      "pageId": "wolf-leaves",
+      "lang": "es",
+      "path": "audio/wolf-leaves/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 115817,
+      "sha256": "1556b22651795103b5dc05fefcf8d1ae354e0abe7f9fe01fe6e1d6b233da1e2e"
+    },
+    {
+      "pageId": "big-pot",
+      "lang": "en",
+      "path": "audio/big-pot/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 113936,
+      "sha256": "de1e970d7968c057fda59dfdc24fd00b6116e1e77fc16f29444efb19054e5b61"
+    },
+    {
+      "pageId": "big-pot",
+      "lang": "es",
+      "path": "audio/big-pot/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 96382,
+      "sha256": "78af5b99804eb79a29e3385755cc7650b8748957d5389a7ad2e8356e04fdb2a3"
+    }
+  ]
+}
