@@ -1,0 +1,168 @@
+{
+  "narrationSchemaVersion": 1,
+  "bookId": "ugly-duckling",
+  "bookVersion": 5,
+  "bookManifestSha256": "834d420106cd14afe1f3f531fad82625a58353c7722259c0a344a0f00fbe2b7a",
+  "tracks": [
+    {
+      "pageId": "last-egg",
+      "lang": "en",
+      "path": "audio/last-egg/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 139850,
+      "sha256": "151c205e480b9c1a14e9ec6a1371c8d23a464e11d2304ac17ef954fa5079ff09"
+    },
+    {
+      "pageId": "last-egg",
+      "lang": "es",
+      "path": "audio/last-egg/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 121669,
+      "sha256": "7c963c4e67aedcfecbab3e0d4cacf6bbc147504bec1fb28103bbf5b5352de5d1"
+    },
+    {
+      "pageId": "first-swim",
+      "lang": "en",
+      "path": "audio/first-swim/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 161793,
+      "sha256": "4acffb2f95246073d1b61681326870e0ddca4e52aeac777ab35dd544a9fe5fb8"
+    },
+    {
+      "pageId": "first-swim",
+      "lang": "es",
+      "path": "audio/first-swim/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 141731,
+      "sha256": "36f6088430bbf46debc51ebdfd71d7db1811f00d3e2dc246ed8876de485ef57c"
+    },
+    {
+      "pageId": "pond",
+      "lang": "en",
+      "path": "audio/pond/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 131700,
+      "sha256": "9d69ddf6f08f0774fc3ada9292fcc527b1357d8336d7e56f52e3163e71695c0a"
+    },
+    {
+      "pageId": "pond",
+      "lang": "es",
+      "path": "audio/pond/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 104532,
+      "sha256": "77a92c68368cf23f5befba6a003dbfa191d8bec549ed7ae53bb74ddae372dacb"
+    },
+    {
+      "pageId": "far-bank",
+      "lang": "en",
+      "path": "audio/far-bank/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 110593,
+      "sha256": "e9d1a51f77753013a36a885ece770d184619d883b26d009834ce2e1a4d173dbd"
+    },
+    {
+      "pageId": "far-bank",
+      "lang": "es",
+      "path": "audio/far-bank/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 94919,
+      "sha256": "1c4c0f3f1ea369d02cf07e1d44c313759684533126d4b09bb8ca2ea8b8b83431"
+    },
+    {
+      "pageId": "white-wings",
+      "lang": "en",
+      "path": "audio/white-wings/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 123132,
+      "sha256": "12021b6a7acedcb5ab285e57369844b44ff6885603f4d91fffe64d91fe1a0bf8"
+    },
+    {
+      "pageId": "white-wings",
+      "lang": "es",
+      "path": "audio/white-wings/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 97218,
+      "sha256": "199de681226404f13f03ab72ff4e47d17fcad9f32ea47b380e3597537a4c37f0"
+    },
+    {
+      "pageId": "winter",
+      "lang": "en",
+      "path": "audio/winter/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 115817,
+      "sha256": "b3c58b6ccbf4202c9d4f36b60963dced779b38786a7b79109556bacd189b8732"
+    },
+    {
+      "pageId": "winter",
+      "lang": "es",
+      "path": "audio/winter/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 106413,
+      "sha256": "b5960c2d8e84a5687ca4090bc198fc4a19cedbe6e61b2bd94bd43011657c7427"
+    },
+    {
+      "pageId": "straw-shelter",
+      "lang": "en",
+      "path": "audio/straw-shelter/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 149463,
+      "sha256": "995c0cc31a6968ae4cab5a7d275fe727a1c0592aa6916d83b12db47692861724"
+    },
+    {
+      "pageId": "straw-shelter",
+      "lang": "es",
+      "path": "audio/straw-shelter/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 135879,
+      "sha256": "ea8d5358905d827be6504b5383088bb84fe2fbca0fddd5e57088767a195b403e"
+    },
+    {
+      "pageId": "thaw",
+      "lang": "en",
+      "path": "audio/thaw/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 122087,
+      "sha256": "45ae13cb28159b7897efc6dc7e03cb031325c6bdfd0da519a445671016da885b"
+    },
+    {
+      "pageId": "thaw",
+      "lang": "es",
+      "path": "audio/thaw/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 92620,
+      "sha256": "03ed90fe3a39116944ff939b0410ba6ec9ce845a024a2e7b28265dd3de114814"
+    },
+    {
+      "pageId": "reflection",
+      "lang": "en",
+      "path": "audio/reflection/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 115817,
+      "sha256": "e13977946ebfd3178727234bb04956928bb8b2920e8b4080235ddb267c7c4016"
+    },
+    {
+      "pageId": "reflection",
+      "lang": "es",
+      "path": "audio/reflection/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 91576,
+      "sha256": "fa057e849bf8a571f6be0e92bbe3ed08cf1dc3845516381e4b96d7ddf5c0f041"
+    },
+    {
+      "pageId": "together",
+      "lang": "en",
+      "path": "audio/together/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 118743,
+      "sha256": "4d6e8fd17ec1e8ef24727e867f0b6afdb0e1b690532f54e123d759f1756104d0"
+    },
+    {
+      "pageId": "together",
+      "lang": "es",
+      "path": "audio/together/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 99099,
+      "sha256": "4577f2c471a9aabc53a7b7d55d15d303c74e871a8fb3308f91621c15424ea82a"
+    }
+  ]
+}
