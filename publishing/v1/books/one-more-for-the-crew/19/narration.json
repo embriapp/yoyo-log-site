@@ -1,0 +1,216 @@
+{
+  "narrationSchemaVersion": 1,
+  "bookId": "one-more-for-the-crew",
+  "bookVersion": 19,
+  "bookManifestSha256": "03b9276b9ac2d4b690d3d25cc1c11ce31a5eb434c9fb20f95806f1a5a3913fd8",
+  "tracks": [
+    {
+      "pageId": "recess",
+      "lang": "en",
+      "path": "audio/recess/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 104950,
+      "sha256": "e3e92563cfac60b050275e51718e21db58d029885f700d898ed3a3fa4bcca280"
+    },
+    {
+      "pageId": "recess",
+      "lang": "es",
+      "path": "audio/recess/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 116026,
+      "sha256": "85fed97d559ec9c9081533c047b6e374a72882eb9472b67cff9844c16c6017ec"
+    },
+    {
+      "pageId": "one-step",
+      "lang": "en",
+      "path": "audio/one-step/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 56258,
+      "sha256": "3208eb33452afcdc590b843fe2d696f0d54c9d3c606b588a352d1e45790396fe"
+    },
+    {
+      "pageId": "one-step",
+      "lang": "es",
+      "path": "audio/one-step/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 62318,
+      "sha256": "166cfbcc7c8b0e563bffecd2f4dd6382026d6bbdf158130cfb41e66fbc4ee9bd"
+    },
+    {
+      "pageId": "under-the-bench",
+      "lang": "en",
+      "path": "audio/under-the-bench/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 67752,
+      "sha256": "642b264f20a2db3a5e1a2144c6ac13b2c39f7b552e1637ba66627ab300c00be9"
+    },
+    {
+      "pageId": "under-the-bench",
+      "lang": "es",
+      "path": "audio/under-the-bench/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 75902,
+      "sha256": "a6f8d6e4c6cc8b1c9caccaa383f2984d2b5d86b45db71e3997483dfd1f439bbb"
+    },
+    {
+      "pageId": "opening-the-book",
+      "lang": "en",
+      "path": "audio/opening-the-book/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 65662,
+      "sha256": "a38ae2c1d60d555ea7d95be05a405b5b70ee8853a2fd7163288a6608ed5d41f6"
+    },
+    {
+      "pageId": "opening-the-book",
+      "lang": "es",
+      "path": "audio/opening-the-book/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 77365,
+      "sha256": "c7dd3b4d373355163ac0934abe21f6780202c788f6caf4afc7050dbfad5fd12b"
+    },
+    {
+      "pageId": "pages-like-sails",
+      "lang": "en",
+      "path": "audio/pages-like-sails/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 55213,
+      "sha256": "37fbfcff587eccba707313ca7b66714b87448cfbbcb36d5ef1ead24fd1f0f22a"
+    },
+    {
+      "pageId": "pages-like-sails",
+      "lang": "es",
+      "path": "audio/pages-like-sails/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 60438,
+      "sha256": "f0c682542f0637283fc4f9588e37a65d267500137fbea8ae812b3168149e4097"
+    },
+    {
+      "pageId": "storm-ahead",
+      "lang": "en",
+      "path": "audio/storm-ahead/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 57094,
+      "sha256": "b9819906bb413142a2463e408bbc0ba08f633577b7d57bd29d7345ca6f21a906"
+    },
+    {
+      "pageId": "storm-ahead",
+      "lang": "es",
+      "path": "audio/storm-ahead/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 74857,
+      "sha256": "a48cc9e8e44c2fdbceab022209188684b128d2cd73ec6f805fec850bda237883"
+    },
+    {
+      "pageId": "grab-here",
+      "lang": "en",
+      "path": "audio/grab-here/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 63363,
+      "sha256": "1d847dd9eae917129c765fb3844b231d8148ec4f29ca0c12e8e00cecf2e62419"
+    },
+    {
+      "pageId": "grab-here",
+      "lang": "es",
+      "path": "audio/grab-here/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 65662,
+      "sha256": "24b72018752a12b284ef854a092caff6d5a400449b80ff2cfdaf37b3d64fbbf4"
+    },
+    {
+      "pageId": "hold-on",
+      "lang": "en",
+      "path": "audio/hold-on/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 63990,
+      "sha256": "211bde55fac759576a57f2098c76edc30d6592413353a0767eb9ae4b26605702"
+    },
+    {
+      "pageId": "hold-on",
+      "lang": "es",
+      "path": "audio/hold-on/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 89695,
+      "sha256": "b2d7306273ddc39dafcc30d88afb2501a2977734e7ce9944672f750fb0f11e55"
+    },
+    {
+      "pageId": "past-the-rocks",
+      "lang": "en",
+      "path": "audio/past-the-rocks/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 63781,
+      "sha256": "4f44fed3e13c3ec7d2703be86c25ba94769409142dbc793cea369ffbeb46ddaa"
+    },
+    {
+      "pageId": "past-the-rocks",
+      "lang": "es",
+      "path": "audio/past-the-rocks/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 73812,
+      "sha256": "cb31f31ca57cb6ce3cb2dee110cc7d6e56dcebb28b60bc8577e0be4e1204f600"
+    },
+    {
+      "pageId": "the-blue-book",
+      "lang": "en",
+      "path": "audio/the-blue-book/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 69006,
+      "sha256": "5226aaf601018fafe42f13f4a66626f31d9f33481d8a861b529dbea9b0aca3ec"
+    },
+    {
+      "pageId": "the-blue-book",
+      "lang": "es",
+      "path": "audio/the-blue-book/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 73394,
+      "sha256": "8d4b660218c7ae9a60f5b6cce2d787114d656deae2da0032f03490c4ee0ff9ec"
+    },
+    {
+      "pageId": "can-i-play",
+      "lang": "en",
+      "path": "audio/can-i-play/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 97427,
+      "sha256": "2fabbf0ec8207f1e547abb42563d1fd0b64cbddaa5f246a9eb686ae75555fdda"
+    },
+    {
+      "pageId": "can-i-play",
+      "lang": "es",
+      "path": "audio/can-i-play/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 106831,
+      "sha256": "f2e0ad796703ebd595ae58cad44715a56254c93340b9e5c3d6c0868a889ff197"
+    },
+    {
+      "pageId": "one-more",
+      "lang": "en",
+      "path": "audio/one-more/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 51452,
+      "sha256": "a5bcc1fb184071303ce114125419964142c628b5160fbe90fcd5f43a8e7066c9"
+    },
+    {
+      "pageId": "one-more",
+      "lang": "es",
+      "path": "audio/one-more/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 55213,
+      "sha256": "559e0977daff848980172def45aefa76052cbe662ebeafebc2505d7684610afb"
+    },
+    {
+      "pageId": "the-book-vanishes",
+      "lang": "en",
+      "path": "audio/the-book-vanishes/en.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 50407,
+      "sha256": "c308860871cf84598d26bde5f7e51d0b86368c9c5944834793e60f70228fe5e0"
+    },
+    {
+      "pageId": "the-book-vanishes",
+      "lang": "es",
+      "path": "audio/the-book-vanishes/es.mp3",
+      "mimeType": "audio/mpeg",
+      "bytes": 58557,
+      "sha256": "7ae7dd11da6a8b466cc909546568aba615d44ac182ba0e5bf932b8e96442ac3d"
+    }
+  ]
+}
