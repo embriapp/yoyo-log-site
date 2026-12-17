@@ -108,7 +108,7 @@
     },
     {
       "bookId": "one-more-for-the-crew",
-      "version": 15,
+      "version": 16,
       "title": {
         "en": "One More for the Crew",
         "es": "Uno más para la tripulación"
@@ -138,8 +138,8 @@
           "es": "Nico está sentado en el patio con un libro azul claro que solo lleva una rosa de los vientos dorada. Una vela y unas olas surgen de sus páginas."
         }
       },
-      "manifestPath": "books/one-more-for-the-crew/15/manifest.json",
-      "manifestSha256": "b6db325f3487d796613f93f88a8b829d512acd09e94d2b6e3fbad58a69fdd88f",
+      "manifestPath": "books/one-more-for-the-crew/16/manifest.json",
+      "manifestSha256": "a202f88e110056bafc20d25e33991742c394f90cc36950bb716a55d2eb6f3cad",
       "manifestBytes": 43681
     }
   ]
